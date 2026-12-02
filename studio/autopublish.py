@@ -61,7 +61,7 @@ def main():
     print(f"::RESULT::UPLOADED_{total}")
 
 def prepare(todo, load):
-    """렌더하고, 승인이 필요한 릴리스 요약을 pending.json으로 남긴다 (Slack 알림용)."""
+    """렌더하고, 승인이 필요한 릴리스 요약을 pending.json으로 남긴다 (메일 알림용)."""
     import datetime as dt
     out = []
     for d in todo:
