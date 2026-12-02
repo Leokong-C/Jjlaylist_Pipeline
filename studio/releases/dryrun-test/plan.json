@@ -18,7 +18,11 @@
       "shorts_caption": "dry-run",
       "audio": "audio/01.mp3",
       "duration": 45.0,
-      "take": "a"
+      "take": "a",
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 15.0
+      }
     },
     {
       "no": 2,
@@ -33,7 +37,11 @@
       "shorts_caption": "dry-run",
       "audio": "audio/02.mp3",
       "duration": 45.0,
-      "take": "a"
+      "take": "a",
+      "short": {
+        "file": "shorts/02.mp4",
+        "start": 15.0
+      }
     }
   ],
   "created": "2026-12-02T22:30:00"
