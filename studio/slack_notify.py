@@ -11,7 +11,7 @@ def post(payload):
     url = os.getenv("SLACK_WEBHOOK_URL", "").strip().strip('"').strip("'").strip()
     if url and not url.startswith("https://hooks.slack.com/"):
         sys.exit("❌ SLACK_WEBHOOK_URL 형식 오류: 'https://hooks.slack.com/services/T…/B…/…' 형태의 "
-                 f"Incoming Webhook 주소여야 합니다. (현재 값 길이 {len(url)}자, 시작: {url[:5]!r}…)")
+                 f"Incoming Webhook 주소여야 합니다. (현재 값 길이 {len(url)}자)")
     if not url:
         print("⚠️ SLACK_WEBHOOK_URL 없음 — Slack 알림 생략"); print(json.dumps(payload, ensure_ascii=False)[:1500]); return
     req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json"})
