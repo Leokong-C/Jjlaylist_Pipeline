@@ -1,0 +1,40 @@
+{
+  "album_title": "[DRY-RUN] 승인 흐름 테스트",
+  "album_title_en": "Dry run",
+  "slug": "dryrun-test",
+  "concept": "Slack 승인 → 업로드 리허설용 가짜 릴리스입니다. 실제로 업로드되지 않습니다.",
+  "cover_prompt": "",
+  "tracks": [
+    {
+      "no": 1,
+      "title": "dry-run 테스트 곡 하나",
+      "title_en": "Dry run 1",
+      "role": "test",
+      "bpm": 90,
+      "style": "test",
+      "exclude": "",
+      "lyrics": "[Verse]\n테스트",
+      "hook_line": "승인 흐름 확인용 후렴",
+      "shorts_caption": "dry-run",
+      "audio": "audio/01.mp3",
+      "duration": 45.0,
+      "take": "a"
+    },
+    {
+      "no": 2,
+      "title": "dry-run 테스트 곡 둘",
+      "title_en": "Dry run 2",
+      "role": "test",
+      "bpm": 90,
+      "style": "test",
+      "exclude": "",
+      "lyrics": "[Verse]\n테스트",
+      "hook_line": "실제로 올라가지 않아요",
+      "shorts_caption": "dry-run",
+      "audio": "audio/02.mp3",
+      "duration": 45.0,
+      "take": "a"
+    }
+  ],
+  "created": "2026-12-02T22:30:00"
+}
