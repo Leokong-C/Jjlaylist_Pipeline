@@ -45,7 +45,8 @@ def main():
         return
     if a.prepare:
         return prepare(todo, load)
-    yt = None if a.dry_run else publish.youtube()
+    # dry-run이어도 토큰이 있으면 인증·채널 확인까지는 실제로 수행 (읽기 전용)
+    yt = publish.youtube() if (not a.dry_run or os.getenv("TOKEN_PICKLE_B64")) else None
     budget, total = a.max_uploads, 0
     for d in todo:
         if budget <= 0:
@@ -60,7 +61,7 @@ def main():
     print(f"::RESULT::UPLOADED_{total}")
 
 def prepare(todo, load):
-    """렌더하고, 승인이 필요한 릴리스 요약을 pending.json으로 남긴다 (Slack 알림용)."""
+    """렌더하고, 승인이 필요한 릴리스 요약을 pending.json으로 남긴다 (메일 알림용)."""
     import datetime as dt
     out = []
     for d in todo:

@@ -115,7 +115,8 @@ def main():
         lst += [f"file '{fpath.as_posix()}'", f"duration {t['duration']}"]
         chapters.append(f"{ts(t0)} {t['no']:02d}. {t['title']}")
         t0 += t["duration"]
-    lst.append(f"file '{(tmp / f'{tracks[-1]['no']:02d}.png').as_posix()}'")
+    last_frame = (tmp / "{:02d}.png".format(tracks[-1]["no"])).as_posix()
+    lst.append(f"file '{last_frame}'")
     (tmp / "frames.txt").write_text("\n".join(lst), encoding="utf-8")
     (tmp / "audio.txt").write_text("\n".join(f"file '{(d / t['audio']).as_posix()}'" for t in tracks), encoding="utf-8")
 
