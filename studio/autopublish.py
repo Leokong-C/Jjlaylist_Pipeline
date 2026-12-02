@@ -45,7 +45,8 @@ def main():
         return
     if a.prepare:
         return prepare(todo, load)
-    yt = None if a.dry_run else publish.youtube()
+    # dry-run이어도 토큰이 있으면 인증·채널 확인까지는 실제로 수행 (읽기 전용)
+    yt = publish.youtube() if (not a.dry_run or os.getenv("TOKEN_PICKLE_B64")) else None
     budget, total = a.max_uploads, 0
     for d in todo:
         if budget <= 0:
