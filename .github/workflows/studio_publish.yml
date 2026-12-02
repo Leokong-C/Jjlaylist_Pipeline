@@ -1,10 +1,10 @@
 name: Studio Release Publish (J_Jlaylist)
 
-# 흐름: prepare(렌더 + Slack 승인 요청) → [사람 승인] → publish(@J_Jlaylist 예약 업로드)
-# - 새 릴리스: Slack 알림 → '검토 · 승인하기' → GitHub에서 Approve 해야 업로드
+# 흐름: prepare(렌더 + 메일 승인 요청) → [사람 승인] → publish(@J_Jlaylist 예약 업로드)
+# - 새 릴리스: 메일 → '검토 · 승인하기' → GitHub에서 Approve 해야 업로드
 # - 이미 승인된 릴리스의 남은 쇼츠: 승인 없이 매일 이어서 업로드
 # 필요 설정(1회): Settings → Environments → youtube-publish (Required reviewers: 본인)
-#                 Secrets → SLACK_WEBHOOK_URL
+#                 Secrets → MAIL_USERNAME, MAIL_PASSWORD, MAIL_TO (기존 것 재사용)
 on:
   push:
     branches: [main]
@@ -69,12 +69,14 @@ jobs:
             studio/releases/*/plan.json
             studio/releases/*/video/
             studio/releases/*/shorts/
-      - name: Slack approval request
+      - name: Email approval request
         if: steps.p.outputs.needs_approval == 'true'
         working-directory: studio
         env:
-          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
-        run: python slack_notify.py request pending.json "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python notify.py request pending.json "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
 
   publish_approved_release:
     needs: prepare
@@ -117,14 +119,16 @@ jobs:
             git commit -m "chore(studio): upload log $(date -u +%Y-%m-%d) [skip ci]"
             git pull --rebase && git push
           fi
-      - name: Slack result
+      - name: Email result
         if: always()
         working-directory: studio
         env:
-          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
         run: |
           R=$(grep '::RESULT::' publish.log 2>/dev/null | tail -1 | sed 's/::RESULT:://')
-          python slack_notify.py result "${R:-FAIL}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          python notify.py result "${R:-FAIL}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
 
   publish_remaining_shorts:
     needs: prepare
@@ -166,11 +170,13 @@ jobs:
             git commit -m "chore(studio): upload log $(date -u +%Y-%m-%d) [skip ci]"
             git pull --rebase && git push
           fi
-      - name: Slack result
+      - name: Email result
         if: always()
         working-directory: studio
         env:
-          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
         run: |
           R=$(grep '::RESULT::' publish.log 2>/dev/null | tail -1 | sed 's/::RESULT:://')
-          python slack_notify.py result "${R:-FAIL}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          python notify.py result "${R:-FAIL}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
