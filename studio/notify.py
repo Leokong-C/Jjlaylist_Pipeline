@@ -57,7 +57,9 @@ def request(pending_file, run_url):
 LABELS = {"NOTHING_TO_DO": ("⏭", "올릴 것 없음"), "FAIL": ("❌", "실패")}
 
 def result(res, run_url):
-    if res.startswith("UPLOADED"):
+    if res.startswith("DRYRUN"):
+        icon, text = "🧪", f"dry-run 완료 — {res.split('_')[-1]}개 업로드 리허설 (실제 업로드 없음)"
+    elif res.startswith("UPLOADED"):
         icon, text = "✅", f"업로드 {res.split('_')[-1]}개 완료 (비공개 + 예약 공개)"
     else:
         icon, text = LABELS.get(res, ("❌", res))
