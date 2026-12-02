@@ -58,7 +58,7 @@ def main():
             (d / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
         n = publish.publish_release(d.name, yt, budget, None, a.dry_run)
         budget -= n; total += n
-    print(f"::RESULT::UPLOADED_{total}")
+    print(f"::RESULT::{'DRYRUN' if a.dry_run else 'UPLOADED'}_{total}")
 
 def prepare(todo, load):
     """렌더하고, 승인이 필요한 릴리스 요약을 pending.json으로 남긴다 (메일 알림용)."""
