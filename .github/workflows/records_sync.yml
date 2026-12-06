@@ -1,0 +1,48 @@
+name: Records Sync (Notion)
+
+# records/*.md 가 바뀌면 노션 'J_Jlaylist 기록' 페이지 아래로 자동 반영
+# 필요 시크릿: NOTION_TOKEN (노션 내부 통합 토큰), NOTION_PARENT_PAGE_ID (기록을 둘 노션 페이지 ID)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'records/**.md'
+  workflow_dispatch:
+    inputs:
+      all:
+        description: '전부 다시 쓰기'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: records-sync
+  cancel-in-progress: false
+
+jobs:
+  notion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Sync to Notion
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_PARENT_PAGE_ID: ${{ secrets.NOTION_PARENT_PAGE_ID }}
+        run: |
+          if [ -z "$NOTION_TOKEN" ]; then echo "NOTION_TOKEN 없음 — 건너뜀"; exit 0; fi
+          ARGS=""; if [ "${{ github.event.inputs.all }}" = "true" ]; then ARGS="--all"; fi
+          python tools/sync_notion.py $ARGS
+      - name: Commit page map
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add records/.sync/notion_map.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(records): notion map [skip ci]"; git pull --rebase && git push
+          fi
