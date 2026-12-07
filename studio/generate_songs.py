@@ -12,6 +12,7 @@ generate_songs.py · STEP 2 — Mureka 공식 API로 내 목소리 곡 생성
   python generate_songs.py --slug <slug>
   python generate_songs.py --slug <slug> --only 2,4      # 특정 곡만 재생성
   python generate_songs.py --slug <slug> --dry-run       # 요청 바디만 출력
+  python generate_songs.py --slug <slug> --demo          # 목소리 등록 전: Mureka 기본 보컬로 생성
   → inbox/<slug>/candidates/NN_a.mp3, NN_b.mp3
 
 필요: .env 에 MUREKA_API_KEY=...  (platform.mureka.ai 에서 발급, 웹 구독 크레딧과 별도 과금)
@@ -69,7 +70,9 @@ def vocal_id():
 # ── 2. 곡 생성 ────────────────────────────────────────────────────
 def request_song(track: dict, vid: str, dry: bool):
     body = {"lyrics": track["lyrics"], "prompt": track["style"][:1000],
-            "model": MODEL, "vocal_id": vid}
+            "model": MODEL}
+    if vid:
+        body["vocal_id"] = vid
     if dry:
         print(json.dumps({k: (v[:80] + "…" if isinstance(v, str) and len(v) > 80 else v)
                           for k, v in body.items()}, ensure_ascii=False, indent=1))
@@ -99,6 +102,8 @@ def main():
     ap.add_argument("--slug")
     ap.add_argument("--only", default="", help="재생성할 곡 번호 (예: 2,4)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--demo", action="store_true",
+                    help="voice.json 없이 Mureka 기본 보컬로 생성 (녹음 전 사운드·가사 검증용)")
     a = ap.parse_args()
     if a.upload_voice:
         return upload_voice(a.upload_voice)
@@ -109,7 +114,11 @@ def main():
     plan = json.loads((d / "plan.json").read_text(encoding="utf-8"))
     out = INBOX_DIR / a.slug / "candidates"; out.mkdir(parents=True, exist_ok=True)
     only = {int(x) for x in a.only.split(",") if x}
-    vid = "DRY_RUN_VOCAL_ID" if a.dry_run and not VOICE_FILE.exists() else vocal_id()
+    if a.demo:
+        vid = None
+        print("🎤 DEMO 모드 — 내 목소리 없이 Mureka 기본 보컬로 생성합니다.")
+    else:
+        vid = "DRY_RUN_VOCAL_ID" if a.dry_run and not VOICE_FILE.exists() else vocal_id()
 
     # 동시 요청 후 순차 폴링 (곡당 ~45초)
     tasks = {}
@@ -130,6 +139,10 @@ def main():
             dst = out / f"{no:02d}_{ch}.mp3"
             dst.write_bytes(requests.get(url, timeout=120).content)
             print(f"  ✅ {dst.name}")
+    if tasks and a.demo:
+        (out / "DEMO.txt").write_text(
+            "이 후보들은 --demo(기본 보컬)로 생성됨. 목소리 등록 후 --only 로 재생성 권장.\n",
+            encoding="utf-8")
     if tasks:
         print(f"\n🎧 후보를 들어보고 고르세요: {out}\n"
               f"   python ingest.py --slug {a.slug} --pick \"1a,2b,3a,...\"   (또는 --auto)")
