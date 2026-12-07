@@ -133,7 +133,7 @@ def main():
     tl = "\n".join(chapters)
     desc = (f"{plan['concept']}\n\n🎧 Tracklist\n{tl}\n\n"
             f"ℹ️ {bible['project'].get('ai_disclosure','')}\n\n"
-            f"#{project.replace(' ', '')} #인디밴드 #플레이리스트")
+            + " ".join("#" + t.replace(" ", "") for t in bible.get("release", {}).get("tags", [project])[:5]))
     (d / "video" / "description.txt").write_text(desc, encoding="utf-8")
     print(f"✅ 풀앨범 영상 → {full}  ({ts(t0)})")
 

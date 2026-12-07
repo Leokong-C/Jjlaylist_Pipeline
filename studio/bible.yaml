@@ -1,41 +1,66 @@
 # ─────────────────────────────────────────────────────────────
-# bible.yaml — 세계관 설정서 (이 파일만 사람이 직접 씁니다)
+# bible.yaml — J_Jlaylist 세계관 설정서 (v1 초안, 2026-12-03)
 # 모든 기획·가사·프롬프트·메타데이터는 여기서 파생됩니다.
-# 아래 값은 예시입니다. 전부 본인 콘셉트로 바꾸세요.
+# 사람이 직접 고치는 유일한 파일 — 바꾸고 싶은 곳은 언제든 수정
 # ─────────────────────────────────────────────────────────────
 project:
-  name: "새벽연구소"                 # 밴드/아티스트 프로젝트명 (가칭)
-  name_en: "Dawn Laboratory"
-  one_liner: "실험이 끝난 새벽, 연구실 불을 끄며 부르는 노래"
-  ai_disclosure: "작사·기획·프로듀싱은 사람이, 보컬은 프로듀서 본인 목소리를 Mureka 보컬 레퍼런스로 등록해 생성합니다."
+  name: "J_Jlaylist"
+  name_en: "J_Jlaylist"
+  series: "J_Jlaylist 극장"          # 앨범 = 한 편의 공연
+  one_liner: "막이 내린 뒤에도 끝나지 않는 이야기를 부르는 1인 극장"
+  ai_disclosure: "작사·기획·프로듀싱은 사람이 하고, 보컬은 프로듀서 본인 목소리를 Mureka에 등록해 AI로 생성합니다."
+
+theater:
+  format: "1인 뮤지컬 (모노드라마)"
+  premise: >
+    앨범 한 장은 한 편의 공연이다. 배우는 한 명(프로듀서 본인 목소리)이고,
+    곡마다 장면과 인물이 바뀐다. 무대 위의 배우, 새벽에 일하는 사람,
+    불안한 청춘 — 서로 다른 인물들이 사실은 한 사람의 여러 얼굴이다.
+  structure:                         # 곡 순서 = 공연 순서
+    - { role: "서곡",   note: "막이 오르기 전. 공연 전체의 정서를 미리 보여줌" }
+    - { role: "1막",    note: "인물 소개. 일상의 장면, 담담한 시작" }
+    - { role: "전환",   note: "갈등이나 흔들림이 시작되는 순간" }
+    - { role: "클라이맥스", note: "가장 큰 감정. 타이틀곡" }
+    - { role: "커튼콜", note: "막이 내린 뒤. 조용한 위로와 다음 막을 향한 여운" }
+  recurring_motifs: ["커튼", "객석의 불빛", "대기실 거울", "새벽 첫차", "식은 커피", "형광등"]
 
 vocal:
-  source: "mureka_vocal"            # 본인 목소리 (voice.json의 vocal_id)
-  character: "프로듀서 본인 = 보컬. 가상 캐릭터 대신 '얼굴 없는 연구원' 페르소나"
-  delivery_tags: ["[Soft]", "[Whispered]"]   # 곡 성격에 따라 Claude가 선택
+  source: "mureka_vocal"             # voice.json의 vocal_id (본인 목소리)
+  character: "모든 인물을 한 배우가 연기한다. 곡마다 인물이 달라도 목소리는 하나"
+  delivery: "뮤지컬 배우의 딕션 — 가사가 또렷하게 들리고, 클라이맥스에서 크게 열리는 창법"
 
 sound:
-  genre: "Korean indie rock / emo ballad"
-  references_mood: ["밴드 사운드", "기타 아르페지오", "후렴에서 터지는 드럼"]
-  bpm_range: [78, 128]
-  avoid: ["EDM drop", "trap hi-hat", "autotune"]
+  palette:                           # 장면에 맞춰 Claude가 곡별로 선택
+    cinematic: "시네마틱 팝 / 뮤지컬 넘버 — 피아노, 스트링, 팀파니, 점점 커지는 편곡. 서곡·클라이맥스용"
+    citypop: "시티팝 — 일렉 피아노, 슬랩 베이스, maj7/m9 코드, 110~124 BPM. 새벽·도시의 일상 장면용"
+    ballad: "어쿠스틱 발라드 — 어쿠스틱 기타·피아노 중심, 목소리가 가장 앞에. 커튼콜·고백 장면용"
+  rules:
+    - "한 앨범에 세 팔레트를 섞되, 앨범 전체가 하나의 공연처럼 이어지게"
+    - "보컬이 항상 편곡보다 앞에"
+  bpm_range: [70, 124]
+  avoid: ["EDM drop", "trap hi-hat", "과한 오토튠", "랩"]
 
 lyrics:
   language: "ko"
-  themes: ["반복되는 실패와 재시도", "새벽의 고요", "작은 성취", "버티는 청춘"]
-  motifs: ["형광등", "피펫", "원심분리기 소리", "새벽 4시", "식은 커피"]
-  title_style: "문장형 한국어 제목 (예: '오늘도 결과는 음성이었지만')"
+  themes:
+    - "무대와 그 뒤 — 커튼콜, 텅 빈 객석, 막이 내린 뒤의 시간"
+    - "새벽의 일하는 사람 — 실험실, 퇴근길, 첫차, 식은 커피"
+    - "청춘의 불안과 위로 — 실패와 재시도, 그래도 버티는 마음"
+  title_style: "문장형 한국어 제목 (예: '박수가 끝나도 나는 아직 무대 위에 있어')"
   rules:
-    - "구체적인 장소·사물·시간을 넣는다"
+    - "구체적인 장소·사물·시간을 넣는다 (추상적인 '꿈', '희망' 남발 금지)"
+    - "곡마다 화자가 누구인지 첫 절에서 드러나게"
     - "흔한 영어 후렴 반복 금지"
-    - "섹션 태그 [Verse] [Pre-Chorus] [Chorus] [Bridge] [Outro] 사용"
+    - "섹션 태그 [Intro] [Verse] [Pre-Chorus] [Chorus] [Bridge] [Outro] 사용"
 
 visual:
-  palette: ["딥 네이비", "형광 민트", "따뜻한 백열등 오렌지"]
-  recurring_scene: "불 꺼진 실험실 창가, 새벽 하늘"
-  style: "필름 그레인, 애니메이션 배경화풍, 인물 얼굴 비노출"
+  concept: "무대 — 붉은 커튼, 스포트라이트 하나, 빈 객석. 인물 얼굴은 보이지 않음"
+  palette: ["깊은 버건디(커튼)", "따뜻한 스포트라이트 앰버", "새벽 남색"]
+  style: "필름 그레인, 극장 포스터 느낌, 애니메이션 배경화풍, 글자는 최소"
+  cover_rule: "앨범마다 같은 무대 구도에 장면 소품만 바뀜 (시리즈로 보이게)"
 
 release:
-  format: "EP"                      # EP(5곡) / single(1~3곡) / album(7곡)
+  format: "EP"                      # 공연 1편 = 5곡 (첫 회는 --tracks 3 싱글로 테스트 권장)
   tracks_per_release: 5
-  youtube_title_format: "[FULL ALBUM] {project} - {album}"
+  youtube_title_format: "[J_Jlaylist 극장] {album} | FULL ALBUM"
+  tags: ["J_Jlaylist", "J_Jlaylist 극장", "뮤지컬", "시티팝", "발라드", "플레이리스트"]

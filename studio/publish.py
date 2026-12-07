@@ -80,7 +80,8 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
     bible = yaml.safe_load(BIBLE_FILE.read_text(encoding="utf-8"))
     project = bible["project"]["name"]
     fmt = bible.get("release", {}).get("youtube_title_format", "[FULL ALBUM] {project} - {album}")
-    tags = [project, bible["project"].get("name_en", ""), plan["album_title"], "인디밴드", "플레이리스트"]
+    tags = bible.get("release", {}).get("tags") or [project, bible["project"].get("name_en", ""), "플레이리스트"]
+    tags = list(dict.fromkeys([*tags, plan["album_title"]]))
     log = plan.setdefault("youtube", {})
     used = 0
     if not log.get("album") and used < budget:
