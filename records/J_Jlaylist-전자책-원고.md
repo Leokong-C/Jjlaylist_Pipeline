@@ -22,6 +22,7 @@ updated: 2026-12-12
 | 약속 | ① 무엇이 망하는지 숫자로 보여준다 ② 다시 짓는 구조(세계관 + 승인 게이트)를 그대로 따라 할 수 있게 준다 |
 | 차별점 | 성공담이 아니라 **실패 KPI부터 공개**하는 기록. 코드·명령어·실제 비용까지 포함 |
 | 형식 | PDF 전자책 (크몽·탈잉·리디 등), 부록으로 저장소 구조와 체크리스트 |
+| 채널 | YouTube https://www.youtube.com/channel/UCYuOzLTEVZX7frX-jqlmeMA · Instagram https://www.instagram.com/j_jlaylist/ |
 | 분량 목표 | 본문 9장, 약 80~100쪽 |
 
 ### 셀링 포인트 (상세 페이지용)

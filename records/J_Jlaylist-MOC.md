@@ -30,6 +30,8 @@ AI 음악 유튜브 채널 [@J_Jlaylist](https://www.youtube.com/@J_Jlaylist) �
 
 | 항목 | 위치 |
 | --- | --- |
+| YouTube | https://www.youtube.com/channel/UCYuOzLTEVZX7frX-jqlmeMA (@J_Jlaylist, 업로드 대상 채널 ID) |
+| Instagram | https://www.instagram.com/j_jlaylist/ |
 | 저장소 | https://github.com/Leokong-C/Jjlaylist_Pipeline |
 | 기록 원본 | 저장소 `records/` (노션·옵시디언으로 동기화) |
 | 드라이브 아카이브 | https://drive.google.com/drive/folders/1RQVid8BaO-3sI9AqN7gAwh_PQ9_vCkNJ |
