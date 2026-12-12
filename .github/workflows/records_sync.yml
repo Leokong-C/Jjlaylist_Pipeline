@@ -1,12 +1,17 @@
 name: Records Sync (Notion)
 
-# records/*.md 가 바뀌면 노션 'J_Jlaylist 기록' 페이지 아래로 자동 반영
+# 1) 릴리스 plan.json → records/J_Jlaylist-릴리스-기록.md 자동 작성 (tools/log_release.py)
+# 2) records/*.md 가 바뀌면 노션 'J_Jlaylist 기록' 페이지 아래로 자동 반영
+# 업로드 후 Actions 봇 커밋은 다른 워크플로를 깨우지 못하므로 매일 1회 스케줄로도 돈다
 # 필요 시크릿: NOTION_TOKEN (노션 내부 통합 토큰), NOTION_PARENT_PAGE_ID (기록을 둘 노션 페이지 ID)
 on:
   push:
     branches: [main]
     paths:
       - 'records/**.md'
+      - 'studio/releases/**/plan.json'
+  schedule:
+    - cron: '47 15 * * *'   # 매일 00:47 KST
   workflow_dispatch:
     inputs:
       all:
@@ -30,6 +35,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Release log (plan.json → records)
+        run: python tools/log_release.py
       - name: Sync to Notion
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
@@ -38,11 +45,11 @@ jobs:
           if [ -z "$NOTION_TOKEN" ]; then echo "NOTION_TOKEN 없음 — 건너뜀"; exit 0; fi
           ARGS=""; if [ "${{ github.event.inputs.all }}" = "true" ]; then ARGS="--all"; fi
           python tools/sync_notion.py $ARGS
-      - name: Commit page map
+      - name: Commit release log + page map
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add records/.sync/notion_map.json 2>/dev/null || true
+          git add records/J_Jlaylist-릴리스-기록.md records/.sync/notion_map.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            git commit -m "chore(records): notion map [skip ci]"; git pull --rebase && git push
+            git commit -m "chore(records): release log + notion map [skip ci]"; git pull --rebase && git push
           fi

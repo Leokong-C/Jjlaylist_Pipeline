@@ -3,8 +3,8 @@ tags:
   - j-jlaylist
   - 파이프라인
 up: "[[J_Jlaylist-MOC]]"
-status: 구축완료-첫릴리스-전
-updated: 2026-11-25
+status: 첫릴리스-승인대기
+updated: 2026-12-12
 ---
 
 # J_Jlaylist v2 — Studio 파이프라인
@@ -55,10 +55,14 @@ bible.yaml → plan_release → generate_songs → ingest --pick → git push
 - [x] 진행 보고 Slack → 이메일 전환 (기존 MAIL_* 시크릿, PR #78 머지)
 - [x] PR #77 머지 (2026-11-25)
 - [ ] Mureka 문서에서 `files/upload`(purpose=vocal) · `vocal_id` 파라미터명 확인
-- [ ] Mureka API 잔액 확인 (웹 구독 크레딧과 별도)
+- [x] Mureka API 잔액 확인 → $0, API 대신 **웹 구독 크레딧**으로 생성 (2026-12-07)
 - [ ] 목소리 녹음 · 등록
 - [x] `bible.yaml` 세계관 v1 작성 (PR #80)
 - [x] dry-run 통과 (2026-12-02): 렌더 → 승인 메일 → 승인 → 채널 인증(J_Jlaylist) → 업로드 리허설 3건
+
+## 웹 생성 방식 (2026-12-12~)
+- Claude가 인앱 브라우저로 Mureka 웹 커스텀 탭에 제목·스타일·가사 입력 → V9.5, 같은 보컬 → 곡당 후보 2개(30골드)
+- 받은 파일을 `inbox/<slug>/candidates/NN_a|b.mp3`로 두고 `ingest.py --pick`
 
 ## 의도적으로 수동으로 둔 것
 후보곡 선택(사람이 만든 작품의 근거) · 커버 · 음원 유통(DistroKid 등 API 없음)
