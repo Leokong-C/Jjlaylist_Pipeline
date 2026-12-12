@@ -2,7 +2,7 @@
 tags:
   - j-jlaylist
   - MOC
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 # J_Jlaylist — 최상위 MOC
@@ -10,7 +10,7 @@ updated: 2026-12-06
 AI 음악 유튜브 채널 [@J_Jlaylist](https://www.youtube.com/@J_Jlaylist) 프로젝트의 단일 진입점.
 
 ## 현재 상태 한 줄
-> v1(자동 BGM 양산)은 시장 검증 실패로 종료. **v2 = 세계관형 AI 밴드 + 본인 목소리(Mureka)** 로 재구축, 자동화 구축 완료 · 첫 릴리스 전.
+> v1(자동 BGM 양산)은 시장 검증 실패로 종료. **v2 = 세계관형 AI 밴드 + 본인 목소리(Mureka)** 로 재구축, 첫 릴리스 『무대 뒤에서 불을 껐다』 업로드 승인 대기 (2026-12-12). 기록은 전자책 원고로도 쌓는 중.
 
 ## 지도
 
@@ -23,6 +23,8 @@ AI 음악 유튜브 채널 [@J_Jlaylist](https://www.youtube.com/@J_Jlaylist) �
 - [[J_Jlaylist-Mureka-라이브러리]] — Mureka 전 곡 504개, 7개 시리즈
 - [[J_Jlaylist-아카이브]] — 구글 드라이브 원본 보관소
 - [[J_Jlaylist-작업로그]] — 날짜별 진행 기록
+- [[J_Jlaylist-릴리스-기록]] — 릴리스별 곡·선택·길이·업로드 링크 (자동 생성)
+- [[J_Jlaylist-전자책-원고]] — 판매용 전자책 기획 · 목차 · 장별 초안
 
 ## 링크
 
@@ -33,4 +35,4 @@ AI 음악 유튜브 채널 [@J_Jlaylist](https://www.youtube.com/@J_Jlaylist) �
 | 드라이브 아카이브 | https://drive.google.com/drive/folders/1RQVid8BaO-3sI9AqN7gAwh_PQ9_vCkNJ |
 | 파이프라인 상태 페이지 | https://leokong-c.github.io/Jjlaylist_Pipeline/jjlaylist_pipeline.html |
 | v2 코드 | 저장소 `studio/` 폴더 |
-| v2 PR | #76 · #77 승인 게이트 · #78 CI 수정+메일 보고 (모두 머지됨) |
+| v2 PR | #76 · #77 승인 게이트 · #78 CI 수정+메일 보고 · #79 · #80 세계관 · #81 기록 동기화 · #82 --demo (모두 머지됨) |
