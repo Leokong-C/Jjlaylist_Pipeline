@@ -66,3 +66,11 @@ git push
 - **후보곡 선택**: 사람이 고르는 단계가 '사람이 만든 작품'의 근거이자 품질 관리입니다.
 - **음원 유통(DistroKid 등)**: API가 없어 수동입니다. 메타데이터는 `plan.json`에 모두 들어 있습니다.
 - **비공식 계정 연동 API**: 쓰지 않습니다 (Suno 쿠키 방식과 같은 붕괴 위험).
+
+## 인스타그램 릴스 자동 게시 (@j_jlaylist)
+- `publish_instagram.py` + `.github/workflows/instagram_publish.yml` (매일 21:07 KST)
+- 메일 승인 → 유튜브 업로드가 끝난 릴리스만, 유튜브 쇼츠 공개일과 같은 날 같은 쇼츠를 릴스로 게시 (AI 생성 표시 자동)
+- 결과는 `plan.json`의 `instagram` 항목에 기록 → 중복 게시 없음
+- 1회 설정: 인스타 프로페셔널(비즈니스/크리에이터) 계정 → Meta 개발자 앱에 'Instagram API with Instagram Login' 추가 →
+  `instagram_business_basic`, `instagram_business_content_publish` 권한으로 장기 토큰 발급 → 시크릿 `IG_USER_ID`, `IG_ACCESS_TOKEN`
+- 시험: Actions → Instagram Reels Publish → Run workflow (dry-run 기본 체크)

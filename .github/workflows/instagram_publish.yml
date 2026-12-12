@@ -1,0 +1,80 @@
+name: Instagram Reels Publish (J_Jlaylist)
+
+# 메일 승인을 거쳐 유튜브에 올라간 릴리스의 쇼츠를, 유튜브 쇼츠 공개 시각에 맞춰 인스타 릴스로 게시
+# 필요 시크릿: IG_USER_ID, IG_ACCESS_TOKEN (Instagram API with Instagram Login 장기 토큰)
+# 선택 시크릿: GH_SECRETS_PAT (토큰 60일 연장분을 시크릿에 자동 저장)
+on:
+  schedule:
+    - cron: '7 12 * * *'      # 매일 21:07 KST (유튜브 쇼츠 21:00 공개 직후)
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: '특정 릴리스만 (비우면 전체)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'dry-run (게시 안 함)'
+        type: boolean
+        default: true
+      now:
+        description: '공개 시각 무시하고 지금 게시 가능한 것 모두'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: studio-publish
+  cancel-in-progress: false
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install FFmpeg + Korean font + deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+          pip install -r studio/requirements.txt
+      - name: Publish reels
+        working-directory: studio
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ]; then echo "IG_ACCESS_TOKEN 없음 — 건너뜀"; echo "::RESULT::IG_NOTHING_TO_DO" > ig.log; exit 0; fi
+          ARGS=""
+          if [ -n "${{ github.event.inputs.slug }}" ]; then ARGS="$ARGS --slug ${{ github.event.inputs.slug }}"; fi
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ "${{ github.event.inputs.now }}" = "true" ]; then ARGS="$ARGS --now"; fi
+          python publish_instagram.py $ARGS 2>&1 | tee ig.log
+          exit ${PIPESTATUS[0]}
+      - name: Commit post log (plan.json)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add studio/releases/*/plan.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "변경 없음"; else
+            git commit -m "chore(studio): instagram log $(date -u +%Y-%m-%d) [skip ci]"
+            git pull --rebase && git push
+          fi
+      - name: Email result
+        if: always()
+        working-directory: studio
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          R=$(grep '::RESULT::' ig.log 2>/dev/null | tail -1 | sed 's/.*::RESULT:://')
+          case "$R" in IG_NOTHING_TO_DO) exit 0;; esac
+          python notify.py result "${R:-FAIL}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

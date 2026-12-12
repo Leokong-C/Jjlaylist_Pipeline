@@ -54,13 +54,19 @@ def request(pending_file, run_url):
             f"거절하려면 Reject. 모든 영상은 비공개+예약 공개, AI 합성 콘텐츠 표시.</p></div>")
     send(f"[J_Jlaylist] 승인 요청 — {', '.join(names)}", body)
 
-LABELS = {"NOTHING_TO_DO": ("⏭", "올릴 것 없음"), "FAIL": ("❌", "실패")}
+LABELS = {"NOTHING_TO_DO": ("⏭", "올릴 것 없음"), "FAIL": ("❌", "실패"),
+          "IG_NOTHING_TO_DO": ("⏭", "인스타그램: 오늘 게시할 릴스 없음")}
 
 def result(res, run_url):
     if res.startswith("DRYRUN"):
         icon, text = "🧪", f"dry-run 완료 — {res.split('_')[-1]}개 업로드 리허설 (실제 업로드 없음)"
     elif res.startswith("UPLOADED"):
         icon, text = "✅", f"업로드 {res.split('_')[-1]}개 완료 (비공개 + 예약 공개)"
+    elif res.startswith("IG_POSTED"):
+        n = res.split('_')[-1]
+        icon, text = ("📸" if n != "0" else "❌"), f"인스타그램 릴스 {n}개 게시"
+    elif res.startswith("IG_DRYRUN"):
+        icon, text = "🧪", f"인스타그램 dry-run — 게시 대상 {res.split('_')[-1]}개 (실제 게시 없음)"
     else:
         icon, text = LABELS.get(res, ("❌", res))
     send(f"[J_Jlaylist] {icon} {text}",
