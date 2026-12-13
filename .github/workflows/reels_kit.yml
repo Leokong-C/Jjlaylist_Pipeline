@@ -1,0 +1,81 @@
+name: Instagram Reels Kit (J_Jlaylist, 반자동)
+
+# 승인·유튜브 업로드가 끝난 릴리스마다 1회:
+#   쇼츠 mp4 + 캡션을 GitHub Release(reels-<slug>)에 올리고, 예약 시각·캡션·다운로드 링크를 메일로 보냄
+#   → 인스타 앱 '예약 게시'로 직접 걸어두기 (Meta 개발자 계정 불필요)
+on:
+  workflow_run:
+    workflows: ["Studio Release Publish (J_Jlaylist)"]
+    types: [completed]
+  schedule:
+    - cron: '43 5 * * *'      # 매일 14:43 KST (놓친 릴리스 보충)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: studio-publish
+  cancel-in-progress: false
+
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Find releases needing a kit
+        id: f
+        working-directory: studio
+        run: |
+          pip install -q pyyaml requests
+          L=$(python reels_kit.py --list | tr '\n' ' ')
+          echo "slugs=$L" >> $GITHUB_OUTPUT
+          echo "대상: ${L:-없음}"
+      - name: Install FFmpeg + font + deps
+        if: steps.f.outputs.slugs != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+          pip install -r studio/requirements.txt
+      - name: Build kit → release → email
+        if: steps.f.outputs.slugs != ''
+        working-directory: studio
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          for S in ${{ steps.f.outputs.slugs }}; do
+            if ! ls releases/$S/shorts/*.mp4 >/dev/null 2>&1; then python render_album.py --slug "$S"; fi
+            python reels_kit.py --build "$S"
+            mkdir -p "reels/$S/up"
+            python - "$S" <<'PY'
+          import json, shutil, sys
+          s = sys.argv[1]; k = json.load(open(f"reels/{s}/kit.json", encoding="utf-8"))
+          for i in k["items"]:
+              shutil.copy(i["video"], f"reels/{s}/up/{i['video_name']}")
+          PY
+            TAG="reels-$S"
+            gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "릴스 키트 · $S" \
+              --notes "인스타 릴스 예약용 쇼츠와 캡션 (자동 생성)" --latest=false
+            gh release upload "$TAG" reels/$S/up/*.mp4 reels/$S/*_caption.txt --clobber
+            URL="${{ github.server_url }}/${{ github.repository }}/releases/tag/$TAG"
+            python notify.py reels "reels/$S/kit.json" "$URL" && python reels_kit.py --mark "$S" "$URL"
+          done
+      - name: Commit kit mark (plan.json)
+        if: steps.f.outputs.slugs != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add studio/releases/*/plan.json
+          if git diff --cached --quiet; then echo "변경 없음"; else
+            git commit -m "chore(studio): reels kit $(date -u +%Y-%m-%d) [skip ci]"
+            git pull --rebase && git push
+          fi

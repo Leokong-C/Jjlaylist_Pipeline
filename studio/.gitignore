@@ -6,3 +6,4 @@ releases/*/shorts/
 __pycache__/
 pending.json
 publish.log
+reels/

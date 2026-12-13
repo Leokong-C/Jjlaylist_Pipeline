@@ -74,3 +74,10 @@ git push
 - 1회 설정: 인스타 프로페셔널(비즈니스/크리에이터) 계정 → Meta 개발자 앱에 'Instagram API with Instagram Login' 추가 →
   `instagram_business_basic`, `instagram_business_content_publish` 권한으로 장기 토큰 발급 → 시크릿 `IG_USER_ID`, `IG_ACCESS_TOKEN`
 - 시험: Actions → Instagram Reels Publish → Run workflow (dry-run 기본 체크)
+
+### 반자동 릴스 키트 (현재 사용 중)
+Meta 개발자 인증이 막혀 자동 게시 대신 **반자동**으로 운영한다.
+- `reels_kit.py` + `.github/workflows/reels_kit.yml`: 승인·유튜브 업로드가 끝난 릴리스마다 1회,
+  쇼츠 mp4와 캡션을 GitHub Release `reels-<slug>`에 올리고 **곡별 예약 시각·캡션·다운로드 링크**를 메일로 보낸다
+- 메일을 받으면 인스타 앱에서 릴스 → 캡션 붙여넣기 → AI 정보 라벨 → **예약하기**
+- 토큰이 생기면 `instagram_publish.yml`(완전 자동)로 바로 전환 가능
