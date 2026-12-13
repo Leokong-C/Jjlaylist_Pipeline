@@ -81,3 +81,10 @@ Meta 개발자 인증이 막혀 자동 게시 대신 **반자동**으로 운영�
   쇼츠 mp4와 캡션을 GitHub Release `reels-<slug>`에 올리고 **곡별 예약 시각·캡션·다운로드 링크**를 메일로 보낸다
 - 메일을 받으면 인스타 앱에서 릴스 → 캡션 붙여넣기 → AI 정보 라벨 → **예약하기**
 - 토큰이 생기면 `instagram_publish.yml`(완전 자동)로 바로 전환 가능
+
+## 두 번째 시리즈 — 오늘의 날씨 로파이 (가사 없음, 1시간)
+극장과 병행. 공개일(내일) 저녁 실제 날씨를 읽어 1시간 공부·작업용 플레이리스트를 만든다. 설정은 `bible.yaml`의 `lofi:`.
+1. `python plan_lofi.py` → `releases/lofi-…/plan.json`, `lofi_sheet.md` (프롬프트 10개 → 곡 20개)
+2. Mureka 웹 커스텀 탭: 가사 비움 + **기악** 켜기 + 프롬프트 → 결과 2개를 `inbox/<slug>/NN_*.mp3` (프롬프트 k → 곡 2k-1, 2k)
+3. `python ingest.py --slug <slug>` → 커버 `art/cover.png` → push → 승인 메일 (극장과 같은 흐름)
+- 영상: 현재 곡 주변 7줄만 표시, 쇼츠는 기획에서 고른 3곡만, 제목은 plan의 `youtube_title`

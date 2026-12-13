@@ -67,7 +67,11 @@ def album_frame(cover, plan, project, idx) -> Image.Image:
     for line in wrap(dr, plan["album_title"], f_big, W - x - 100):
         dr.text((x, y), line, font=f_big, fill="white"); y += 72
     y += 30
-    for i, t in enumerate(plan["tracks"]):
+    rows = list(enumerate(plan["tracks"]))
+    if plan.get("series") == "lofi" and len(rows) > 8:      # 20곡 플리: 현재 곡 주변 7줄만
+        lo = max(0, min(idx - 2, len(rows) - 7)) if idx >= 0 else 0
+        rows = rows[lo:lo + 7]
+    for i, t in rows:
         on = i == idx
         txt = f"{'▶ ' if on else '   '}{t['no']:02d}  {t['title']}"
         txt = wrap(dr, txt, f_mid, W - x - 100)[0]
@@ -101,6 +105,9 @@ def main():
     plan = json.loads((d / "plan.json").read_text(encoding="utf-8"))
     bible = yaml.safe_load(BIBLE_FILE.read_text(encoding="utf-8"))
     project = bible["project"]["name"]
+    lofi = plan.get("series") == "lofi"
+    if lofi:
+        project = f"{project} · {bible.get('lofi', {}).get('name', 'lo-fi')}"
     tracks = [t for t in plan["tracks"] if t.get("audio")]
     if len(tracks) != len(plan["tracks"]):
         raise SystemExit("입고 안 된 곡이 있습니다. ingest.py 먼저 실행하세요.")
@@ -131,9 +138,18 @@ def main():
 
     # 3) 설명란
     tl = "\n".join(chapters)
-    desc = (f"{plan['concept']}\n\n🎧 Tracklist\n{tl}\n\n"
-            f"ℹ️ {bible['project'].get('ai_disclosure','')}\n\n"
-            + " ".join("#" + t.replace(" ", "") for t in bible.get("release", {}).get("tags", [project])[:5]))
+    if lofi:
+        L = bible.get("lofi", {})
+        w = plan.get("weather", {})
+        wline = f"🌦 {w.get('place','')} {w.get('date','')} 저녁 {w.get('evening_ko','')} · {w.get('t_min','')}~{w.get('t_max','')}°C\n\n" if w else ""
+        tags = (plan.get("tags") or []) + L.get("tags_base", [])
+        desc = (f"{plan['concept']}\n\n{wline}🎧 Tracklist\n{tl}\n\n"
+                f"ℹ️ {L.get('ai_disclosure', bible['project'].get('ai_disclosure',''))}\n\n"
+                + " ".join("#" + t.replace(" ", "") for t in list(dict.fromkeys(tags))[:8]))
+    else:
+        desc = (f"{plan['concept']}\n\n🎧 Tracklist\n{tl}\n\n"
+                f"ℹ️ {bible['project'].get('ai_disclosure','')}\n\n"
+                + " ".join("#" + t.replace(" ", "") for t in bible.get("release", {}).get("tags", [project])[:5]))
     (d / "video" / "description.txt").write_text(desc, encoding="utf-8")
     print(f"✅ 풀앨범 영상 → {full}  ({ts(t0)})")
 
@@ -142,6 +158,8 @@ def main():
         return
     hooks = {int(k): float(v) for k, v in (p.split(":") for p in a.hook.split(",") if p)}
     for t in tracks:
+        if lofi and not t.get("want_short"):                 # 로파이는 고른 3곡만 쇼츠
+            continue
         prev = (t.get("short") or {}).get("start")          # 이전에 정한 구간 유지 (CI 재렌더 대비)
         start = hooks.get(t["no"], prev if prev is not None else round(t["duration"] * 0.4, 1))
         start = max(0, min(start, t["duration"] - a.short_len))
