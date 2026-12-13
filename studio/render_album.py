@@ -134,7 +134,11 @@ def main():
          "-vf", "fps=2,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",
          "-tune", "stillimage", "-crf", "20", "-c:a", "aac", "-b:a", "256k",
          "-shortest", "-movflags", "+faststart", str(full)])
-    album_frame(cover, plan, project, -1).convert("RGB").save(d / "video" / "thumbnail.jpg", quality=92)
+    custom = next((d / "art" / f"thumbnail.{e}" for e in ("png", "jpg", "jpeg", "webp") if (d / "art" / f"thumbnail.{e}").exists()), None)
+    if custom:                                              # 직접 만든 16:9 썸네일이 있으면 그대로 사용
+        fit(Image.open(custom).convert("RGB"), 1280, 720).save(d / "video" / "thumbnail.jpg", quality=92)
+    else:
+        album_frame(cover, plan, project, -1).convert("RGB").save(d / "video" / "thumbnail.jpg", quality=92)
 
     # 3) 설명란
     tl = "\n".join(chapters)
