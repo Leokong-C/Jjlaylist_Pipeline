@@ -113,6 +113,7 @@ def main():
     ap.add_argument("--prompts", type=int)
     ap.add_argument("--mock", action="store_true")
     ap.add_argument("--weather-file", help="날씨 JSON을 직접 지정 (Open-Meteo에 못 닿을 때)")
+    ap.add_argument("--raw-file", help="기획 JSON(SCHEMA 형식)을 직접 지정 — API 호출 없이 plan.json 생성")
     a = ap.parse_args()
     bible = yaml.safe_load(BIBLE_FILE.read_text(encoding="utf-8"))
     lofi = bible.get("lofi", {})
@@ -126,7 +127,8 @@ def main():
         raw = mock(w, n)
     elif a.weather_file:
         w = json.loads(open(a.weather_file, encoding="utf-8").read())
-        raw = call_claude(build_prompt(bible, w, n))
+        raw = (json.loads(open(a.raw_file, encoding="utf-8").read()) if a.raw_file
+               else call_claude(build_prompt(bible, w, n)))
     else:
         from weather import forecast
         w = forecast(loc.get("lat", 37.5665), loc.get("lon", 126.9780), loc.get("name", "서울"), a.day)
