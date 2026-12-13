@@ -81,28 +81,34 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
     project = bible["project"]["name"]
     fmt = bible.get("release", {}).get("youtube_title_format", "[FULL ALBUM] {project} - {album}")
     tags = bible.get("release", {}).get("tags") or [project, bible["project"].get("name_en", ""), "플레이리스트"]
-    tags = list(dict.fromkeys([*tags, plan["album_title"]]))
+    lofi = plan.get("series") == "lofi"
+    if lofi:
+        L = bible.get("lofi", {})
+        tags = [*(plan.get("tags") or []), *L.get("tags_base", [])]
+        project = f"{project} · {L.get('name', 'lo-fi')}"
+    tags = list(dict.fromkeys([*tags, plan["album_title"]]))[:30]
+    album_title = plan.get("youtube_title") or fmt.format(project=project, album=plan["album_title"])
     log = plan.setdefault("youtube", {})
     used = 0
     if not log.get("album") and used < budget:
         when = publish_at or next_slot(dt.datetime.now(KST))
         print(f"▶ [{slug}] 풀앨범")
         log["album"] = upload(yt, d / "video" / "full_album.mp4",
-                              body(fmt.format(project=project, album=plan["album_title"]),
+                              body(album_title,
                                    (d / "video" / "description.txt").read_text(encoding="utf-8"), tags, when),
                               d / "video" / "thumbnail.jpg", dry)
         log["album_at"] = when.isoformat(); used += 1
     if log.get("album"):
         base = dt.datetime.fromisoformat(log["album_at"])
-        for i, t in enumerate(plan["tracks"], 1):
+        for i, t in enumerate([x for x in plan["tracks"] if x.get("short")], 1):   # 쇼츠 있는 곡만 하루 1개씩
             key = f"short_{t['no']}"
             if log.get(key) or not t.get("short"):
                 continue
             if used >= budget:
                 print(f"   ⏸ 일일 한도 도달 — 남은 쇼츠는 다음 실행에서 업로드"); break
             print(f"▶ [{slug}] 쇼츠 {t['no']:02d}")
-            desc = (f"{t.get('shorts_caption','')}\n\n풀앨범: https://youtu.be/{log['album']}\n"
-                    f"#shorts #{project.replace(' ','')}")
+            desc = (f"{t.get('shorts_caption','')}\n\n{'1시간 플레이리스트' if lofi else '풀앨범'}: https://youtu.be/{log['album']}\n"
+                    f"#shorts #{project.split(' · ')[0].replace(' ','')}" + (" #로파이 #공부음악" if lofi else ""))
             log[key] = upload(yt, d / t["short"]["file"],
                               body(f"{t['hook_line']} | {project} - {t['title']}", desc, tags,
                                    base + dt.timedelta(days=i)), None, dry)

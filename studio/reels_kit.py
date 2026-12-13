@@ -39,9 +39,7 @@ def build(slug):
     out = Path("reels") / slug
     out.mkdir(parents=True, exist_ok=True)
     items = []
-    for i, t in enumerate(plan["tracks"], 1):
-        if not t.get("short"):
-            continue
+    for i, t in enumerate([x for x in plan["tracks"] if x.get("short")], 1):   # 유튜브 쇼츠와 같은 순서
         when = (base + dt.timedelta(days=i)).astimezone(KST)
         cap = caption(plan, t, project, tags)
         name = f"{t['no']:02d}"
