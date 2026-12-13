@@ -73,5 +73,26 @@ def result(res, run_url):
          f"<div style='font-family:sans-serif;font-size:14px'><p>{icon} <b>{text}</b></p>"
          f"<p>{btn(run_url, '실행 로그 보기', False)}</p></div>")
 
+def reels(kit_file, release_url):
+    """릴스 반자동 키트: 곡별 다운로드 링크 + 예약 시각 + 캡션."""
+    k = json.load(open(kit_file, encoding="utf-8"))
+    base = release_url.replace("/releases/tag/", "/releases/download/")
+    cards = "".join(
+        f"<div style='border:1px solid #d0d7de;border-radius:8px;padding:12px;margin:10px 0'>"
+        f"<b>{i['no']:02d}. {html.escape(i['title'])}</b><br>"
+        f"<span style='color:#57606a'>예약 게시: <b>{i['when_label']}</b> (유튜브 쇼츠 공개와 같은 시각)</span><br>"
+        f"{btn(base + '/' + i['video_name'], '영상 받기')}"
+        f"<pre style='white-space:pre-wrap;background:#f6f8fa;padding:10px;border-radius:6px;font-size:13px'>"
+        f"{html.escape(i['caption'])}</pre></div>"
+        for i in k["items"])
+    body = (f"<div style='font-family:sans-serif;font-size:14px;line-height:1.5'>"
+            f"<h2>📸 인스타 릴스 예약 키트 — {html.escape(k['album'])}</h2>"
+            f"<p>유튜브 업로드가 끝났어요. 아래 {len(k['items'])}개를 인스타 앱에서 <b>예약 게시</b>로 걸어두면 끝입니다.</p>"
+            f"<ol style='color:#57606a;font-size:13px'><li>'영상 받기'로 휴대폰에 저장</li>"
+            f"<li>인스타 + → 릴스 → 영상 선택 → 다음 → 캡션 붙여넣기</li>"
+            f"<li>고급 설정 → <b>AI 정보 라벨</b> 켜기 → <b>이 릴스 예약하기</b> → 시각 지정</li></ol>"
+            f"{cards}<p>{btn(release_url, '전체 파일 보기', False)}{btn(k['album_url'], '풀앨범(유튜브)', False)}</p></div>")
+    send(f"[J_Jlaylist] 📸 릴스 예약 키트 — {k['album']} ({len(k['items'])}개)", body)
+
 if __name__ == "__main__":
-    {"request": request, "result": result}[sys.argv[1]](sys.argv[2], sys.argv[3])
+    {"request": request, "result": result, "reels": reels}[sys.argv[1]](sys.argv[2], sys.argv[3])
