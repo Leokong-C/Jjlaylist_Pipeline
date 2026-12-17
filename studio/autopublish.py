@@ -68,7 +68,7 @@ def prepare(todo, load):
         if not (d / "video" / "full_album.mp4").exists() or not any((d / "shorts").glob("*.mp4")):
             subprocess.run([sys.executable, "render_album.py", "--slug", d.name], check=True)
         plan = load(d); log = plan.get("youtube", {})
-        album_at = log.get("album_at") or publish.next_slot(dt.datetime.now(publish.KST)).isoformat()
+        album_at = log.get("album_at") or publish.album_slot(plan, dt.datetime.now(publish.KST)).isoformat()
         out.append({"slug": d.name, "album": plan["album_title"], "approved": bool(plan.get("approved")),
                     "album_uploaded": bool(log.get("album")), "album_at": album_at[:16].replace("T", " "),
                     "tracks": [{"no": t["no"], "title": t["title"], "hook": t.get("hook_line", ""),

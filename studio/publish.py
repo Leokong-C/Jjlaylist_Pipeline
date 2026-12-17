@@ -47,6 +47,15 @@ def next_slot(after: dt.datetime) -> dt.datetime:
     slot = (after + dt.timedelta(days=1)).astimezone(KST).replace(hour=PUBLISH_HOUR, minute=0, second=0, microsecond=0)
     return slot
 
+def album_slot(plan, now: dt.datetime) -> dt.datetime:
+    """날씨 로파이는 그 날씨의 날짜 21시에 공개 (이미 1시간 안쪽으로 지났으면 다음 슬롯)."""
+    w = (plan.get("weather") or {}).get("date")
+    if plan.get("series") == "lofi" and w:
+        slot = dt.datetime.fromisoformat(w).replace(hour=PUBLISH_HOUR, tzinfo=KST)
+        if slot > now + dt.timedelta(minutes=30):
+            return slot
+    return next_slot(now)
+
 def body(title, desc, tags, when):
     return {"snippet": {"title": title[:100], "description": desc[:5000], "tags": tags,
                         "categoryId": "10", "defaultLanguage": "ko", "defaultAudioLanguage": "ko"},
@@ -91,7 +100,7 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
     log = plan.setdefault("youtube", {})
     used = 0
     if not log.get("album") and used < budget:
-        when = publish_at or next_slot(dt.datetime.now(KST))
+        when = publish_at or album_slot(plan, dt.datetime.now(KST))
         print(f"▶ [{slug}] 풀앨범")
         log["album"] = upload(yt, d / "video" / "full_album.mp4",
                               body(album_title,
