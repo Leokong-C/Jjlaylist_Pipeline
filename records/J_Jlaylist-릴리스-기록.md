@@ -12,6 +12,34 @@ updated: 2026-12-17
 > `tools/log_release.py`가 `studio/releases/*/plan.json`에서 만든다. 손으로 고치지 말고 plan.json을 고칠 것.
 > 전자책 원고 9장([[J_Jlaylist-전자책-원고]])의 사례 자료.
 
+## 하루 종일 흐렸던 일요일, 월요일을 펴둔 책상  `lofi-20261220-overcast-sunday-night`
+
+- 기획일: 2026-12-17 · 곡 수: 20 · 총 길이: 58:42
+- 콘셉트: 하루 종일 낮은 구름이 덮였던 서울의 일요일, 해가 지고 나면 구름이 옅어지면서 기온이 영하로 내려갑니다. 주말이 끝나가는 아쉬움을 접어두고, 다음 주 할 일을 미리 펼쳐 둔 책상 앞에서 천천히 집중을 끌어올리는 1시간. 흐린 겨울 하루의 조용하고 포근한 공기를 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Slatehush |  | — | 2:38 | — |
+| 2 | lofi | Lowceiling |  | — | 2:54 | — |
+| 3 | lofi | Greywick |  | — | 2:59 | — |
+| 4 | lofi | Cloudbound |  | — | 3:18 | — |
+| 5 | lofi | Planwell |  | — | 2:38 | — |
+| 6 | lofi | Sundayfold |  | — | 2:42 | — |
+| 7 | lofi | Duskdraft |  | — | 3:25 | — |
+| 8 | lofi | Mutelight |  | — | 3:03 | — |
+| 9 | lofi | Overtide |  | — | 3:22 | — |
+| 10 | lofi | Paperhaze |  | — | 3:08 | — |
+| 11 | lofi | Hallowind |  | — | 2:59 | — |
+| 12 | lofi | Graypane |  | — | 2:53 | — |
+| 13 | lofi | Weekend's End |  | — | 2:48 | — |
+| 14 | lofi | Ledgerlight |  | — | 2:59 | — |
+| 15 | lofi | Barleysteam |  | — | 3:02 | — |
+| 16 | lofi | Teahold |  | — | 2:56 | — |
+| 17 | lofi | Nightveil |  | — | 2:39 | — |
+| 18 | lofi | Softgrey |  | — | 2:44 | — |
+| 19 | lofi | Mondayeve |  | — | 2:43 | — |
+| 20 | lofi | Stillcloud |  | — | 2:53 | — |
+
 ## 구름이 걷힌 금요일 밤의 책상  `lofi-20261218-clearing-friday-night`
 
 - 기획일: 2026-12-13 · 곡 수: 20 · 총 길이: 60:59
