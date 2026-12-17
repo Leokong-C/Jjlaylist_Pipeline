@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: studio-publish
+  group: studio-reels-kit
   cancel-in-progress: false
 
 jobs:
