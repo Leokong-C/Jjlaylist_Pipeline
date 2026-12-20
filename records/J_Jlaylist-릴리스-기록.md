@@ -16,14 +16,15 @@ updated: 2026-12-20
 
 - 기획일: 2026-12-17 · 곡 수: 20 · 총 길이: 58:42
 - 콘셉트: 하루 종일 낮은 구름이 덮였던 서울의 일요일, 해가 지고 나면 구름이 옅어지면서 기온이 영하로 내려갑니다. 주말이 끝나가는 아쉬움을 접어두고, 다음 주 할 일을 미리 펼쳐 둔 책상 앞에서 천천히 집중을 끌어올리는 1시간. 흐린 겨울 하루의 조용하고 포근한 공기를 담았습니다.
+- 풀앨범: https://youtu.be/y1UQof5d5DU (공개 2026-12-20 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Slatehush |  | — | 2:38 | — |
+| 1 | lofi | Slatehush |  | — | 2:38 | https://youtu.be/0v_3PH8L9N0 |
 | 2 | lofi | Lowceiling |  | — | 2:54 | — |
 | 3 | lofi | Greywick |  | — | 2:59 | — |
 | 4 | lofi | Cloudbound |  | — | 3:18 | — |
-| 5 | lofi | Planwell |  | — | 2:38 | — |
+| 5 | lofi | Planwell |  | — | 2:38 | https://youtu.be/m6wxksu1GwM |
 | 6 | lofi | Sundayfold |  | — | 2:42 | — |
 | 7 | lofi | Duskdraft |  | — | 3:25 | — |
 | 8 | lofi | Mutelight |  | — | 3:03 | — |
@@ -33,7 +34,7 @@ updated: 2026-12-20
 | 12 | lofi | Graypane |  | — | 2:53 | — |
 | 13 | lofi | Weekend's End |  | — | 2:48 | — |
 | 14 | lofi | Ledgerlight |  | — | 2:59 | — |
-| 15 | lofi | Barleysteam |  | — | 3:02 | — |
+| 15 | lofi | Barleysteam |  | — | 3:02 | https://youtu.be/j-WP2ItlaNM |
 | 16 | lofi | Teahold |  | — | 2:56 | — |
 | 17 | lofi | Nightveil |  | — | 2:39 | — |
 | 18 | lofi | Softgrey |  | — | 2:44 | — |
@@ -44,20 +45,21 @@ updated: 2026-12-20
 
 - 기획일: 2026-12-13 · 곡 수: 20 · 총 길이: 60:59
 - 콘셉트: 하루 종일 흐렸던 서울의 수요일, 밤이 깊어질수록 구름이 걷히고 차가운 창밖으로 별이 하나둘 보이기 시작합니다. 한 주의 한가운데, 라디에이터가 낮게 웅웅거리는 방에서 식어가는 커피를 옆에 두고 남은 일을 정리하는 1시간. 흐린 저녁의 여운에서 맑게 갠 밤의 몰입까지, 그날 저녁 하늘을 그대로 담았습니다.
+- 풀앨범: https://youtu.be/d5jAXWqE9qc (공개 2026-12-23 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Graylull |  | — | 3:04 | — |
+| 1 | lofi | Graylull |  | — | 3:04 | https://youtu.be/vvPRoeMZ940 |
 | 2 | lofi | Overcastle |  | — | 2:54 | — |
 | 3 | lofi | Dimmerlane |  | — | 2:58 | — |
 | 4 | lofi | Mistletrace |  | — | 2:50 | — |
 | 5 | lofi | Inkhaven |  | — | 2:43 | — |
 | 6 | lofi | Leaflow |  | — | 2:52 | — |
-| 7 | lofi | Cloudrift |  | — | 2:49 | — |
+| 7 | lofi | Cloudrift |  | — | 2:49 | https://youtu.be/NC-8IeX-Dm4 |
 | 8 | lofi | Breakglow |  | — | 2:50 | — |
 | 9 | lofi | Deskhum |  | — | 3:14 | — |
 | 10 | lofi | Steadwick |  | — | 3:20 | — |
-| 11 | lofi | Starseam |  | — | 3:04 | — |
+| 11 | lofi | Starseam |  | — | 3:04 | https://youtu.be/9GKdQQSyh9k |
 | 12 | lofi | Frostwhile |  | — | 3:13 | — |
 | 13 | lofi | Nightledger |  | — | 2:57 | — |
 | 14 | lofi | Paperpulse |  | — | 3:07 | — |
