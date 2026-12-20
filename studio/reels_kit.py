@@ -54,6 +54,44 @@ def build(slug):
     print(json.dumps({"slug": slug, "n": len(items)}, ensure_ascii=False))
 
 
+def feed(out_dir):
+    """키트가 만들어진 모든 릴리스의 릴스 예약 목록 → 공개 JSON/MD (Muse 같은 에이전트가 매일 읽어 예약)."""
+    bible = yaml.safe_load(BIBLE_FILE.read_text(encoding="utf-8"))
+    project, tags = bible["project"]["name"], bible.get("release", {}).get("tags", [])
+    now = dt.datetime.now(KST)
+    items = []
+    for f in sorted(RELEASES_DIR.glob("*/plan.json")):
+        plan = json.loads(f.read_text(encoding="utf-8"))
+        kit = plan.get("instagram", {}).get("kit")
+        yt = plan.get("youtube", {})
+        if not kit or not yt.get("album_at"):
+            continue
+        slug = f.parent.name
+        base = dt.datetime.fromisoformat(yt["album_at"])
+        dl = kit.replace("/releases/tag/", "/releases/download/")
+        for i, t in enumerate([x for x in plan["tracks"] if x.get("short")], 1):
+            when = (base + dt.timedelta(days=i)).astimezone(KST)
+            items.append({"id": f"{slug}#{t['no']:02d}", "publish_at": when.isoformat(timespec="minutes"),
+                          "status": "upcoming" if when > now else "past",
+                          "video_url": f"{dl}/{slug}_{t['no']:02d}.mp4",
+                          "caption": caption(plan, t, project, tags), "ai_label": True,
+                          "youtube_short": f"https://youtube.com/shorts/{yt.get('short_' + str(t['no']), '')}",
+                          "album": plan["album_title"]})
+    items.sort(key=lambda x: x["publish_at"])
+    out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
+    (out / "feed.json").write_text(json.dumps({"account": "@j_jlaylist", "timezone": "Asia/Seoul",
+        "updated": now.isoformat(timespec="minutes"), "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
+    md = ["# @j_jlaylist 릴스 예약 목록 (자동 생성)", "",
+          f"갱신: {now:%Y-%m-%d %H:%M} KST · 기계용: `feed.json`", ""]
+    for x in items:
+        if x["status"] != "upcoming":
+            continue
+        md += [f"## {x['publish_at'][:16].replace('T', ' ')} — {x['album']} ({x['id']})", "",
+               f"- 영상: {x['video_url']}", "- AI 정보 라벨: 켜기", "", "```", x["caption"], "```", ""]
+    (out / "FEED.md").write_text("\n".join(md), encoding="utf-8")
+    print(f"feed: {len(items)}개 ({sum(x['status'] == 'upcoming' for x in items)}개 예정)")
+
+
 def mark(slug, url):
     p = RELEASES_DIR / slug / "plan.json"
     plan = json.loads(p.read_text(encoding="utf-8"))
@@ -66,6 +104,7 @@ def main():
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--build")
     ap.add_argument("--mark", nargs=2)
+    ap.add_argument("--feed", metavar="OUT_DIR")
     a = ap.parse_args()
     if a.list:
         for x in sorted(RELEASES_DIR.glob("*/plan.json")):
@@ -75,6 +114,8 @@ def main():
         build(a.build)
     elif a.mark:
         mark(*a.mark)
+    elif a.feed:
+        feed(a.feed)
     else:
         ap.print_help(); sys.exit(1)
 
