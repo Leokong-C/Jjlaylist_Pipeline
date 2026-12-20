@@ -62,7 +62,11 @@
       "shorts_caption": "구름 낮게 깔린 일요일 밤, 월요일을 미리 준비하는 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 157.62
+      "duration": 157.62,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 63.0
+      }
     },
     {
       "no": 2,
@@ -105,7 +109,11 @@
       "shorts_caption": "주말이 끝나기 전, 다음 주 할 일을 정리하며 듣는 로파이.",
       "want_short": true,
       "audio": "audio/05.mp3",
-      "duration": 158.43
+      "duration": 158.43,
+      "short": {
+        "file": "shorts/05.mp4",
+        "start": 63.4
+      }
     },
     {
       "no": 6,
@@ -208,7 +216,11 @@
       "shorts_caption": "기온 영하 1도, 겨울 일요일 밤 따뜻한 차와 함께 듣는 잔잔한 로파이.",
       "want_short": true,
       "audio": "audio/15.mp3",
-      "duration": 182.44
+      "duration": 182.44,
+      "short": {
+        "file": "shorts/15.mp4",
+        "start": 73.0
+      }
     },
     {
       "no": 16,
@@ -261,5 +273,11 @@
       "duration": 172.51
     }
   ],
-  "created": "2026-12-17T21:46:52"
+  "created": "2026-12-17T21:46:52",
+  "approved": true,
+  "youtube": {
+    "album": "y1UQof5d5DU",
+    "album_at": "2026-12-20T21:00:00+09:00",
+    "short_1": "0v_3PH8L9N0"
+  }
 }

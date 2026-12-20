@@ -62,7 +62,11 @@
       "shorts_caption": "하루 종일 흐렸던 수요일 저녁, 한 주의 한가운데에서 듣는 공부 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 184.24
+      "duration": 184.24,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 73.7
+      }
     },
     {
       "no": 2,
@@ -125,7 +129,11 @@
       "shorts_caption": "창밖 구름이 걷히고 별이 보이기 시작할 때 듣는 집중 로파이.",
       "want_short": true,
       "audio": "audio/07.mp3",
-      "duration": 168.59
+      "duration": 168.59,
+      "short": {
+        "file": "shorts/07.mp4",
+        "start": 67.4
+      }
     },
     {
       "no": 8,
@@ -168,7 +176,11 @@
       "shorts_caption": "밤늦게 구름이 걷히고 별이 보이는 겨울밤 창가에서 듣는 잔잔한 로파이.",
       "want_short": true,
       "audio": "audio/11.mp3",
-      "duration": 183.67
+      "duration": 183.67,
+      "short": {
+        "file": "shorts/11.mp4",
+        "start": 73.5
+      }
     },
     {
       "no": 12,
@@ -261,5 +273,13 @@
       "duration": 179.23
     }
   ],
-  "created": "2026-12-13T12:18:20"
+  "created": "2026-12-13T12:18:20",
+  "approved": true,
+  "youtube": {
+    "album": "d5jAXWqE9qc",
+    "album_at": "2026-12-23T21:00:00+09:00",
+    "short_1": "vvPRoeMZ940",
+    "short_7": "NC-8IeX-Dm4",
+    "short_11": "9GKdQQSyh9k"
+  }
 }
