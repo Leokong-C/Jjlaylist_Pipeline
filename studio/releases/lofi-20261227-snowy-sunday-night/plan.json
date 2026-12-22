@@ -1,0 +1,225 @@
+{
+  "series": "lofi",
+  "album_title": "소복소복 눈 내리는 일요일 밤의 책상",
+  "album_title_en": "",
+  "youtube_title": "❄️ 소복소복 눈 내리는 일요일 밤의 책상 | 오늘의 날씨 로파이 (가사X)",
+  "slug": "lofi-20261227-snowy-sunday-night",
+  "concept": "한파가 이어지던 주말 끝, 일요일 저녁부터 서울에 눈이 내리기 시작합니다. 영하 1도 안팎, 창밖 가로등 불빛 사이로 눈송이가 천천히 쌓이고 방 안은 더 조용해집니다. 소리를 흡수하는 눈처럼, 잡생각을 덮고 다음 주를 준비하는 1시간을 담았습니다.",
+  "cover_prompt": "Cozy study desk by a window on a snowy Sunday night, snow falling softly past a warm street lamp, snow piling on the sill, lo-fi anime background art",
+  "tags": [
+    "로파이",
+    "공부음악",
+    "눈 오는 날",
+    "눈 오는 밤 로파이",
+    "겨울 로파이",
+    "일요일밤",
+    "작업용 BGM",
+    "집중 플레이리스트",
+    "가사없는 음악",
+    "오늘의 날씨"
+  ],
+  "weather": {
+    "place": "서울",
+    "date": "2026-12-27",
+    "weekday": "일",
+    "season": "winter",
+    "day_ko": "눈",
+    "day_en": "snow",
+    "evening_ko": "눈",
+    "evening_en": "snow showers",
+    "emoji": "❄️",
+    "t_min": -11.5,
+    "t_max": -0.3,
+    "evening_temp": -1.1,
+    "precip_mm": 2.5,
+    "precip_prob": 0,
+    "snow_cm": 1.75,
+    "wind_max": 0,
+    "sunset": "17:20",
+    "source": "Open-Meteo (2026-12-22 22시 조회, 5일 전 예보)"
+  },
+  "prompts": [
+    "instrumental lo-fi hip hop, first snowflakes on a Sunday evening, soft Rhodes chords, gentle celesta, muffled brushed drums, warm bass, vinyl crackle, very faint soft wind outside, hushed and cozy, 68 BPM, no vocals, no humming",
+    "instrumental chillhop, snow muffling the city, felt piano with soft vibraphone, dusty low drums, round upright-style bass, warm tape saturation, quiet and intimate, 72 BPM, no vocals",
+    "instrumental lo-fi, settling in as snow piles up, music box motif over warm pads, light rim clicks, deep soft bass, page-turning textures, calm focus, 74 BPM, no vocals",
+    "instrumental lo-fi hip hop, steady focus, smooth electric piano riff with jazzy chords, soft snow-crunch-like shaker, warm bass, quiet head-nod drums, vinyl dust, 80 BPM, no vocals",
+    "instrumental chillhop, deep work in a snowbound room, Wurlitzer chords, soft glockenspiel accents, walking bass, brushed snare, minimal changes, grounded and warm, 78 BPM, no vocals",
+    "instrumental lo-fi, streetlight and falling snow, nylon guitar arpeggios with soft piano, gentle kick and shaker, warm bass, faint soft wind, introspective, 75 BPM, no vocals",
+    "instrumental lo-fi hip hop, late Sunday momentum, mellow jazz guitar lead kept soft, Rhodes comping, gentle punchy drums, warm bass, tape wow, productive and cozy, 82 BPM, no vocals",
+    "instrumental chillhop, warm tea break while it snows, soft felt piano melody, upright bass, brush drums, radiator hum and clock ticking far in the background, homely, 72 BPM, no vocals",
+    "instrumental lo-fi, winding down, slow electric piano melody, airy pads, tiny celesta twinkles like snowflakes, very soft drums, round bass, peaceful, 66 BPM, no vocals",
+    "instrumental lo-fi ambient chillhop, the snow keeps falling, gentle Rhodes and soft guitar harmonics, minimal kick and brushes, warm bass fading, deep silent snowy hush, restful closing mood, 64 BPM, no vocals"
+  ],
+  "tracks": [
+    {
+      "no": 1,
+      "title": "Firstflake",
+      "prompt": 1,
+      "style": "instrumental lo-fi hip hop, first snowflakes on a Sunday evening, soft Rhodes chords, gentle celesta, muffled brushed drums, warm bass, vinyl crackle, very faint soft wind outside, hushed and cozy, 68 BPM, no vocals, no humming",
+      "role": "lofi",
+      "lyrics": "",
+      "hook_line": "눈 오는 일요일 밤, 책상 앞 1시간",
+      "shorts_caption": "일요일 저녁부터 내리는 눈, 창가에서 듣는 잔잔한 로파이.",
+      "want_short": true
+    },
+    {
+      "no": 2,
+      "title": "Hushfall",
+      "prompt": 1,
+      "style": "instrumental lo-fi hip hop, first snowflakes on a Sunday evening, soft Rhodes chords, gentle celesta, muffled brushed drums, warm bass, vinyl crackle, very faint soft wind outside, hushed and cozy, 68 BPM, no vocals, no humming",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 3,
+      "title": "Muffleway",
+      "prompt": 2,
+      "style": "instrumental chillhop, snow muffling the city, felt piano with soft vibraphone, dusty low drums, round upright-style bass, warm tape saturation, quiet and intimate, 72 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 4,
+      "title": "Lampsnow",
+      "prompt": 2,
+      "style": "instrumental chillhop, snow muffling the city, felt piano with soft vibraphone, dusty low drums, round upright-style bass, warm tape saturation, quiet and intimate, 72 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 5,
+      "title": "Drifthold",
+      "prompt": 3,
+      "style": "instrumental lo-fi, settling in as snow piles up, music box motif over warm pads, light rim clicks, deep soft bass, page-turning textures, calm focus, 74 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 6,
+      "title": "Sillwhite",
+      "prompt": 3,
+      "style": "instrumental lo-fi, settling in as snow piles up, music box motif over warm pads, light rim clicks, deep soft bass, page-turning textures, calm focus, 74 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 7,
+      "title": "Snowledger",
+      "prompt": 4,
+      "style": "instrumental lo-fi hip hop, steady focus, smooth electric piano riff with jazzy chords, soft snow-crunch-like shaker, warm bass, quiet head-nod drums, vinyl dust, 80 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": "",
+      "hook_line": "눈이 소리를 덮는 시간, 집중 ON",
+      "shorts_caption": "눈이 도시 소리를 덮을 때 듣는 집중 로파이.",
+      "want_short": true
+    },
+    {
+      "no": 8,
+      "title": "Quietcrunch",
+      "prompt": 4,
+      "style": "instrumental lo-fi hip hop, steady focus, smooth electric piano riff with jazzy chords, soft snow-crunch-like shaker, warm bass, quiet head-nod drums, vinyl dust, 80 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 9,
+      "title": "Whitehour",
+      "prompt": 5,
+      "style": "instrumental chillhop, deep work in a snowbound room, Wurlitzer chords, soft glockenspiel accents, walking bass, brushed snare, minimal changes, grounded and warm, 78 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 10,
+      "title": "Frostdesk",
+      "prompt": 5,
+      "style": "instrumental chillhop, deep work in a snowbound room, Wurlitzer chords, soft glockenspiel accents, walking bass, brushed snare, minimal changes, grounded and warm, 78 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 11,
+      "title": "Lamplight Flurry",
+      "prompt": 6,
+      "style": "instrumental lo-fi, streetlight and falling snow, nylon guitar arpeggios with soft piano, gentle kick and shaker, warm bass, faint soft wind, introspective, 75 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 12,
+      "title": "Flakewalk",
+      "prompt": 6,
+      "style": "instrumental lo-fi, streetlight and falling snow, nylon guitar arpeggios with soft piano, gentle kick and shaker, warm bass, faint soft wind, introspective, 75 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 13,
+      "title": "Sundrift",
+      "prompt": 7,
+      "style": "instrumental lo-fi hip hop, late Sunday momentum, mellow jazz guitar lead kept soft, Rhodes comping, gentle punchy drums, warm bass, tape wow, productive and cozy, 82 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 14,
+      "title": "Inkflurry",
+      "prompt": 7,
+      "style": "instrumental lo-fi hip hop, late Sunday momentum, mellow jazz guitar lead kept soft, Rhodes comping, gentle punchy drums, warm bass, tape wow, productive and cozy, 82 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 15,
+      "title": "Kettlesnow",
+      "prompt": 8,
+      "style": "instrumental chillhop, warm tea break while it snows, soft felt piano melody, upright bass, brush drums, radiator hum and clock ticking far in the background, homely, 72 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": "",
+      "hook_line": "눈 내리는 창가, 차 한 잔",
+      "shorts_caption": "눈 오는 밤 따뜻한 차와 함께 쉬어가는 로파이.",
+      "want_short": true
+    },
+    {
+      "no": 16,
+      "title": "Mittenwarm",
+      "prompt": 8,
+      "style": "instrumental chillhop, warm tea break while it snows, soft felt piano melody, upright bass, brush drums, radiator hum and clock ticking far in the background, homely, 72 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 17,
+      "title": "Softpile",
+      "prompt": 9,
+      "style": "instrumental lo-fi, winding down, slow electric piano melody, airy pads, tiny celesta twinkles like snowflakes, very soft drums, round bass, peaceful, 66 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 18,
+      "title": "Nightfleece",
+      "prompt": 9,
+      "style": "instrumental lo-fi, winding down, slow electric piano melody, airy pads, tiny celesta twinkles like snowflakes, very soft drums, round bass, peaceful, 66 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 19,
+      "title": "Blanketcity",
+      "prompt": 10,
+      "style": "instrumental lo-fi ambient chillhop, the snow keeps falling, gentle Rhodes and soft guitar harmonics, minimal kick and brushes, warm bass fading, deep silent snowy hush, restful closing mood, 64 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 20,
+      "title": "Stillsnow",
+      "prompt": 10,
+      "style": "instrumental lo-fi ambient chillhop, the snow keeps falling, gentle Rhodes and soft guitar harmonics, minimal kick and brushes, warm bass fading, deep silent snowy hush, restful closing mood, 64 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    }
+  ],
+  "created": "2026-12-22T22:32:24"
+}
