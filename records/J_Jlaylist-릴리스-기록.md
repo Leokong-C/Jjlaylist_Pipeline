@@ -12,33 +12,61 @@ updated: 2026-12-22
 > `tools/log_release.py`가 `studio/releases/*/plan.json`에서 만든다. 손으로 고치지 말고 plan.json을 고칠 것.
 > 전자책 원고 9장([[J_Jlaylist-전자책-원고]])의 사례 자료.
 
+## 올해의 마지막 밤, 마지막 페이지를 넘기는 책상  `lofi-20261231-last-night-of-the-year`
+
+- 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 59:38
+- 콘셉트: 흐리고 차가운 서울의 12월 31일, 기온은 영하 4도 안팎으로 내려가고 거리는 카운트다운을 기다리며 들떠 있습니다. 그 소란에서 한 발 떨어져, 올해 적어 둔 노트의 마지막 페이지를 천천히 넘기고 내년 첫 장에 한 줄을 적는 1시간. 조용히 한 해를 닫고 싶은 당신을 위해 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Yearsedge |  | — | 2:58 | — |
+| 2 | lofi | Lastleaf |  | — | 2:50 | — |
+| 3 | lofi | Rewindpage |  | — | 3:12 | — |
+| 4 | lofi | Twelvemonths |  | — | 3:03 | — |
+| 5 | lofi | Awayfromnoise |  | — | 2:47 | — |
+| 6 | lofi | Softcount |  | — | 2:44 | — |
+| 7 | lofi | Closingnotes |  | — | 3:20 | — |
+| 8 | lofi | Ledgerend |  | — | 2:54 | — |
+| 9 | lofi | Finalhour |  | — | 3:08 | — |
+| 10 | lofi | Graycalendar |  | — | 3:09 | — |
+| 11 | lofi | Citywait |  | — | 2:45 | — |
+| 12 | lofi | Coldlantern |  | — | 3:06 | — |
+| 13 | lofi | Towardmidnight |  | — | 3:08 | — |
+| 14 | lofi | Freshink |  | — | 3:40 | — |
+| 15 | lofi | Clocktea |  | — | 2:50 | — |
+| 16 | lofi | Lookback |  | — | 3:05 | — |
+| 17 | lofi | Nearlynew |  | — | 2:46 | — |
+| 18 | lofi | Quietwish |  | — | 2:43 | — |
+| 19 | lofi | Firstline |  | — | 2:58 | — |
+| 20 | lofi | Newleaf |  | — | 2:32 | — |
+
 ## 소복소복 눈 내리는 일요일 밤의 책상  `lofi-20261227-snowy-sunday-night`
 
-- 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: —
+- 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 59:22
 - 콘셉트: 한파가 이어지던 주말 끝, 일요일 저녁부터 서울에 눈이 내리기 시작합니다. 영하 1도 안팎, 창밖 가로등 불빛 사이로 눈송이가 천천히 쌓이고 방 안은 더 조용해집니다. 소리를 흡수하는 눈처럼, 잡생각을 덮고 다음 주를 준비하는 1시간을 담았습니다.
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Firstflake |  | — | — | — |
-| 2 | lofi | Hushfall |  | — | — | — |
-| 3 | lofi | Muffleway |  | — | — | — |
-| 4 | lofi | Lampsnow |  | — | — | — |
-| 5 | lofi | Drifthold |  | — | — | — |
-| 6 | lofi | Sillwhite |  | — | — | — |
-| 7 | lofi | Snowledger |  | — | — | — |
-| 8 | lofi | Quietcrunch |  | — | — | — |
-| 9 | lofi | Whitehour |  | — | — | — |
-| 10 | lofi | Frostdesk |  | — | — | — |
-| 11 | lofi | Lamplight Flurry |  | — | — | — |
-| 12 | lofi | Flakewalk |  | — | — | — |
-| 13 | lofi | Sundrift |  | — | — | — |
-| 14 | lofi | Inkflurry |  | — | — | — |
-| 15 | lofi | Kettlesnow |  | — | — | — |
-| 16 | lofi | Mittenwarm |  | — | — | — |
-| 17 | lofi | Softpile |  | — | — | — |
-| 18 | lofi | Nightfleece |  | — | — | — |
-| 19 | lofi | Blanketcity |  | — | — | — |
-| 20 | lofi | Stillsnow |  | — | — | — |
+| 1 | lofi | Firstflake |  | — | 3:05 | — |
+| 2 | lofi | Hushfall |  | — | 2:47 | — |
+| 3 | lofi | Muffleway |  | — | 3:13 | — |
+| 4 | lofi | Lampsnow |  | — | 2:58 | — |
+| 5 | lofi | Drifthold |  | — | 2:38 | — |
+| 6 | lofi | Sillwhite |  | — | 2:45 | — |
+| 7 | lofi | Snowledger |  | — | 2:57 | — |
+| 8 | lofi | Quietcrunch |  | — | 3:07 | — |
+| 9 | lofi | Whitehour |  | — | 2:58 | — |
+| 10 | lofi | Frostdesk |  | — | 2:52 | — |
+| 11 | lofi | Lamplight Flurry |  | — | 2:48 | — |
+| 12 | lofi | Flakewalk |  | — | 3:18 | — |
+| 13 | lofi | Sundrift |  | — | 2:59 | — |
+| 14 | lofi | Inkflurry |  | — | 3:08 | — |
+| 15 | lofi | Kettlesnow |  | — | 3:24 | — |
+| 16 | lofi | Mittenwarm |  | — | 2:42 | — |
+| 17 | lofi | Softpile |  | — | 2:52 | — |
+| 18 | lofi | Nightfleece |  | — | 2:52 | — |
+| 19 | lofi | Blanketcity |  | — | 2:53 | — |
+| 20 | lofi | Stillsnow |  | — | 3:06 | — |
 
 ## 별이 또렷한 영하 7도의 크리스마스 밤  `lofi-20261225-clear-christmas-night`
 
