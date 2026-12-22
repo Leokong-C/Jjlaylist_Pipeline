@@ -62,7 +62,11 @@
       "shorts_caption": "들뜬 거리 대신 조용한 책상을 고른 크리스마스 밤의 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 182.88
+      "duration": 182.88,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 73.2
+      }
     },
     {
       "no": 2,
@@ -125,7 +129,11 @@
       "shorts_caption": "맑게 갠 영하의 크리스마스 밤, 창가에서 듣는 집중 로파이.",
       "want_short": true,
       "audio": "audio/07.mp3",
-      "duration": 186.88
+      "duration": 186.88,
+      "short": {
+        "file": "shorts/07.mp4",
+        "start": 74.8
+      }
     },
     {
       "no": 8,
@@ -208,7 +216,11 @@
       "shorts_caption": "트리 전구 옆에서 코코아 한 잔과 함께 듣는 포근한 로파이.",
       "want_short": true,
       "audio": "audio/15.mp3",
-      "duration": 197.36
+      "duration": 197.36,
+      "short": {
+        "file": "shorts/15.mp4",
+        "start": 78.9
+      }
     },
     {
       "no": 16,
@@ -261,5 +273,13 @@
       "duration": 169.8
     }
   ],
-  "created": "2026-12-22T06:39:16"
+  "created": "2026-12-22T06:39:16",
+  "approved": true,
+  "youtube": {
+    "album": "xlzOOerwtq4",
+    "album_at": "2026-12-25T21:00:00+09:00",
+    "short_1": "TtFdyx_PhVI",
+    "short_7": "l6ZZpNyMZgk",
+    "short_15": "Ii5RLWNxpWc"
+  }
 }
