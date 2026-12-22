@@ -4,13 +4,41 @@ tags:
   - 릴리스
   - 전자책
 up: "[[J_Jlaylist-MOC]]"
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 # 릴리스 기록 (자동 생성)
 
 > `tools/log_release.py`가 `studio/releases/*/plan.json`에서 만든다. 손으로 고치지 말고 plan.json을 고칠 것.
 > 전자책 원고 9장([[J_Jlaylist-전자책-원고]])의 사례 자료.
+
+## 별이 또렷한 영하 7도의 크리스마스 밤  `lofi-20261225-clear-christmas-night`
+
+- 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 60:02
+- 콘셉트: 오후까지 흐렸던 서울의 크리스마스, 해가 지자 하늘이 말갛게 개고 기온이 영하 7도까지 뚝 떨어집니다. 공기가 차가울수록 별은 더 또렷해지고, 창가의 작은 트리 전구와 따뜻한 코코아 옆에서 올해의 마지막 페이지들을 천천히 넘기는 1시간. 들뜬 거리 대신 조용한 책상을 고른 당신의 크리스마스를 위해 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Tinselhush |  | — | 3:03 | — |
+| 2 | lofi | Clearnoel |  | — | 2:58 | — |
+| 3 | lofi | Emberstar |  | — | 3:05 | — |
+| 4 | lofi | Frostwick |  | — | 2:57 | — |
+| 5 | lofi | Giftwrap |  | — | 2:38 | — |
+| 6 | lofi | Pinequill |  | — | 2:40 | — |
+| 7 | lofi | Sleighless |  | — | 3:07 | — |
+| 8 | lofi | Cocoaline |  | — | 3:19 | — |
+| 9 | lofi | Garland |  | — | 3:24 | — |
+| 10 | lofi | Twinkledesk |  | — | 2:59 | — |
+| 11 | lofi | Starfrost |  | — | 3:03 | — |
+| 12 | lofi | Coldglass |  | — | 2:51 | — |
+| 13 | lofi | Yuleledger |  | — | 3:10 | — |
+| 14 | lofi | Wrappaper |  | — | 3:07 | — |
+| 15 | lofi | Marshmallow |  | — | 3:17 | — |
+| 16 | lofi | Hearthnote |  | — | 3:07 | — |
+| 17 | lofi | Midnight Pine |  | — | 2:41 | — |
+| 18 | lofi | Lastribbon |  | — | 2:47 | — |
+| 19 | lofi | Stillnoel |  | — | 2:58 | — |
+| 20 | lofi | Yearsend |  | — | 2:50 | — |
 
 ## 하루 종일 흐렸던 일요일, 월요일을 펴둔 책상  `lofi-20261220-overcast-sunday-night`
 
