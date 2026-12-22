@@ -1,6 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-22 22:54 KST · 기계용: `feed.json`
+갱신: 2026-12-22 23:10 KST · 기계용: `feed.json`
 
 ## 2026-12-23 21:00 — 하루 종일 흐렸던 일요일, 월요일을 펴둔 책상 (lofi-20261220-overcast-sunday-night#15)
 
@@ -126,4 +126,112 @@ Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다
 Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
 
 #로파이 #공부음악 #크리스마스로파이 #크리스마스공부 #겨울밤로파이 #캐럴없는크리스마스 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악
+```
+
+## 2026-12-28 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#01)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261227-snowy-sunday-night/lofi-20261227-snowy-sunday-night_01.mp4
+- AI 정보 라벨: 켜기
+
+```
+눈 오는 일요일 밤, 책상 앞 1시간
+
+일요일 저녁부터 내리는 눈, 창가에서 듣는 잔잔한 로파이.
+
+🌦 오늘의 날씨 로파이 · 『소복소복 눈 내리는 일요일 밤의 책상』 — Firstflake
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #눈오는날 #눈오는밤로파이 #겨울로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악
+```
+
+## 2026-12-29 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#07)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261227-snowy-sunday-night/lofi-20261227-snowy-sunday-night_07.mp4
+- AI 정보 라벨: 켜기
+
+```
+눈이 소리를 덮는 시간, 집중 ON
+
+눈이 도시 소리를 덮을 때 듣는 집중 로파이.
+
+🌦 오늘의 날씨 로파이 · 『소복소복 눈 내리는 일요일 밤의 책상』 — Snowledger
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #눈오는날 #눈오는밤로파이 #겨울로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악
+```
+
+## 2026-12-30 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#15)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261227-snowy-sunday-night/lofi-20261227-snowy-sunday-night_15.mp4
+- AI 정보 라벨: 켜기
+
+```
+눈 내리는 창가, 차 한 잔
+
+눈 오는 밤 따뜻한 차와 함께 쉬어가는 로파이.
+
+🌦 오늘의 날씨 로파이 · 『소복소복 눈 내리는 일요일 밤의 책상』 — Kettlesnow
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #눈오는날 #눈오는밤로파이 #겨울로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악
+```
+
+## 2027-01-01 21:00 — 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 (lofi-20261231-last-night-of-the-year#01)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261231-last-night-of-the-year/lofi-20261231-last-night-of-the-year_01.mp4
+- AI 정보 라벨: 켜기
+
+```
+올해의 마지막 밤, 책상 앞 1시간
+
+카운트다운 대신 조용한 책상에서 한 해를 닫는 로파이.
+
+🌦 오늘의 날씨 로파이 · 『올해의 마지막 밤, 마지막 페이지를 넘기는 책상』 — Yearsedge
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #연말로파이 #12월31일 #새해준비 #겨울밤로파이 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악
+```
+
+## 2027-01-02 21:00 — 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 (lofi-20261231-last-night-of-the-year#09)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261231-last-night-of-the-year/lofi-20261231-last-night-of-the-year_09.mp4
+- AI 정보 라벨: 켜기
+
+```
+마지막 페이지를 넘기는 시간
+
+올해 노트의 마지막 장을 정리하며 듣는 집중 로파이.
+
+🌦 오늘의 날씨 로파이 · 『올해의 마지막 밤, 마지막 페이지를 넘기는 책상』 — Finalhour
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #연말로파이 #12월31일 #새해준비 #겨울밤로파이 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악
+```
+
+## 2027-01-03 21:00 — 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 (lofi-20261231-last-night-of-the-year#19)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261231-last-night-of-the-year/lofi-20261231-last-night-of-the-year_19.mp4
+- AI 정보 라벨: 켜기
+
+```
+내년 첫 장에 한 줄 적기
+
+새 노트 첫 장에 한 줄을 적으며 듣는 잔잔한 로파이.
+
+🌦 오늘의 날씨 로파이 · 『올해의 마지막 밤, 마지막 페이지를 넘기는 책상』 — Firstline
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #연말로파이 #12월31일 #새해준비 #겨울밤로파이 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악
 ```
