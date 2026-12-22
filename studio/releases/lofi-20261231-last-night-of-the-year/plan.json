@@ -1,0 +1,225 @@
+{
+  "series": "lofi",
+  "album_title": "올해의 마지막 밤, 마지막 페이지를 넘기는 책상",
+  "album_title_en": "",
+  "youtube_title": "🌙 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 | 오늘의 날씨 로파이 (가사X)",
+  "slug": "lofi-20261231-last-night-of-the-year",
+  "concept": "흐리고 차가운 서울의 12월 31일, 기온은 영하 4도 안팎으로 내려가고 거리는 카운트다운을 기다리며 들떠 있습니다. 그 소란에서 한 발 떨어져, 올해 적어 둔 노트의 마지막 페이지를 천천히 넘기고 내년 첫 장에 한 줄을 적는 1시간. 조용히 한 해를 닫고 싶은 당신을 위해 담았습니다.",
+  "cover_prompt": "New Year's Eve night study desk by a window, overcast cold city sky with distant warm lights, a 2026 planner closing and a fresh 2027 notebook opening, lo-fi anime background art",
+  "tags": [
+    "로파이",
+    "공부음악",
+    "연말 로파이",
+    "12월31일",
+    "새해 준비",
+    "겨울밤 로파이",
+    "작업용 BGM",
+    "집중 플레이리스트",
+    "가사없는 음악",
+    "오늘의 날씨"
+  ],
+  "weather": {
+    "place": "서울",
+    "date": "2026-12-31",
+    "weekday": "목",
+    "season": "winter",
+    "day_ko": "구름 많음",
+    "day_en": "cloudy",
+    "evening_ko": "흐림",
+    "evening_en": "overcast",
+    "emoji": "🌙",
+    "t_min": -6.7,
+    "t_max": 0.9,
+    "evening_temp": -4.2,
+    "precip_mm": 0,
+    "precip_prob": 0,
+    "snow_cm": 0,
+    "wind_max": 0,
+    "sunset": "17:23",
+    "source": "Open-Meteo (2026-12-22 22시 조회, 9일 전 예보 — 공개 전 재확인 필요)"
+  },
+  "prompts": [
+    "instrumental lo-fi hip hop, New Year's Eve evening, warm Rhodes chords, soft celesta, gentle brushed drums, round warm bass, vinyl crackle, faint distant city murmur, reflective and calm, 70 BPM, no vocals, no humming",
+    "instrumental chillhop, flipping back through the year, jazzy felt piano with soft vibraphone, dusty low drums, upright-style bass, tape saturation, nostalgic and warm, 72 BPM, no vocals",
+    "instrumental lo-fi, quiet desk away from the countdown crowds, music box motif over warm pads, light rim clicks, deep soft bass, page-turning textures, peaceful focus, 74 BPM, no vocals",
+    "instrumental lo-fi hip hop, steady focus, smooth electric piano riff with jazzy 9th chords, quiet head-nod drums, warm bass, vinyl dust, no sudden changes, 80 BPM, no vocals",
+    "instrumental chillhop, deep work on the final night, Wurlitzer chords, soft glockenspiel accents, walking bass, brushed snare, minimal changes, grounded, 78 BPM, no vocals",
+    "instrumental lo-fi, cold cloudy window and distant lights, nylon guitar arpeggios with soft piano, gentle kick and shaker, warm bass, introspective, 75 BPM, no vocals",
+    "instrumental lo-fi hip hop, building gentle momentum toward midnight, mellow jazz guitar lead kept soft, Rhodes comping, gentle punchy drums, warm bass, tape wow, hopeful, 82 BPM, no vocals",
+    "instrumental chillhop, tea and a short reflection, soft felt piano melody, upright bass, brush drums, clock ticking ambience far in the background, warm, 72 BPM, no vocals",
+    "instrumental lo-fi, slow winding down, slow electric piano melody, airy pads, tiny celesta twinkles, very soft drums, round bass, peaceful and hopeful, 66 BPM, no vocals",
+    "instrumental lo-fi ambient chillhop, the first line of next year's notebook, gentle Rhodes and soft guitar harmonics, minimal kick and brushes, warm bass fading out, calm hopeful hush, restful closing mood, 64 BPM, no vocals"
+  ],
+  "tracks": [
+    {
+      "no": 1,
+      "title": "Yearsedge",
+      "prompt": 1,
+      "style": "instrumental lo-fi hip hop, New Year's Eve evening, warm Rhodes chords, soft celesta, gentle brushed drums, round warm bass, vinyl crackle, faint distant city murmur, reflective and calm, 70 BPM, no vocals, no humming",
+      "role": "lofi",
+      "lyrics": "",
+      "hook_line": "올해의 마지막 밤, 책상 앞 1시간",
+      "shorts_caption": "카운트다운 대신 조용한 책상에서 한 해를 닫는 로파이.",
+      "want_short": true
+    },
+    {
+      "no": 2,
+      "title": "Lastleaf",
+      "prompt": 1,
+      "style": "instrumental lo-fi hip hop, New Year's Eve evening, warm Rhodes chords, soft celesta, gentle brushed drums, round warm bass, vinyl crackle, faint distant city murmur, reflective and calm, 70 BPM, no vocals, no humming",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 3,
+      "title": "Rewindpage",
+      "prompt": 2,
+      "style": "instrumental chillhop, flipping back through the year, jazzy felt piano with soft vibraphone, dusty low drums, upright-style bass, tape saturation, nostalgic and warm, 72 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 4,
+      "title": "Twelvemonths",
+      "prompt": 2,
+      "style": "instrumental chillhop, flipping back through the year, jazzy felt piano with soft vibraphone, dusty low drums, upright-style bass, tape saturation, nostalgic and warm, 72 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 5,
+      "title": "Awayfromnoise",
+      "prompt": 3,
+      "style": "instrumental lo-fi, quiet desk away from the countdown crowds, music box motif over warm pads, light rim clicks, deep soft bass, page-turning textures, peaceful focus, 74 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 6,
+      "title": "Softcount",
+      "prompt": 3,
+      "style": "instrumental lo-fi, quiet desk away from the countdown crowds, music box motif over warm pads, light rim clicks, deep soft bass, page-turning textures, peaceful focus, 74 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 7,
+      "title": "Closingnotes",
+      "prompt": 4,
+      "style": "instrumental lo-fi hip hop, steady focus, smooth electric piano riff with jazzy 9th chords, quiet head-nod drums, warm bass, vinyl dust, no sudden changes, 80 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 8,
+      "title": "Ledgerend",
+      "prompt": 4,
+      "style": "instrumental lo-fi hip hop, steady focus, smooth electric piano riff with jazzy 9th chords, quiet head-nod drums, warm bass, vinyl dust, no sudden changes, 80 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 9,
+      "title": "Finalhour",
+      "prompt": 5,
+      "style": "instrumental chillhop, deep work on the final night, Wurlitzer chords, soft glockenspiel accents, walking bass, brushed snare, minimal changes, grounded, 78 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": "",
+      "hook_line": "마지막 페이지를 넘기는 시간",
+      "shorts_caption": "올해 노트의 마지막 장을 정리하며 듣는 집중 로파이.",
+      "want_short": true
+    },
+    {
+      "no": 10,
+      "title": "Graycalendar",
+      "prompt": 5,
+      "style": "instrumental chillhop, deep work on the final night, Wurlitzer chords, soft glockenspiel accents, walking bass, brushed snare, minimal changes, grounded, 78 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 11,
+      "title": "Citywait",
+      "prompt": 6,
+      "style": "instrumental lo-fi, cold cloudy window and distant lights, nylon guitar arpeggios with soft piano, gentle kick and shaker, warm bass, introspective, 75 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 12,
+      "title": "Coldlantern",
+      "prompt": 6,
+      "style": "instrumental lo-fi, cold cloudy window and distant lights, nylon guitar arpeggios with soft piano, gentle kick and shaker, warm bass, introspective, 75 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 13,
+      "title": "Towardmidnight",
+      "prompt": 7,
+      "style": "instrumental lo-fi hip hop, building gentle momentum toward midnight, mellow jazz guitar lead kept soft, Rhodes comping, gentle punchy drums, warm bass, tape wow, hopeful, 82 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 14,
+      "title": "Freshink",
+      "prompt": 7,
+      "style": "instrumental lo-fi hip hop, building gentle momentum toward midnight, mellow jazz guitar lead kept soft, Rhodes comping, gentle punchy drums, warm bass, tape wow, hopeful, 82 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 15,
+      "title": "Clocktea",
+      "prompt": 8,
+      "style": "instrumental chillhop, tea and a short reflection, soft felt piano melody, upright bass, brush drums, clock ticking ambience far in the background, warm, 72 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 16,
+      "title": "Lookback",
+      "prompt": 8,
+      "style": "instrumental chillhop, tea and a short reflection, soft felt piano melody, upright bass, brush drums, clock ticking ambience far in the background, warm, 72 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 17,
+      "title": "Nearlynew",
+      "prompt": 9,
+      "style": "instrumental lo-fi, slow winding down, slow electric piano melody, airy pads, tiny celesta twinkles, very soft drums, round bass, peaceful and hopeful, 66 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 18,
+      "title": "Quietwish",
+      "prompt": 9,
+      "style": "instrumental lo-fi, slow winding down, slow electric piano melody, airy pads, tiny celesta twinkles, very soft drums, round bass, peaceful and hopeful, 66 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    },
+    {
+      "no": 19,
+      "title": "Firstline",
+      "prompt": 10,
+      "style": "instrumental lo-fi ambient chillhop, the first line of next year's notebook, gentle Rhodes and soft guitar harmonics, minimal kick and brushes, warm bass fading out, calm hopeful hush, restful closing mood, 64 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": "",
+      "hook_line": "내년 첫 장에 한 줄 적기",
+      "shorts_caption": "새 노트 첫 장에 한 줄을 적으며 듣는 잔잔한 로파이.",
+      "want_short": true
+    },
+    {
+      "no": 20,
+      "title": "Newleaf",
+      "prompt": 10,
+      "style": "instrumental lo-fi ambient chillhop, the first line of next year's notebook, gentle Rhodes and soft guitar harmonics, minimal kick and brushes, warm bass fading out, calm hopeful hush, restful closing mood, 64 BPM, no vocals",
+      "role": "lofi",
+      "lyrics": ""
+    }
+  ],
+  "created": "2026-12-22T22:32:24"
+}
