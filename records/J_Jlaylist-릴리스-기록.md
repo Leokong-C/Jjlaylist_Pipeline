@@ -12,20 +12,49 @@ updated: 2026-12-22
 > `tools/log_release.py`가 `studio/releases/*/plan.json`에서 만든다. 손으로 고치지 말고 plan.json을 고칠 것.
 > 전자책 원고 9장([[J_Jlaylist-전자책-원고]])의 사례 자료.
 
+## 소복소복 눈 내리는 일요일 밤의 책상  `lofi-20261227-snowy-sunday-night`
+
+- 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: —
+- 콘셉트: 한파가 이어지던 주말 끝, 일요일 저녁부터 서울에 눈이 내리기 시작합니다. 영하 1도 안팎, 창밖 가로등 불빛 사이로 눈송이가 천천히 쌓이고 방 안은 더 조용해집니다. 소리를 흡수하는 눈처럼, 잡생각을 덮고 다음 주를 준비하는 1시간을 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Firstflake |  | — | — | — |
+| 2 | lofi | Hushfall |  | — | — | — |
+| 3 | lofi | Muffleway |  | — | — | — |
+| 4 | lofi | Lampsnow |  | — | — | — |
+| 5 | lofi | Drifthold |  | — | — | — |
+| 6 | lofi | Sillwhite |  | — | — | — |
+| 7 | lofi | Snowledger |  | — | — | — |
+| 8 | lofi | Quietcrunch |  | — | — | — |
+| 9 | lofi | Whitehour |  | — | — | — |
+| 10 | lofi | Frostdesk |  | — | — | — |
+| 11 | lofi | Lamplight Flurry |  | — | — | — |
+| 12 | lofi | Flakewalk |  | — | — | — |
+| 13 | lofi | Sundrift |  | — | — | — |
+| 14 | lofi | Inkflurry |  | — | — | — |
+| 15 | lofi | Kettlesnow |  | — | — | — |
+| 16 | lofi | Mittenwarm |  | — | — | — |
+| 17 | lofi | Softpile |  | — | — | — |
+| 18 | lofi | Nightfleece |  | — | — | — |
+| 19 | lofi | Blanketcity |  | — | — | — |
+| 20 | lofi | Stillsnow |  | — | — | — |
+
 ## 별이 또렷한 영하 7도의 크리스마스 밤  `lofi-20261225-clear-christmas-night`
 
 - 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 60:02
 - 콘셉트: 오후까지 흐렸던 서울의 크리스마스, 해가 지자 하늘이 말갛게 개고 기온이 영하 7도까지 뚝 떨어집니다. 공기가 차가울수록 별은 더 또렷해지고, 창가의 작은 트리 전구와 따뜻한 코코아 옆에서 올해의 마지막 페이지들을 천천히 넘기는 1시간. 들뜬 거리 대신 조용한 책상을 고른 당신의 크리스마스를 위해 담았습니다.
+- 풀앨범: https://youtu.be/xlzOOerwtq4 (공개 2026-12-25 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Tinselhush |  | — | 3:03 | — |
+| 1 | lofi | Tinselhush |  | — | 3:03 | https://youtu.be/TtFdyx_PhVI |
 | 2 | lofi | Clearnoel |  | — | 2:58 | — |
 | 3 | lofi | Emberstar |  | — | 3:05 | — |
 | 4 | lofi | Frostwick |  | — | 2:57 | — |
 | 5 | lofi | Giftwrap |  | — | 2:38 | — |
 | 6 | lofi | Pinequill |  | — | 2:40 | — |
-| 7 | lofi | Sleighless |  | — | 3:07 | — |
+| 7 | lofi | Sleighless |  | — | 3:07 | https://youtu.be/l6ZZpNyMZgk |
 | 8 | lofi | Cocoaline |  | — | 3:19 | — |
 | 9 | lofi | Garland |  | — | 3:24 | — |
 | 10 | lofi | Twinkledesk |  | — | 2:59 | — |
@@ -33,7 +62,7 @@ updated: 2026-12-22
 | 12 | lofi | Coldglass |  | — | 2:51 | — |
 | 13 | lofi | Yuleledger |  | — | 3:10 | — |
 | 14 | lofi | Wrappaper |  | — | 3:07 | — |
-| 15 | lofi | Marshmallow |  | — | 3:17 | — |
+| 15 | lofi | Marshmallow |  | — | 3:17 | https://youtu.be/Ii5RLWNxpWc |
 | 16 | lofi | Hearthnote |  | — | 3:07 | — |
 | 17 | lofi | Midnight Pine |  | — | 2:41 | — |
 | 18 | lofi | Lastribbon |  | — | 2:47 | — |
