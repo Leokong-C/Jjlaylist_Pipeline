@@ -16,10 +16,11 @@ updated: 2026-12-22
 
 - 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 59:38
 - 콘셉트: 흐리고 차가운 서울의 12월 31일, 기온은 영하 4도 안팎으로 내려가고 거리는 카운트다운을 기다리며 들떠 있습니다. 그 소란에서 한 발 떨어져, 올해 적어 둔 노트의 마지막 페이지를 천천히 넘기고 내년 첫 장에 한 줄을 적는 1시간. 조용히 한 해를 닫고 싶은 당신을 위해 담았습니다.
+- 풀앨범: https://youtu.be/LWfyDHV1HLw (공개 2026-12-31 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Yearsedge |  | — | 2:58 | — |
+| 1 | lofi | Yearsedge |  | — | 2:58 | https://youtu.be/JmNsCUI86rA |
 | 2 | lofi | Lastleaf |  | — | 2:50 | — |
 | 3 | lofi | Rewindpage |  | — | 3:12 | — |
 | 4 | lofi | Twelvemonths |  | — | 3:03 | — |
@@ -27,7 +28,7 @@ updated: 2026-12-22
 | 6 | lofi | Softcount |  | — | 2:44 | — |
 | 7 | lofi | Closingnotes |  | — | 3:20 | — |
 | 8 | lofi | Ledgerend |  | — | 2:54 | — |
-| 9 | lofi | Finalhour |  | — | 3:08 | — |
+| 9 | lofi | Finalhour |  | — | 3:08 | https://youtu.be/jn7yu44W0Mc |
 | 10 | lofi | Graycalendar |  | — | 3:09 | — |
 | 11 | lofi | Citywait |  | — | 2:45 | — |
 | 12 | lofi | Coldlantern |  | — | 3:06 | — |
@@ -37,17 +38,18 @@ updated: 2026-12-22
 | 16 | lofi | Lookback |  | — | 3:05 | — |
 | 17 | lofi | Nearlynew |  | — | 2:46 | — |
 | 18 | lofi | Quietwish |  | — | 2:43 | — |
-| 19 | lofi | Firstline |  | — | 2:58 | — |
+| 19 | lofi | Firstline |  | — | 2:58 | https://youtu.be/0Z5_hwfaDD0 |
 | 20 | lofi | Newleaf |  | — | 2:32 | — |
 
 ## 소복소복 눈 내리는 일요일 밤의 책상  `lofi-20261227-snowy-sunday-night`
 
 - 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 59:22
 - 콘셉트: 한파가 이어지던 주말 끝, 일요일 저녁부터 서울에 눈이 내리기 시작합니다. 영하 1도 안팎, 창밖 가로등 불빛 사이로 눈송이가 천천히 쌓이고 방 안은 더 조용해집니다. 소리를 흡수하는 눈처럼, 잡생각을 덮고 다음 주를 준비하는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/AZxx3PCqlds (공개 2026-12-27 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Firstflake |  | — | 3:05 | — |
+| 1 | lofi | Firstflake |  | — | 3:05 | https://youtu.be/pqvmUP5uPmY |
 | 2 | lofi | Hushfall |  | — | 2:47 | — |
 | 3 | lofi | Muffleway |  | — | 3:13 | — |
 | 4 | lofi | Lampsnow |  | — | 2:58 | — |
