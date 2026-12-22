@@ -62,7 +62,11 @@
       "shorts_caption": "일요일 저녁부터 내리는 눈, 창가에서 듣는 잔잔한 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 184.92
+      "duration": 184.92,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 74.0
+      }
     },
     {
       "no": 2,
@@ -125,7 +129,11 @@
       "shorts_caption": "눈이 도시 소리를 덮을 때 듣는 집중 로파이.",
       "want_short": true,
       "audio": "audio/07.mp3",
-      "duration": 177.16
+      "duration": 177.16,
+      "short": {
+        "file": "shorts/07.mp4",
+        "start": 70.9
+      }
     },
     {
       "no": 8,
@@ -208,7 +216,11 @@
       "shorts_caption": "눈 오는 밤 따뜻한 차와 함께 쉬어가는 로파이.",
       "want_short": true,
       "audio": "audio/15.mp3",
-      "duration": 204.17
+      "duration": 204.17,
+      "short": {
+        "file": "shorts/15.mp4",
+        "start": 81.7
+      }
     },
     {
       "no": 16,
@@ -261,5 +273,11 @@
       "duration": 185.68
     }
   ],
-  "created": "2026-12-22T22:32:24"
+  "created": "2026-12-22T22:32:24",
+  "approved": true,
+  "youtube": {
+    "album": "AZxx3PCqlds",
+    "album_at": "2026-12-27T21:00:00+09:00",
+    "short_1": "pqvmUP5uPmY"
+  }
 }
