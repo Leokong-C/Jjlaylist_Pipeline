@@ -6,6 +6,7 @@
 - v2(studio/releases/*/plan.json 에 기록된 영상, 2026-12-01 이후 게시분, 예약 영상)는 건드리지 않는다.
 - 바뀐 영상 목록은 records/channel_cleanup_log.json 에 남겨 --revert 로 되돌릴 수 있다.
 - --branding: 채널 설명 교체 + (studio/branding/banner.jpg 가 있으면) 배너 교체.
+- --thumbs slug1,slug2: 해당 릴리스 앨범 썸네일을 art/thumbnail.jpg 로 교체.
 
 사용:
   python channel_cleanup.py                 # dry-run (목록만)
@@ -118,6 +119,19 @@ def revert(yt):
     print("::RESULT::REVERTED")
 
 
+def thumbs(yt, slugs):
+    from googleapiclient.http import MediaFileUpload
+    for slug in slugs:
+        d = ROOT / "releases" / slug
+        p = json.load(open(d / "plan.json", encoding="utf-8"))
+        vid = (p.get("youtube") or {}).get("album")
+        th = d / "art" / "thumbnail.jpg"
+        if vid and th.exists():
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(th), mimetype="image/jpeg")).execute()
+            print(f"🖼 {slug} → {vid} 썸네일 교체")
+    print("::RESULT::THUMBS_DONE")
+
+
 def branding(yt):
     ch = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
     bs = ch["brandingSettings"]
@@ -139,11 +153,14 @@ if __name__ == "__main__":
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--revert", action="store_true")
     ap.add_argument("--branding", action="store_true")
+    ap.add_argument("--thumbs", default="", help="쉼표로 구분한 slug 목록")
     a = ap.parse_args()
     yt = publish.youtube()
     if a.revert:
         revert(yt)
     elif a.branding:
         branding(yt)
+    elif a.thumbs:
+        thumbs(yt, [x for x in a.thumbs.split(",") if x])
     else:
         cleanup(yt, a.apply)
