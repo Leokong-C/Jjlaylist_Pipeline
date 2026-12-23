@@ -4,7 +4,7 @@ tags:
   - 릴리스
   - 전자책
 up: "[[J_Jlaylist-MOC]]"
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # 릴리스 기록 (자동 생성)
@@ -55,7 +55,7 @@ updated: 2026-12-22
 | 4 | lofi | Lampsnow |  | — | 2:58 | — |
 | 5 | lofi | Drifthold |  | — | 2:38 | — |
 | 6 | lofi | Sillwhite |  | — | 2:45 | — |
-| 7 | lofi | Snowledger |  | — | 2:57 | — |
+| 7 | lofi | Snowledger |  | — | 2:57 | https://youtu.be/CIzvSYqutp4 |
 | 8 | lofi | Quietcrunch |  | — | 3:07 | — |
 | 9 | lofi | Whitehour |  | — | 2:58 | — |
 | 10 | lofi | Frostdesk |  | — | 2:52 | — |
@@ -63,7 +63,7 @@ updated: 2026-12-22
 | 12 | lofi | Flakewalk |  | — | 3:18 | — |
 | 13 | lofi | Sundrift |  | — | 2:59 | — |
 | 14 | lofi | Inkflurry |  | — | 3:08 | — |
-| 15 | lofi | Kettlesnow |  | — | 3:24 | — |
+| 15 | lofi | Kettlesnow |  | — | 3:24 | https://youtu.be/To8wvfrC7BQ |
 | 16 | lofi | Mittenwarm |  | — | 2:42 | — |
 | 17 | lofi | Softpile |  | — | 2:52 | — |
 | 18 | lofi | Nightfleece |  | — | 2:52 | — |
