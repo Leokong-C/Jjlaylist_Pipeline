@@ -1,0 +1,45 @@
+name: Channel Cleanup (J_Jlaylist v1 → v2)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry-run(목록만) / apply(v1 비공개) / branding(설명·배너) / revert(되돌리기)'
+        type: choice
+        options: [dry-run, apply, branding, revert]
+        default: dry-run
+
+concurrency:
+  group: studio-publish
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    environment: youtube-publish
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r studio/requirements.txt
+      - name: Run
+        working-directory: studio
+        env:
+          TOKEN_PICKLE_B64: ${{ secrets.TOKEN_PICKLE_B64 }}
+        run: |
+          case "${{ github.event.inputs.mode }}" in
+            apply)    python channel_cleanup.py --apply ;;
+            branding) python channel_cleanup.py --branding ;;
+            revert)   python channel_cleanup.py --revert ;;
+            *)        python channel_cleanup.py ;;
+          esac
+      - name: Commit log
+        if: always() && github.event.inputs.mode != 'dry-run'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add records/channel_cleanup_log.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "chore(channel): cleanup log [skip ci]" && git pull --rebase -q && git push)
