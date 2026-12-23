@@ -1,7 +1,7 @@
 {
  "account": "@j_jlaylist",
  "timezone": "Asia/Seoul",
- "updated": "2026-12-23T20:48+09:00",
+ "updated": "2026-12-23T21:40+09:00",
  "items": [
   {
    "id": "lights-out-behind-the-stage#01",
@@ -56,7 +56,7 @@
   {
    "id": "lofi-20261220-overcast-sunday-night#15",
    "publish_at": "2026-12-23T21:00+09:00",
-   "status": "upcoming",
+   "status": "past",
    "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261220-overcast-sunday-night/lofi-20261220-overcast-sunday-night_15.mp4",
    "caption": "영하의 일요일 밤, 보리차 한 잔\n\n기온 영하 1도, 겨울 일요일 밤 따뜻한 차와 함께 듣는 잔잔한 로파이.\n\n🌦 오늘의 날씨 로파이 · 『하루 종일 흐렸던 일요일, 월요일을 펴둔 책상』 — Barleysteam\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #일요일밤 #월요일준비 #흐린날음악 #겨울로파이 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악",
    "ai_label": true,
