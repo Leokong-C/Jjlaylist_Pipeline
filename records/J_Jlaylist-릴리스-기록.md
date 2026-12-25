@@ -12,6 +12,24 @@ updated: 2026-12-25
 > `tools/log_release.py`가 `studio/releases/*/plan.json`에서 만든다. 손으로 고치지 말고 plan.json을 고칠 것.
 > 전자책 원고 9장([[J_Jlaylist-전자책-원고]])의 사례 자료.
 
+## J_Jlaylist 보관함 #1  `archive-v1-01`
+
+- 기획일: 2026-12-25 · 곡 수: 10 · 총 길이: 30:00
+- 콘셉트: v1(2026년 5월) Mureka V8로 만든 가사 없는 로파이를 오늘의 날씨 로파이 형식으로 다시 꺼낸 쇼츠 묶음. 정규 숏츠가 비는 날에 하루 1개씩 채운다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 |  | Studylamp |  | — | 2:48 | — |
+| 2 |  | Coffeedesk |  | — | 2:37 | — |
+| 3 |  | Rainpane |  | — | 2:26 | — |
+| 4 |  | Shelfhour |  | — | 3:10 | — |
+| 5 |  | Threeamdesk |  | — | 3:27 | — |
+| 6 |  | Latelamp |  | — | 2:41 | — |
+| 7 |  | Windowrain |  | — | 3:14 | — |
+| 8 |  | Slowmorning |  | — | 2:47 | — |
+| 9 |  | Gardenbreath |  | — | 3:01 | — |
+| 10 |  | Vibenight |  | — | 3:47 | — |
+
 ## 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상  `lofi-20270112-midwinter-tuesday-tea`
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:57
@@ -44,12 +62,13 @@ updated: 2026-12-25
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:10
 - 콘셉트: 새해 첫 주말이 끝나는 일요일 밤. 하늘은 맑고 기온은 영하 7도 안팎까지 내려가 공기가 유난히 또렷합니다. 연휴의 들뜬 기분을 조용히 내려놓고, 새 다이어리 첫 주의 할 일을 한 줄씩 적어 보는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/Fkr6KfTGHOU (공개 2027-01-03 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Clearstart |  | — | 2:50 | — |
+| 1 | lofi | Clearstart |  | — | 2:50 | https://youtu.be/fLAowx6CukY |
 | 2 | lofi | Newpage |  | — | 2:46 | — |
-| 3 | lofi | Plannerglow |  | — | 2:56 | — |
+| 3 | lofi | Plannerglow |  | — | 2:56 | https://youtu.be/_Ls-lczBxMU |
 | 4 | lofi | Firstweek |  | — | 2:52 | — |
 | 5 | lofi | Glasssky |  | — | 2:49 | — |
 | 6 | lofi | Rimefrost |  | — | 2:39 | — |
@@ -61,7 +80,7 @@ updated: 2026-12-25
 | 12 | lofi | Stillstreet |  | — | 2:39 | — |
 | 13 | lofi | Brightwick |  | — | 2:55 | — |
 | 14 | lofi | Freshstride |  | — | 3:22 | — |
-| 15 | lofi | Citrontea |  | — | 2:44 | — |
+| 15 | lofi | Citrontea |  | — | 2:44 | https://youtu.be/D2IO5C6TeNk |
 | 16 | lofi | Mugwarm |  | — | 2:53 | — |
 | 17 | lofi | Starchill |  | — | 2:58 | — |
 | 18 | lofi | Sleepready |  | — | 2:38 | — |
