@@ -77,6 +77,12 @@ def due_reels(d: Path, now: dt.datetime, ignore_time=False):
 
 def caption(plan, t, project, tags):
     yt = plan.get("youtube", {})
+    if plan.get("series") == "archive":
+        return "\n".join([t.get("hook_line", ""), "", t.get("shorts_caption", ""), "",
+                          f"🌦 오늘의 날씨 로파이 · J_Jlaylist 보관함 — {t['title']}",
+                          "1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)", "",
+                          "Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.", "",
+                          " ".join("#" + x.replace(" ", "") for x in ((plan.get("tags") or []) + ["로파이", "공부음악"])[:12])])[:2200]
     lines = [t.get("hook_line", ""), "", t.get("shorts_caption", ""), "",
              (f"🌦 오늘의 날씨 로파이 · 『{plan['album_title']}』 — {t['title']}" if plan.get("series") == "lofi" else
               f"🎭 {project} 극장 · 『{plan['album_title']}』 {t['no']}번째 장면 「{t['title']}」"),

@@ -132,6 +132,57 @@ def thumbs(yt, slugs):
     print("::RESULT::THUMBS_DONE")
 
 
+def reschedule(yt, apply):
+    """예약된(아직 공개 전) 쇼츠를 하루 1개로 다시 배치. 순서는 현재 예정일 → 릴리스 → 곡 번호."""
+    import publish as P
+    now = dt.datetime.now(P.KST)
+    pend, fixed = [], set()
+    for slug, p in P.all_plans():
+        log = p.get("youtube", {})
+        for i, t in enumerate(P.short_tracks(p), 1):
+            vid = log.get(f"short_{t['no']}")
+            w = P.short_when(p, t, i)
+            if not vid or not w:
+                continue
+            if w <= now + dt.timedelta(hours=3):
+                fixed.add(w.astimezone(P.KST).date()); continue
+            pend.append((w, slug, t["no"], vid))
+    # 겹치는 날은 더 최근 릴리스 쇼츠를 남기고, 밀린 쇼츠는 원래 날짜 이후 첫 빈 날로 (이동 최소화)
+    pend.sort(key=lambda x: (x[0].astimezone(P.KST).date(), x[1]), reverse=False)
+    taken, keep, defer = set(fixed), [], []
+    byday = {}
+    for it in pend:
+        byday.setdefault(it[0].astimezone(P.KST).date(), []).append(it)
+    for day in sorted(byday):
+        items = sorted(byday[day], key=lambda x: x[1], reverse=True)   # slug(날짜) 최신 우선
+        if day in taken:
+            defer += items; continue
+        keep.append((items[0], items[0][0])); taken.add(day); defer += items[1:]
+    moves = list(keep)
+    for it in sorted(defer):
+        d0 = it[0].astimezone(P.KST)
+        nw = P.free_slot(d0 - dt.timedelta(days=1), taken); taken.add(nw.date())
+        moves.append((it, nw))
+    plan_cache = {}
+    for (w, slug, no, vid), nw in sorted(moves, key=lambda m: m[1]):
+        nw = nw.astimezone(P.KST)
+        moved = nw.date() != w.astimezone(P.KST).date()
+        print(f"  {'→' if moved else '='} {slug[:38]:38s} #{no:02d}  {w:%m/%d} → {nw:%m/%d}")
+        if moved and apply:
+            v = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+            yt.videos().update(part="status", body={"id": vid, "status": {
+                "privacyStatus": "private", "publishAt": nw.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "embeddable": v.get("embeddable", True), "license": v.get("license", "youtube"),
+                "publicStatsViewable": v.get("publicStatsViewable", True),
+                "selfDeclaredMadeForKids": v.get("madeForKids", False), "containsSyntheticMedia": True}}).execute()
+        p = plan_cache.setdefault(slug, json.loads((ROOT / "releases" / slug / "plan.json").read_text(encoding="utf-8")))
+        p["youtube"][f"short_{no}_at"] = nw.replace(hour=P.PUBLISH_HOUR, minute=0, second=0, microsecond=0).isoformat()
+    if apply:
+        for slug, p in plan_cache.items():
+            (ROOT / "releases" / slug / "plan.json").write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"::RESULT::RESCHEDULED_{len(pend)}{'' if apply else '_DRY'}")
+
+
 def branding(yt):
     ch = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
     bs = ch["brandingSettings"]
@@ -154,12 +205,16 @@ if __name__ == "__main__":
     ap.add_argument("--revert", action="store_true")
     ap.add_argument("--branding", action="store_true")
     ap.add_argument("--thumbs", default="", help="쉼표로 구분한 slug 목록")
+    ap.add_argument("--reschedule", action="store_true", help="예약 쇼츠를 하루 1개로 재배치")
+    ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     yt = publish.youtube()
     if a.revert:
         revert(yt)
     elif a.branding:
         branding(yt)
+    elif a.reschedule:
+        reschedule(yt, not a.dry)
     elif a.thumbs:
         thumbs(yt, [x for x in a.thumbs.split(",") if x])
     else:

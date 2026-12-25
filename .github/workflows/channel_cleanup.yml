@@ -6,7 +6,7 @@ on:
       mode:
         description: 'dry-run(목록만) / apply(v1 비공개) / branding(설명·배너) / revert(되돌리기)'
         type: choice
-        options: [dry-run, apply, branding, thumbs, revert]
+        options: [dry-run, apply, branding, thumbs, reschedule, revert]
         default: dry-run
       slugs:
         description: 'thumbs 모드: 쉼표로 구분한 slug'
@@ -38,6 +38,7 @@ jobs:
             apply)    python channel_cleanup.py --apply ;;
             branding) python channel_cleanup.py --branding ;;
             revert)   python channel_cleanup.py --revert ;;
+            reschedule) python channel_cleanup.py --reschedule && python reels_kit.py --feed ../instagram_feed ;;
             thumbs)   python channel_cleanup.py --thumbs "${{ github.event.inputs.slugs }}" ;;
             *)        python channel_cleanup.py ;;
           esac
@@ -46,5 +47,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add records/channel_cleanup_log.json 2>/dev/null || true
+          git add records/channel_cleanup_log.json studio/releases/*/plan.json instagram_feed 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "chore(channel): cleanup log [skip ci]" && git pull --rebase -q && git push)

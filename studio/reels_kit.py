@@ -14,6 +14,7 @@ import argparse, datetime as dt, json, sys
 from pathlib import Path
 import yaml
 from config import BIBLE_FILE, RELEASES_DIR
+import publish
 from publish_instagram import caption
 
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -26,6 +27,9 @@ def load(slug):
 
 def needs_kit(plan) -> bool:
     yt = plan.get("youtube", {})
+    if plan.get("series") == "archive":
+        has = any(yt.get(f"short_{t['no']}") for t in plan["tracks"])
+        return bool(plan.get("approved")) and has and not plan.get("instagram", {}).get("kit")
     return (bool(plan.get("approved")) and bool(yt.get("album")) and not str(yt["album"]).startswith("DRY")
             and not plan.get("instagram", {}).get("kit"))
 
@@ -35,12 +39,14 @@ def build(slug):
     plan = load(slug)
     bible = yaml.safe_load(BIBLE_FILE.read_text(encoding="utf-8"))
     project, tags = bible["project"]["name"], bible.get("release", {}).get("tags", [])
-    base = dt.datetime.fromisoformat(plan["youtube"]["album_at"])
     out = Path("reels") / slug
     out.mkdir(parents=True, exist_ok=True)
     items = []
-    for i, t in enumerate([x for x in plan["tracks"] if x.get("short")], 1):   # 유튜브 쇼츠와 같은 순서
-        when = (base + dt.timedelta(days=i)).astimezone(KST)
+    for i, t in enumerate([x for x in plan["tracks"] if x.get("short")], 1):   # 유튜브 쇼츠와 같은 날짜
+        w = publish.short_when(plan, t, i)
+        if not w:
+            continue
+        when = w.astimezone(KST)
         cap = caption(plan, t, project, tags)
         name = f"{t['no']:02d}"
         (out / f"{name}_caption.txt").write_text(cap, encoding="utf-8")
@@ -48,7 +54,8 @@ def build(slug):
                       "video_name": f"{slug}_{name}.mp4", "caption_file": str(out / f"{name}_caption.txt"),
                       "caption": cap, "when": when.strftime("%Y-%m-%d %H:%M"),
                       "when_label": f"{when:%m/%d}({WD[when.weekday()]}) {when:%H:%M}"})
-    kit = {"slug": slug, "album": plan["album_title"], "album_url": f"https://youtu.be/{plan['youtube']['album']}",
+    aid = plan["youtube"].get("album") or publish.latest_album(dt.datetime.now(KST))
+    kit = {"slug": slug, "album": plan.get("album_title", slug), "album_url": f"https://youtu.be/{aid}" if aid else "",
            "items": items}
     (out / "kit.json").write_text(json.dumps(kit, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps({"slug": slug, "n": len(items)}, ensure_ascii=False))
@@ -64,19 +71,21 @@ def feed(out_dir):
         plan = json.loads(f.read_text(encoding="utf-8"))
         kit = plan.get("instagram", {}).get("kit")
         yt = plan.get("youtube", {})
-        if not kit or not yt.get("album_at"):
+        if not kit or not (yt.get("album_at") or plan.get("series") == "archive"):
             continue
         slug = f.parent.name
-        base = dt.datetime.fromisoformat(yt["album_at"])
         dl = kit.replace("/releases/tag/", "/releases/download/")
         for i, t in enumerate([x for x in plan["tracks"] if x.get("short")], 1):
-            when = (base + dt.timedelta(days=i)).astimezone(KST)
+            w = publish.short_when(plan, t, i)
+            if not w or not yt.get(f"short_{t['no']}"):
+                continue
+            when = w.astimezone(KST)
             items.append({"id": f"{slug}#{t['no']:02d}", "publish_at": when.isoformat(timespec="minutes"),
                           "status": "upcoming" if when > now else "past",
                           "video_url": f"{dl}/{slug}_{t['no']:02d}.mp4",
                           "caption": caption(plan, t, project, tags), "ai_label": True,
                           "youtube_short": f"https://youtube.com/shorts/{yt.get('short_' + str(t['no']), '')}",
-                          "album": plan["album_title"]})
+                          "album": plan.get("album_title", "")})
     items.sort(key=lambda x: x["publish_at"])
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     (out / "feed.json").write_text(json.dumps({"account": "@j_jlaylist", "timezone": "Asia/Seoul",

@@ -112,7 +112,10 @@ def main():
     if len(tracks) != len(plan["tracks"]):
         raise SystemExit("입고 안 된 곡이 있습니다. ingest.py 먼저 실행하세요.")
     cover = load_cover(d, plan)
-    tmp = d / "video" / "_frames"; tmp.mkdir(exist_ok=True)
+    tmp = d / "video" / "_frames"; tmp.mkdir(parents=True, exist_ok=True)
+    if plan.get("series") == "archive":                      # 이전 곡 재사용 쇼츠 묶음: 앨범 없이 쇼츠만
+        project = f"{bible['project']['name']} · {bible.get('lofi', {}).get('name', 'lo-fi')}"
+        return render_shorts(d, plan, tracks, cover, project, tmp, a, {}, every=True)
 
     # 1) 곡별 프레임 + concat 리스트
     lst, chapters, t0 = [], [], 0.0
@@ -161,14 +164,19 @@ def main():
     if a.no_shorts:
         return
     hooks = {int(k): float(v) for k, v in (p.split(":") for p in a.hook.split(",") if p)}
+    render_shorts(d, plan, tracks, cover, project, tmp, a, hooks, every=not lofi)
+
+def render_shorts(d, plan, tracks, cover, project, tmp, a, hooks, every=False):
+    (d / "shorts").mkdir(exist_ok=True)
     for t in tracks:
-        if lofi and not t.get("want_short"):                 # 로파이는 고른 3곡만 쇼츠
+        if not every and not t.get("want_short"):            # 로파이는 고른 3곡만 쇼츠
             continue
         prev = (t.get("short") or {}).get("start")          # 이전에 정한 구간 유지 (CI 재렌더 대비)
         start = hooks.get(t["no"], prev if prev is not None else round(t["duration"] * 0.4, 1))
         start = max(0, min(start, t["duration"] - a.short_len))
         fimg = tmp / f"short_{t['no']:02d}.png"
-        short_frame(cover, project, t).save(fimg)
+        tc = Image.open(d / t["cover"]).convert("RGB") if t.get("cover") and (d / t["cover"]).exists() else cover
+        short_frame(tc, project, t).save(fimg)
         out = d / "shorts" / f"{t['no']:02d}.mp4"
         L = a.short_len
         run(["-loop", "1", "-framerate", "2", "-i", str(fimg),

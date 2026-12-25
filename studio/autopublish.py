@@ -24,6 +24,11 @@ def ready(d) -> bool:
     cover_ok = any((d / "art" / f"cover.{e}").exists() for e in ("png", "jpg", "jpeg", "webp"))
     return audio_ok and cover_ok and not publish.fully_published(plan)
 
+def needs_render(d, plan) -> bool:
+    if plan.get("series") == "archive":
+        return not any((d / "shorts").glob("*.mp4"))
+    return not (d / "video" / "full_album.mp4").exists() or not any((d / "shorts").glob("*.mp4"))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slug"); ap.add_argument("--max-uploads", type=int, default=6)
@@ -51,7 +56,7 @@ def main():
     for d in todo:
         if budget <= 0:
             break
-        if not (d / "video" / "full_album.mp4").exists() or not any((d / "shorts").glob("*.mp4")):
+        if needs_render(d, load(d)):
             subprocess.run([sys.executable, "render_album.py", "--slug", d.name], check=True)
         if not a.dry_run:                      # 이 job까지 왔다면 승인된 것
             plan = load(d); plan["approved"] = True
@@ -65,11 +70,14 @@ def prepare(todo, load):
     import datetime as dt
     out = []
     for d in todo:
-        if not (d / "video" / "full_album.mp4").exists() or not any((d / "shorts").glob("*.mp4")):
+        if needs_render(d, load(d)):
             subprocess.run([sys.executable, "render_album.py", "--slug", d.name], check=True)
         plan = load(d); log = plan.get("youtube", {})
-        album_at = log.get("album_at") or publish.album_slot(plan, dt.datetime.now(publish.KST)).isoformat()
-        out.append({"slug": d.name, "album": plan["album_title"], "approved": bool(plan.get("approved")),
+        if plan.get("series") == "archive":
+            album_at = "(앨범 없음 · 쇼츠만, 빈 날에 하루 1개)"
+        else:
+            album_at = log.get("album_at") or publish.album_slot(plan, dt.datetime.now(publish.KST)).isoformat()
+        out.append({"slug": d.name, "album": plan.get("album_title", d.name), "approved": bool(plan.get("approved")),
                     "album_uploaded": bool(log.get("album")), "album_at": album_at[:16].replace("T", " "),
                     "tracks": [{"no": t["no"], "title": t["title"], "hook": t.get("hook_line", ""),
                                 "take": t.get("take", ""), "dur": t.get("duration", 0),

@@ -3,7 +3,7 @@ publish.py · STEP 5 — J_Jlaylist 채널 업로드 (AI 합성 콘텐츠 표시
 ──────────────────────────────────────────────────────────────
 - 업로드 전에 인증된 채널이 J_Jlaylist(@J_Jlaylist)인지 확인, 다르면 중단
 - 풀앨범: 다음날 21:00 KST 예약 공개 (--publish-at으로 변경)
-- 쇼츠:   풀앨범 공개 다음날부터 하루 1개씩 21:00 예약
+- 쇼츠:   풀앨범 공개 다음날부터, 전체 일정에서 비어 있는 날에 하루 1개씩 21:00 예약 (하루 1쇼츠)
 - 하루 업로드 한도(기본 6개, YouTube 쿼터 10,000 / 업로드 1,600) 초과분은 다음 실행 때 이어서
 - 업로드 결과(video id)는 plan.json의 youtube 항목에 기록 → 중복 업로드 없음
 
@@ -14,7 +14,7 @@ publish.py · STEP 5 — J_Jlaylist 채널 업로드 (AI 합성 콘텐츠 표시
   (GitHub Actions에서는 autopublish.py가 자동 호출)
 """
 import argparse, base64, json, os, pickle, datetime as dt, yaml
-from config import BIBLE_FILE, TOKEN_PATH, SECRET_FILE, release_dir
+from config import BIBLE_FILE, TOKEN_PATH, SECRET_FILE, RELEASES_DIR, release_dir
 
 KST = dt.timezone(dt.timedelta(hours=9))
 SCOPES = ["https://www.googleapis.com/auth/youtube"]
@@ -56,6 +56,54 @@ def album_slot(plan, now: dt.datetime) -> dt.datetime:
             return slot
     return next_slot(now)
 
+# ── 하루 1쇼츠 일정표 ─────────────────────────────────────────
+# 모든 릴리스의 쇼츠(유튜브 숏츠 = 인스타 릴스)를 하루에 하나씩만 배정한다.
+# 배정된 날짜는 plan.json youtube.short_<no>_at 에 기록 (없으면 예전 규칙: 앨범 공개일 + 순번).
+def short_tracks(plan):
+    return [x for x in plan["tracks"] if x.get("short")]
+
+def short_when(plan, t, i):
+    log = plan.get("youtube", {})
+    at = log.get(f"short_{t['no']}_at")
+    if at:
+        return dt.datetime.fromisoformat(at)
+    base = log.get("album_at")
+    return dt.datetime.fromisoformat(base) + dt.timedelta(days=i) if base else None
+
+def all_plans():
+    for f in sorted(RELEASES_DIR.glob("*/plan.json")):
+        yield f.parent.name, json.loads(f.read_text(encoding="utf-8"))
+
+def taken_days(skip=None):
+    """이미 업로드된 쇼츠가 차지한 날짜(KST) 집합. skip=(slug, no)는 제외."""
+    days = set()
+    for slug, p in all_plans():
+        log = p.get("youtube", {})
+        for i, t in enumerate(short_tracks(p), 1):
+            if not log.get(f"short_{t['no']}") or skip == (slug, t["no"]):
+                continue
+            w = short_when(p, t, i)
+            if w:
+                days.add(w.astimezone(KST).date())
+    return days
+
+def free_slot(after: dt.datetime, taken: set) -> dt.datetime:
+    d = (after + dt.timedelta(days=1)).astimezone(KST).replace(hour=PUBLISH_HOUR, minute=0, second=0, microsecond=0)
+    while d.date() in taken:
+        d += dt.timedelta(days=1)
+    return d
+
+def latest_album(when: dt.datetime):
+    """when 시점까지 공개된(예약 포함) 로파이 앨범 중 가장 최근 것의 video id."""
+    best = None
+    for _, p in all_plans():
+        log = p.get("youtube", {})
+        if p.get("series") == "lofi" and log.get("album") and log.get("album_at"):
+            at = dt.datetime.fromisoformat(log["album_at"])
+            if at <= when and (best is None or at > best[0]):
+                best = (at, log["album"])
+    return best[1] if best else None
+
 def body(title, desc, tags, when):
     return {"snippet": {"title": title[:100], "description": desc[:5000], "tags": tags,
                         "categoryId": "10", "defaultLanguage": "ko", "defaultAudioLanguage": "ko"},
@@ -90,16 +138,17 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
     project = bible["project"]["name"]
     fmt = bible.get("release", {}).get("youtube_title_format", "[FULL ALBUM] {project} - {album}")
     tags = bible.get("release", {}).get("tags") or [project, bible["project"].get("name_en", ""), "플레이리스트"]
-    lofi = plan.get("series") == "lofi"
+    archive = plan.get("series") == "archive"          # 이전 곡(v1) 재사용 쇼츠 묶음 — 앨범 없이 쇼츠만
+    lofi = plan.get("series") in ("lofi", "archive")
     if lofi:
         L = bible.get("lofi", {})
         tags = [*(plan.get("tags") or []), *L.get("tags_base", [])]
         project = f"{project} · {L.get('name', 'lo-fi')}"
-    tags = list(dict.fromkeys([*tags, plan["album_title"]]))[:30]
-    album_title = plan.get("youtube_title") or fmt.format(project=project, album=plan["album_title"])
+    tags = list(dict.fromkeys([*tags, plan.get("album_title", "")]))[:30]
+    album_title = plan.get("youtube_title") or fmt.format(project=project, album=plan.get("album_title", ""))
     log = plan.setdefault("youtube", {})
     used = 0
-    if not log.get("album") and used < budget:
+    if not archive and not log.get("album") and used < budget:
         when = publish_at or album_slot(plan, dt.datetime.now(KST))
         print(f"▶ [{slug}] 풀앨범")
         log["album"] = upload(yt, d / "video" / "full_album.mp4",
@@ -107,20 +156,30 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
                                    (d / "video" / "description.txt").read_text(encoding="utf-8"), tags, when),
                               d / "video" / "thumbnail.jpg", dry)
         log["album_at"] = when.isoformat(); used += 1
-    if log.get("album"):
-        base = dt.datetime.fromisoformat(log["album_at"])
-        for i, t in enumerate([x for x in plan["tracks"] if x.get("short")], 1):   # 쇼츠 있는 곡만 하루 1개씩
+    if log.get("album") or archive:
+        now = dt.datetime.now(KST)
+        nb = plan.get("not_before")                    # 보관함 쇼츠: 이 날짜 이후의 빈 날만 사용 (정규 쇼츠 자리 보호)
+        base = (dt.datetime.fromisoformat(log["album_at"]) if log.get("album_at") else
+                dt.datetime.fromisoformat(nb).replace(tzinfo=KST) - dt.timedelta(days=1) if nb else now)
+        prev = max(base, now)
+        taken = taken_days()
+        for i, t in enumerate(short_tracks(plan), 1):   # 쇼츠 있는 곡만, 전체 일정에서 비어 있는 날에 하루 1개씩
             key = f"short_{t['no']}"
-            if log.get(key) or not t.get("short"):
+            if log.get(key):
+                prev = max(prev, short_when(plan, t, i))
                 continue
             if used >= budget:
                 print(f"   ⏸ 일일 한도 도달 — 남은 쇼츠는 다음 실행에서 업로드"); break
-            print(f"▶ [{slug}] 쇼츠 {t['no']:02d}")
-            desc = (f"{t.get('shorts_caption','')}\n\n{'1시간 플레이리스트' if lofi else '풀앨범'}: https://youtu.be/{log['album']}\n"
+            when = free_slot(prev, taken)
+            album_id = log.get("album") or latest_album(when)
+            print(f"▶ [{slug}] 쇼츠 {t['no']:02d} → {when:%m/%d}")
+            link = f"{'1시간 플레이리스트' if lofi else '풀앨범'}: https://youtu.be/{album_id}\n" if album_id else "1시간 플레이리스트: 채널 @J_Jlaylist\n"
+            desc = (f"{t.get('shorts_caption','')}\n\n{link}"
                     f"#shorts #{project.split(' · ')[0].replace(' ','')}" + (" #로파이 #공부음악" if lofi else ""))
             log[key] = upload(yt, d / t["short"]["file"],
-                              body(f"{t['hook_line']} | {project} - {t['title']}", desc, tags,
-                                   base + dt.timedelta(days=i)), None, dry)
+                              body(f"{t['hook_line']} | {project} - {t['title']}", desc, tags, when), None, dry)
+            log[f"{key}_at"] = when.isoformat()
+            taken.add(when.date()); prev = when
             used += 1
     if not dry:
         (d / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -128,7 +187,9 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
 
 def fully_published(plan) -> bool:
     log = plan.get("youtube", {})
-    return bool(log.get("album")) and all(log.get(f"short_{t['no']}") for t in plan["tracks"] if t.get("short"))
+    album_ok = plan.get("series") == "archive" or bool(log.get("album"))
+    shorts = [t for t in plan["tracks"] if t.get("short") or (plan.get("series") == "archive")]
+    return album_ok and bool(shorts) and all(log.get(f"short_{t['no']}") for t in shorts)
 
 def main():
     ap = argparse.ArgumentParser()
