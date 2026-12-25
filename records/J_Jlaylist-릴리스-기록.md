@@ -4,13 +4,153 @@ tags:
   - 릴리스
   - 전자책
 up: "[[J_Jlaylist-MOC]]"
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 
 # 릴리스 기록 (자동 생성)
 
 > `tools/log_release.py`가 `studio/releases/*/plan.json`에서 만든다. 손으로 고치지 말고 plan.json을 고칠 것.
 > 전자책 원고 9장([[J_Jlaylist-전자책-원고]])의 사례 자료.
+
+## 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상  `lofi-20270112-midwinter-tuesday-tea`
+
+- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:57
+- 콘셉트: 1월 한가운데, 해는 조금씩 길어지지만 밤공기는 여전히 차가운 화요일입니다. 주전자에서 물이 끓는 소리와 함께, 오늘 해야 할 일을 하나씩 지워 가는 1시간을 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Kettlehour |  | — | 2:59 | — |
+| 2 | lofi | Midwinterdesk |  | — | 3:04 | — |
+| 3 | lofi | Teapour |  | — | 2:58 | — |
+| 4 | lofi | Leafsteep |  | — | 3:23 | — |
+| 5 | lofi | Daylengthen |  | — | 2:39 | — |
+| 6 | lofi | Slowsun |  | — | 2:56 | — |
+| 7 | lofi | Checkmark |  | — | 3:23 | — |
+| 8 | lofi | Tasklight |  | — | 3:02 | — |
+| 9 | lofi | Steepfocus |  | — | 3:21 | — |
+| 10 | lofi | Deskember |  | — | 3:07 | — |
+| 11 | lofi | Quietfrost |  | — | 2:44 | — |
+| 12 | lofi | Tuesdaylane |  | — | 2:51 | — |
+| 13 | lofi | Kettlestride |  | — | 2:44 | — |
+| 14 | lofi | Brewbeat |  | — | 2:39 | — |
+| 15 | lofi | Grainsteam |  | — | 3:10 | — |
+| 16 | lofi | Cupholder |  | — | 2:59 | — |
+| 17 | lofi | Leaflull |  | — | 2:59 | — |
+| 18 | lofi | Warmsteep |  | — | 2:49 | — |
+| 19 | lofi | Cooledcup |  | — | 2:59 | — |
+| 20 | lofi | Nightsteep |  | — | 3:08 | — |
+
+## 새해 첫 일요일, 영하 7도의 맑은 밤 책상  `lofi-20270103-first-sunday-of-the-year`
+
+- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:10
+- 콘셉트: 새해 첫 주말이 끝나는 일요일 밤. 하늘은 맑고 기온은 영하 7도 안팎까지 내려가 공기가 유난히 또렷합니다. 연휴의 들뜬 기분을 조용히 내려놓고, 새 다이어리 첫 주의 할 일을 한 줄씩 적어 보는 1시간을 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Clearstart |  | — | 2:50 | — |
+| 2 | lofi | Newpage |  | — | 2:46 | — |
+| 3 | lofi | Plannerglow |  | — | 2:56 | — |
+| 4 | lofi | Firstweek |  | — | 2:52 | — |
+| 5 | lofi | Glasssky |  | — | 2:49 | — |
+| 6 | lofi | Rimefrost |  | — | 2:39 | — |
+| 7 | lofi | Resolvebeat |  | — | 3:13 | — |
+| 8 | lofi | Inkfresh |  | — | 3:11 | — |
+| 9 | lofi | Deskclear |  | — | 3:09 | — |
+| 10 | lofi | Northlamp |  | — | 3:23 | — |
+| 11 | lofi | Holidayafter |  | — | 3:08 | — |
+| 12 | lofi | Stillstreet |  | — | 2:39 | — |
+| 13 | lofi | Brightwick |  | — | 2:55 | — |
+| 14 | lofi | Freshstride |  | — | 3:22 | — |
+| 15 | lofi | Citrontea |  | — | 2:44 | — |
+| 16 | lofi | Mugwarm |  | — | 2:53 | — |
+| 17 | lofi | Starchill |  | — | 2:58 | — |
+| 18 | lofi | Sleepready |  | — | 2:38 | — |
+| 19 | lofi | Mondaydawn |  | — | 3:02 | — |
+| 20 | lofi | Quietbegin |  | — | 3:02 | — |
+
+## 1월 중순 금요일 밤, 한 주를 덮는 책상  `lofi-20270115-friday-closing-the-week`
+
+- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 61:19
+- 콘셉트: 새해의 들뜸이 가라앉고 일상이 자리를 잡은 1월 중순의 금요일 밤입니다. 이번 주에 해낸 것들을 노트에 적고 노트북을 덮기 전, 천천히 숨을 고르는 1시간을 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Weekclose |  | — | 3:09 | — |
+| 2 | lofi | Fridaywick |  | — | 2:58 | — |
+| 3 | lofi | Donelist |  | — | 3:04 | — |
+| 4 | lofi | Journalwarm |  | — | 3:08 | — |
+| 5 | lofi | Glasslights |  | — | 2:48 | — |
+| 6 | lofi | Neonmild |  | — | 2:50 | — |
+| 7 | lofi | Laststretch |  | — | 3:34 | — |
+| 8 | lofi | Wrapupbeat |  | — | 2:59 | — |
+| 9 | lofi | Finishline |  | — | 3:33 | — |
+| 10 | lofi | Marimbadusk |  | — | 3:12 | — |
+| 11 | lofi | Homeward |  | — | 3:17 | — |
+| 12 | lofi | Streetglow |  | — | 2:50 | — |
+| 13 | lofi | Weekendbound |  | — | 2:45 | — |
+| 14 | lofi | Hornsoft |  | — | 3:07 | — |
+| 15 | lofi | Yujawarm |  | — | 3:12 | — |
+| 16 | lofi | Mugnight |  | — | 3:09 | — |
+| 17 | lofi | Lidclosed |  | — | 2:49 | — |
+| 18 | lofi | Exhale |  | — | 2:56 | — |
+| 19 | lofi | Saturdaysoon |  | — | 2:54 | — |
+| 20 | lofi | Lampdown |  | — | 3:03 | — |
+
+## 한파가 풀린 토요일 밤의 책상  `lofi-20270109-saturday-after-the-cold`
+
+- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 62:43
+- 콘셉트: 아침엔 영하 17도까지 떨어졌다가, 밤이 되며 영하 1도 안팎으로 누그러지는 토요일입니다. 꽁꽁 언 한 주를 보내고 맞는 조금 느슨한 주말 밤, 미뤄 둔 책과 취미를 꺼내 보는 1시간을 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Thawnight |  | — | 3:07 | — |
+| 2 | lofi | Loosen |  | — | 3:12 | — |
+| 3 | lofi | Novelhour |  | — | 2:50 | — |
+| 4 | lofi | Bookmarkwarm |  | — | 3:00 | — |
+| 5 | lofi | Meltglass |  | — | 2:44 | — |
+| 6 | lofi | Dripfrost |  | — | 3:08 | — |
+| 7 | lofi | Weekendflow |  | — | 2:53 | — |
+| 8 | lofi | Easydesk |  | — | 3:07 | — |
+| 9 | lofi | Hobbylight |  | — | 3:08 | — |
+| 10 | lofi | Tinkerglow |  | — | 3:21 | — |
+| 11 | lofi | Mildwalk |  | — | 3:21 | — |
+| 12 | lofi | Clouddrift |  | — | 3:13 | — |
+| 13 | lofi | Mellowsax |  | — | 3:13 | — |
+| 14 | lofi | Saturdaystride |  | — | 3:39 | — |
+| 15 | lofi | Cocoabreak |  | — | 2:52 | — |
+| 16 | lofi | Blanketsofa |  | — | 3:17 | — |
+| 17 | lofi | Lullthaw |  | — | 3:18 | — |
+| 18 | lofi | Softsaturday |  | — | 3:04 | — |
+| 19 | lofi | Sundaynear |  | — | 3:08 | — |
+| 20 | lofi | Restwick |  | — | 3:08 | — |
+
+## 소한 다음 날, 별이 시린 수요일 밤의 책상  `lofi-20270106-starry-wednesday-after-sohan`
+
+- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:49
+- 콘셉트: 절기 소한이 지난 다음 날, 한낮에도 영하에 머무는 맑고 추운 수요일입니다. 해가 지면 별이 시리게 빛나고, 창문에는 김이 서립니다. 한 주의 가운데에서 흐트러진 집중을 다시 모으는 1시간을 담았습니다.
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Sohanlight |  | — | 2:37 | — |
+| 2 | lofi | Midweekstar |  | — | 2:44 | — |
+| 3 | lofi | Fogpane |  | — | 2:54 | — |
+| 4 | lofi | Breathglass |  | — | 2:54 | — |
+| 5 | lofi | Harpfrost |  | — | 3:04 | — |
+| 6 | lofi | Coldorbit |  | — | 3:24 | — |
+| 7 | lofi | Refocus |  | — | 3:17 | — |
+| 8 | lofi | Halfwayhum |  | — | 3:20 | — |
+| 9 | lofi | Marimbanight |  | — | 3:23 | — |
+| 10 | lofi | Workglow |  | — | 3:09 | — |
+| 11 | lofi | Frozenlane |  | — | 2:50 | — |
+| 12 | lofi | Lowstreet |  | — | 2:54 | — |
+| 13 | lofi | Mutebrass |  | — | 3:32 | — |
+| 14 | lofi | Stridewednesday |  | — | 2:56 | — |
+| 15 | lofi | Gingersteam |  | — | 2:53 | — |
+| 16 | lofi | Radiatorhum |  | — | 3:07 | — |
+| 17 | lofi | Twinklecold |  | — | 2:49 | — |
+| 18 | lofi | Softorbit |  | — | 2:48 | — |
+| 19 | lofi | Starquilt |  | — | 2:34 | — |
+| 20 | lofi | Nightmend |  | — | 2:39 | — |
 
 ## 올해의 마지막 밤, 마지막 페이지를 넘기는 책상  `lofi-20261231-last-night-of-the-year`
 
