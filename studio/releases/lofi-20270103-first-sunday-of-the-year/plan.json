@@ -62,7 +62,11 @@
       "shorts_caption": "맑고 추운 새해 첫 일요일 밤, 첫 주 계획을 적으며 듣는 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 170.4
+      "duration": 170.4,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 68.2
+      }
     },
     {
       "no": 2,
@@ -85,7 +89,11 @@
       "shorts_caption": "새 플래너 첫 주를 채우며 듣는 잔잔한 로파이.",
       "want_short": true,
       "audio": "audio/03.mp3",
-      "duration": 176.38
+      "duration": 176.38,
+      "short": {
+        "file": "shorts/03.mp4",
+        "start": 70.6
+      }
     },
     {
       "no": 4,
@@ -208,7 +216,11 @@
       "shorts_caption": "맑고 시린 밤, 따뜻한 차와 함께 쉬어 가는 로파이.",
       "want_short": true,
       "audio": "audio/15.mp3",
-      "duration": 163.97
+      "duration": 163.97,
+      "short": {
+        "file": "shorts/15.mp4",
+        "start": 65.6
+      }
     },
     {
       "no": 16,
@@ -261,5 +273,13 @@
       "duration": 181.6
     }
   ],
-  "created": "2026-12-25T17:56:07"
+  "created": "2026-12-25T17:56:07",
+  "approved": true,
+  "youtube": {
+    "album": "Fkr6KfTGHOU",
+    "album_at": "2027-01-03T21:00:00+09:00",
+    "short_1": "fLAowx6CukY",
+    "short_3": "_Ls-lczBxMU",
+    "short_15": "D2IO5C6TeNk"
+  }
 }
