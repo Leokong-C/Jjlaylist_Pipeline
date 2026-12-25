@@ -1,6 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-25 23:13 KST · 기계용: `feed.json`
+갱신: 2026-12-25 23:23 KST · 기계용: `feed.json`
 
 ## 2026-12-26 21:00 — 구름이 걷힌 수요일 밤의 책상 (lofi-20261223-clearing-wednesday-night#11)
 
@@ -180,4 +180,58 @@ Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다
 Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
 
 #로파이 #공부음악 #연말로파이 #12월31일 #새해준비 #겨울밤로파이 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악
+```
+
+## 2027-01-04 21:00 — 새해 첫 일요일, 영하 7도의 맑은 밤 책상 (lofi-20270103-first-sunday-of-the-year#01)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_01.mp4
+- AI 정보 라벨: 켜기
+
+```
+새해 첫 일요일 밤, 책상 앞 1시간
+
+맑고 추운 새해 첫 일요일 밤, 첫 주 계획을 적으며 듣는 로파이.
+
+🌦 오늘의 날씨 로파이 · 『새해 첫 일요일, 영하 7도의 맑은 밤 책상』 — Clearstart
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #새해로파이 #겨울밤로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #새해계획 #로파이 #공부음악
+```
+
+## 2027-01-05 21:00 — 새해 첫 일요일, 영하 7도의 맑은 밤 책상 (lofi-20270103-first-sunday-of-the-year#03)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_03.mp4
+- AI 정보 라벨: 켜기
+
+```
+새 다이어리 첫 장 쓰는 시간
+
+새 플래너 첫 주를 채우며 듣는 잔잔한 로파이.
+
+🌦 오늘의 날씨 로파이 · 『새해 첫 일요일, 영하 7도의 맑은 밤 책상』 — Plannerglow
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #새해로파이 #겨울밤로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #새해계획 #로파이 #공부음악
+```
+
+## 2027-01-06 21:00 — 새해 첫 일요일, 영하 7도의 맑은 밤 책상 (lofi-20270103-first-sunday-of-the-year#15)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_15.mp4
+- AI 정보 라벨: 켜기
+
+```
+영하 7도, 유자차 한 잔
+
+맑고 시린 밤, 따뜻한 차와 함께 쉬어 가는 로파이.
+
+🌦 오늘의 날씨 로파이 · 『새해 첫 일요일, 영하 7도의 맑은 밤 책상』 — Citrontea
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #새해로파이 #겨울밤로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #새해계획 #로파이 #공부음악
 ```

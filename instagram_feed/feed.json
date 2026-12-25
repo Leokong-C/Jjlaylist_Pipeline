@@ -1,7 +1,7 @@
 {
  "account": "@j_jlaylist",
  "timezone": "Asia/Seoul",
- "updated": "2026-12-25T23:13+09:00",
+ "updated": "2026-12-25T23:23+09:00",
  "items": [
   {
    "id": "lights-out-behind-the-stage#01",
@@ -182,6 +182,36 @@
    "ai_label": true,
    "youtube_short": "https://youtube.com/shorts/0Z5_hwfaDD0",
    "album": "올해의 마지막 밤, 마지막 페이지를 넘기는 책상"
+  },
+  {
+   "id": "lofi-20270103-first-sunday-of-the-year#01",
+   "publish_at": "2027-01-04T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_01.mp4",
+   "caption": "새해 첫 일요일 밤, 책상 앞 1시간\n\n맑고 추운 새해 첫 일요일 밤, 첫 주 계획을 적으며 듣는 로파이.\n\n🌦 오늘의 날씨 로파이 · 『새해 첫 일요일, 영하 7도의 맑은 밤 책상』 — Clearstart\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #새해로파이 #겨울밤로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #새해계획 #로파이 #공부음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/fLAowx6CukY",
+   "album": "새해 첫 일요일, 영하 7도의 맑은 밤 책상"
+  },
+  {
+   "id": "lofi-20270103-first-sunday-of-the-year#03",
+   "publish_at": "2027-01-05T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_03.mp4",
+   "caption": "새 다이어리 첫 장 쓰는 시간\n\n새 플래너 첫 주를 채우며 듣는 잔잔한 로파이.\n\n🌦 오늘의 날씨 로파이 · 『새해 첫 일요일, 영하 7도의 맑은 밤 책상』 — Plannerglow\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #새해로파이 #겨울밤로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #새해계획 #로파이 #공부음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/_Ls-lczBxMU",
+   "album": "새해 첫 일요일, 영하 7도의 맑은 밤 책상"
+  },
+  {
+   "id": "lofi-20270103-first-sunday-of-the-year#15",
+   "publish_at": "2027-01-06T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_15.mp4",
+   "caption": "영하 7도, 유자차 한 잔\n\n맑고 시린 밤, 따뜻한 차와 함께 쉬어 가는 로파이.\n\n🌦 오늘의 날씨 로파이 · 『새해 첫 일요일, 영하 7도의 맑은 밤 책상』 — Citrontea\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #새해로파이 #겨울밤로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #새해계획 #로파이 #공부음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/D2IO5C6TeNk",
+   "album": "새해 첫 일요일, 영하 7도의 맑은 밤 책상"
   }
  ]
 }
