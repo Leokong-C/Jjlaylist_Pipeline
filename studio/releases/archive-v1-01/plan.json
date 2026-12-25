@@ -1,0 +1,167 @@
+{
+  "slug": "archive-v1-01",
+  "series": "archive",
+  "created": "2026-12-25T23:59:00+09:00",
+  "album_title": "J_Jlaylist 보관함 #1",
+  "not_before": "2027-01-20T21:00",
+  "concept": "v1(2026년 5월) Mureka V8로 만든 가사 없는 로파이를 오늘의 날씨 로파이 형식으로 다시 꺼낸 쇼츠 묶음. 정규 숏츠가 비는 날에 하루 1개씩 채운다.",
+  "tags": [
+    "로파이",
+    "공부음악",
+    "작업용BGM",
+    "가사없는음악",
+    "오늘의날씨로파이"
+  ],
+  "tracks": [
+    {
+      "no": 1,
+      "title": "Studylamp",
+      "original_title": "Hongo Study Room",
+      "hook_line": "공부방 스탠드 하나 켜 두고",
+      "shorts_caption": "스탠드 하나만 켜 둔 책상, 오늘 분량을 마저 끝내는 30초.",
+      "want_short": true,
+      "audio": "audio/01.mp3",
+      "duration": 168.28,
+      "cover": "art/cover_01.jpg",
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 67.3
+      }
+    },
+    {
+      "no": 2,
+      "title": "Coffeedesk",
+      "original_title": "Koenji Coffee",
+      "hook_line": "식은 커피 다시 데우는 시간",
+      "shorts_caption": "커피를 한 번 더 데우고, 다시 책상 앞으로.",
+      "want_short": true,
+      "audio": "audio/02.mp3",
+      "duration": 156.94,
+      "cover": "art/cover_02.jpg",
+      "short": {
+        "file": "shorts/02.mp4",
+        "start": 62.8
+      }
+    },
+    {
+      "no": 3,
+      "title": "Rainpane",
+      "original_title": "Ikebukuro Rain",
+      "hook_line": "창밖엔 비, 집중은 안쪽에",
+      "shorts_caption": "빗소리 대신 로파이, 창 안쪽의 30초.",
+      "want_short": true,
+      "audio": "audio/03.mp3",
+      "duration": 146.39,
+      "cover": "art/cover_03.jpg",
+      "short": {
+        "file": "shorts/03.mp4",
+        "start": 58.6
+      }
+    },
+    {
+      "no": 4,
+      "title": "Shelfhour",
+      "original_title": "Daikanyama Bookshop",
+      "hook_line": "책장 넘기는 소리와 함께",
+      "shorts_caption": "책 한 장 넘길 만큼의 짧은 로파이.",
+      "want_short": true,
+      "audio": "audio/04.mp3",
+      "duration": 190.01,
+      "cover": "art/cover_04.jpg",
+      "short": {
+        "file": "shorts/04.mp4",
+        "start": 76.0
+      }
+    },
+    {
+      "no": 5,
+      "title": "Threeamdesk",
+      "original_title": "3AM Convenience Store",
+      "hook_line": "새벽 3시, 아직 끝나지 않은 과제",
+      "shorts_caption": "새벽까지 남은 일, 조금만 더 힘내는 로파이.",
+      "want_short": true,
+      "audio": "audio/05.mp3",
+      "duration": 207.07,
+      "cover": "art/cover_05.jpg",
+      "short": {
+        "file": "shorts/05.mp4",
+        "start": 82.8
+      }
+    },
+    {
+      "no": 6,
+      "title": "Latelamp",
+      "original_title": "Late Night Shibuya",
+      "hook_line": "늦은 밤 책상, 조금만 더",
+      "shorts_caption": "하루 끝, 마지막 한 줄을 쓰는 시간.",
+      "want_short": true,
+      "audio": "audio/06.mp3",
+      "duration": 161.1,
+      "cover": "art/cover_06.jpg",
+      "short": {
+        "file": "shorts/06.mp4",
+        "start": 64.4
+      }
+    },
+    {
+      "no": 7,
+      "title": "Windowrain",
+      "original_title": "Rainy Yanaka",
+      "hook_line": "비 오는 밤, 가사 없는 30초",
+      "shorts_caption": "비 오는 밤 창가에서 듣는 기타 로파이.",
+      "want_short": true,
+      "audio": "audio/07.mp3",
+      "duration": 194.38,
+      "cover": "art/cover_07.jpg",
+      "short": {
+        "file": "shorts/07.mp4",
+        "start": 77.8
+      }
+    },
+    {
+      "no": 8,
+      "title": "Slowmorning",
+      "original_title": "Setagaya Slow Morning",
+      "hook_line": "느린 아침, 오늘 할 일 하나",
+      "shorts_caption": "서두르지 않는 아침, 할 일 하나만 적어 두기.",
+      "want_short": true,
+      "audio": "audio/08.mp3",
+      "duration": 167.26,
+      "cover": "art/cover_08.jpg",
+      "short": {
+        "file": "shorts/08.mp4",
+        "start": 66.9
+      }
+    },
+    {
+      "no": 9,
+      "title": "Gardenbreath",
+      "original_title": "Kiyosumi Garden",
+      "hook_line": "잠깐 숨 고르기, 플루트 한 소절",
+      "shorts_caption": "공부 사이 숨 고르는 30초.",
+      "want_short": true,
+      "audio": "audio/09.mp3",
+      "duration": 180.9,
+      "cover": "art/cover_09.jpg",
+      "short": {
+        "file": "shorts/09.mp4",
+        "start": 72.4
+      }
+    },
+    {
+      "no": 10,
+      "title": "Vibenight",
+      "original_title": "Nakameguro Canal",
+      "hook_line": "조용한 밤, 비브라폰 한 소절",
+      "shorts_caption": "조용한 밤 책상 위로 흐르는 비브라폰.",
+      "want_short": true,
+      "audio": "audio/10.mp3",
+      "duration": 227.47,
+      "cover": "art/cover_10.jpg",
+      "short": {
+        "file": "shorts/10.mp4",
+        "start": 91.0
+      }
+    }
+  ]
+}
