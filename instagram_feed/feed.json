@@ -1,7 +1,7 @@
 {
  "account": "@j_jlaylist",
  "timezone": "Asia/Seoul",
- "updated": "2026-12-25T20:43+09:00",
+ "updated": "2026-12-25T21:36+09:00",
  "items": [
   {
    "id": "lights-out-behind-the-stage#01",
@@ -76,7 +76,7 @@
   {
    "id": "lofi-20261223-clearing-wednesday-night#07",
    "publish_at": "2026-12-25T21:00+09:00",
-   "status": "upcoming",
+   "status": "past",
    "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261223-clearing-wednesday-night/lofi-20261223-clearing-wednesday-night_07.mp4",
    "caption": "구름이 걷히는 순간 집중 ON\n\n창밖 구름이 걷히고 별이 보이기 시작할 때 듣는 집중 로파이.\n\n🌦 오늘의 날씨 로파이 · 『구름이 걷힌 수요일 밤의 책상』 — Cloudrift\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #수요일밤공부 #겨울밤로파이 #흐린날음악 #새벽공부 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악",
    "ai_label": true,
