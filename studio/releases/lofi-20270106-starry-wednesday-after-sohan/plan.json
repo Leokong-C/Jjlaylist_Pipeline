@@ -62,7 +62,11 @@
       "shorts_caption": "영하의 맑은 수요일 밤, 별 보며 듣는 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 157.23
+      "duration": 157.23,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 62.9
+      }
     },
     {
       "no": 2,
@@ -125,7 +129,11 @@
       "shorts_caption": "흐트러진 집중을 다시 모으는 수요일 밤 로파이.",
       "want_short": true,
       "audio": "audio/07.mp3",
-      "duration": 196.7
+      "duration": 196.7,
+      "short": {
+        "file": "shorts/07.mp4",
+        "start": 78.7
+      }
     },
     {
       "no": 8,
@@ -208,7 +216,11 @@
       "shorts_caption": "추운 밤 따뜻한 차와 함께 쉬어 가는 로파이.",
       "want_short": true,
       "audio": "audio/15.mp3",
-      "duration": 173.4
+      "duration": 173.4,
+      "short": {
+        "file": "shorts/15.mp4",
+        "start": 69.4
+      }
     },
     {
       "no": 16,

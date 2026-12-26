@@ -62,7 +62,11 @@
       "shorts_caption": "찬 공기 속 따뜻한 차와 함께하는 화요일 밤 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 178.91
+      "duration": 178.91,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 71.6
+      }
     },
     {
       "no": 2,
@@ -125,7 +129,11 @@
       "shorts_caption": "오늘 할 일을 지워 가며 듣는 집중 로파이.",
       "want_short": true,
       "audio": "audio/07.mp3",
-      "duration": 202.89
+      "duration": 202.89,
+      "short": {
+        "file": "shorts/07.mp4",
+        "start": 81.2
+      }
     },
     {
       "no": 8,
@@ -208,7 +216,11 @@
       "shorts_caption": "주전자 물 끓는 밤, 쉬어 가는 로파이.",
       "want_short": true,
       "audio": "audio/15.mp3",
-      "duration": 190.48
+      "duration": 190.48,
+      "short": {
+        "file": "shorts/15.mp4",
+        "start": 76.2
+      }
     },
     {
       "no": 16,
@@ -261,5 +273,16 @@
       "duration": 188.32
     }
   ],
-  "created": "2026-12-25T17:56:07"
+  "created": "2026-12-25T17:56:07",
+  "approved": true,
+  "youtube": {
+    "album": "k0X2aNqK4kg",
+    "album_at": "2027-01-12T21:00:00+09:00",
+    "short_1": "ikkpZD8ZyGc",
+    "short_1_at": "2027-01-13T21:00:00+09:00",
+    "short_7": "gFgatkVZn3g",
+    "short_7_at": "2027-01-14T21:00:00+09:00",
+    "short_15": "o_qc8q1q-ac",
+    "short_15_at": "2027-01-15T21:00:00+09:00"
+  }
 }

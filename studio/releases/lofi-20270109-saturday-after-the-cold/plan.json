@@ -62,7 +62,11 @@
       "shorts_caption": "꽁꽁 언 한 주 뒤, 조금 느슨한 주말 밤 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 187.04
+      "duration": 187.04,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 74.8
+      }
     },
     {
       "no": 2,
@@ -85,7 +89,11 @@
       "shorts_caption": "주말 밤 미뤄 둔 책을 펴며 듣는 로파이.",
       "want_short": true,
       "audio": "audio/03.mp3",
-      "duration": 170.14
+      "duration": 170.14,
+      "short": {
+        "file": "shorts/03.mp4",
+        "start": 68.1
+      }
     },
     {
       "no": 4,
@@ -208,7 +216,11 @@
       "shorts_caption": "포근해진 밤 핫초코와 함께 쉬어 가는 로파이.",
       "want_short": true,
       "audio": "audio/15.mp3",
-      "duration": 172.43
+      "duration": 172.43,
+      "short": {
+        "file": "shorts/15.mp4",
+        "start": 69.0
+      }
     },
     {
       "no": 16,

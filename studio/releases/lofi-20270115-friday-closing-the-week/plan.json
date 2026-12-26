@@ -62,7 +62,11 @@
       "shorts_caption": "이번 주를 정리하며 듣는 금요일 밤 로파이.",
       "want_short": true,
       "audio": "audio/01.mp3",
-      "duration": 189.15
+      "duration": 189.15,
+      "short": {
+        "file": "shorts/01.mp4",
+        "start": 75.7
+      }
     },
     {
       "no": 2,
@@ -85,7 +89,11 @@
       "shorts_caption": "해낸 일을 노트에 적으며 듣는 잔잔한 로파이.",
       "want_short": true,
       "audio": "audio/03.mp3",
-      "duration": 184.01
+      "duration": 184.01,
+      "short": {
+        "file": "shorts/03.mp4",
+        "start": 73.6
+      }
     },
     {
       "no": 4,
@@ -228,7 +236,11 @@
       "shorts_caption": "노트북을 덮고 쉬어 가는 금요일 밤 로파이.",
       "want_short": true,
       "audio": "audio/17.mp3",
-      "duration": 168.91
+      "duration": 168.91,
+      "short": {
+        "file": "shorts/17.mp4",
+        "start": 67.6
+      }
     },
     {
       "no": 18,
@@ -261,5 +273,12 @@
       "duration": 182.99
     }
   ],
-  "created": "2026-12-25T17:56:07"
+  "created": "2026-12-25T17:56:07",
+  "approved": true,
+  "youtube": {
+    "album": "anKr87In-UQ",
+    "album_at": "2027-01-15T21:00:00+09:00",
+    "short_1": "-i1ti2wX2hs",
+    "short_1_at": "2027-01-16T21:00:00+09:00"
+  }
 }
