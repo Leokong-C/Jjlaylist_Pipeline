@@ -156,6 +156,9 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
     album_title = plan.get("youtube_title") or fmt.format(project=project, album=plan.get("album_title", ""))
     log = plan.setdefault("youtube", {})
     used = 0
+    def save():                                         # 업로드마다 기록 (도중 실패해도 중복 업로드 방지)
+        if not dry:
+            (d / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
     if not archive and not log.get("album") and used < budget:
         when = publish_at or album_slot(plan, dt.datetime.now(KST))
         print(f"▶ [{slug}] 풀앨범")
@@ -164,7 +167,7 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
                               body(album_title, ko_desc, tags, when,
                                    (i18n.album_title_en(plan), i18n.album_desc_en(plan, ko_desc)) if en else None),
                               d / "video" / "thumbnail.jpg", dry)
-        log["album_at"] = when.isoformat(); used += 1
+        log["album_at"] = when.isoformat(); used += 1; save()
     if log.get("album") or archive:
         now = dt.datetime.now(KST)
         nb = plan.get("not_before")                    # 보관함 쇼츠: 이 날짜 이후의 빈 날만 사용 (정규 쇼츠 자리 보호)
@@ -191,7 +194,7 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
                               body(f"{t['hook_line']} | {project} - {t['title']}", desc, tags, when, short_en), None, dry)
             log[f"{key}_at"] = when.isoformat()
             taken.add(when.date()); prev = when
-            used += 1
+            used += 1; save()
     if not dry:
         (d / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
     return used

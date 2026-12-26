@@ -22,6 +22,10 @@ on:
         description: 'dry-run (업로드 안 함)'
         type: boolean
         default: false
+      max_uploads:
+        description: '이번 실행 최대 업로드 수 (일일 한도 6)'
+        required: false
+        default: '6'
 
 permissions:
   contents: write
@@ -107,6 +111,7 @@ jobs:
           ARGS=""
           if [ -n "${{ github.event.inputs.slug }}" ]; then ARGS="$ARGS --slug ${{ github.event.inputs.slug }}"; fi
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ -n "${{ github.event.inputs.max_uploads }}" ]; then ARGS="$ARGS --max-uploads ${{ github.event.inputs.max_uploads }}"; fi
           python autopublish.py $ARGS 2>&1 | tee publish.log
           exit ${PIPESTATUS[0]}
       - name: Commit upload log (plan.json)
@@ -158,6 +163,7 @@ jobs:
           ARGS="--approved-only"
           if [ -n "${{ github.event.inputs.slug }}" ]; then ARGS="$ARGS --slug ${{ github.event.inputs.slug }}"; fi
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ -n "${{ github.event.inputs.max_uploads }}" ]; then ARGS="$ARGS --max-uploads ${{ github.event.inputs.max_uploads }}"; fi
           python autopublish.py $ARGS 2>&1 | tee publish.log
           exit ${PIPESTATUS[0]}
       - name: Commit upload log (plan.json)
