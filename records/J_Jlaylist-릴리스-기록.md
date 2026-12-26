@@ -4,7 +4,7 @@ tags:
   - 릴리스
   - 전자책
 up: "[[J_Jlaylist-MOC]]"
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 릴리스 기록 (자동 생성)
@@ -34,16 +34,17 @@ updated: 2026-12-25
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:57
 - 콘셉트: 1월 한가운데, 해는 조금씩 길어지지만 밤공기는 여전히 차가운 화요일입니다. 주전자에서 물이 끓는 소리와 함께, 오늘 해야 할 일을 하나씩 지워 가는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/k0X2aNqK4kg (공개 2027-01-12 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Kettlehour |  | — | 2:59 | — |
+| 1 | lofi | Kettlehour |  | — | 2:59 | https://youtu.be/ikkpZD8ZyGc |
 | 2 | lofi | Midwinterdesk |  | — | 3:04 | — |
 | 3 | lofi | Teapour |  | — | 2:58 | — |
 | 4 | lofi | Leafsteep |  | — | 3:23 | — |
 | 5 | lofi | Daylengthen |  | — | 2:39 | — |
 | 6 | lofi | Slowsun |  | — | 2:56 | — |
-| 7 | lofi | Checkmark |  | — | 3:23 | — |
+| 7 | lofi | Checkmark |  | — | 3:23 | https://youtu.be/gFgatkVZn3g |
 | 8 | lofi | Tasklight |  | — | 3:02 | — |
 | 9 | lofi | Steepfocus |  | — | 3:21 | — |
 | 10 | lofi | Deskember |  | — | 3:07 | — |
@@ -51,7 +52,7 @@ updated: 2026-12-25
 | 12 | lofi | Tuesdaylane |  | — | 2:51 | — |
 | 13 | lofi | Kettlestride |  | — | 2:44 | — |
 | 14 | lofi | Brewbeat |  | — | 2:39 | — |
-| 15 | lofi | Grainsteam |  | — | 3:10 | — |
+| 15 | lofi | Grainsteam |  | — | 3:10 | https://youtu.be/o_qc8q1q-ac |
 | 16 | lofi | Cupholder |  | — | 2:59 | — |
 | 17 | lofi | Leaflull |  | — | 2:59 | — |
 | 18 | lofi | Warmsteep |  | — | 2:49 | — |
@@ -91,12 +92,13 @@ updated: 2026-12-25
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 61:19
 - 콘셉트: 새해의 들뜸이 가라앉고 일상이 자리를 잡은 1월 중순의 금요일 밤입니다. 이번 주에 해낸 것들을 노트에 적고 노트북을 덮기 전, 천천히 숨을 고르는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/anKr87In-UQ (공개 2027-01-15 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Weekclose |  | — | 3:09 | — |
+| 1 | lofi | Weekclose |  | — | 3:09 | https://youtu.be/-i1ti2wX2hs |
 | 2 | lofi | Fridaywick |  | — | 2:58 | — |
-| 3 | lofi | Donelist |  | — | 3:04 | — |
+| 3 | lofi | Donelist |  | — | 3:04 | https://youtu.be/Pbxfs37AqZI |
 | 4 | lofi | Journalwarm |  | — | 3:08 | — |
 | 5 | lofi | Glasslights |  | — | 2:48 | — |
 | 6 | lofi | Neonmild |  | — | 2:50 | — |
@@ -110,7 +112,7 @@ updated: 2026-12-25
 | 14 | lofi | Hornsoft |  | — | 3:07 | — |
 | 15 | lofi | Yujawarm |  | — | 3:12 | — |
 | 16 | lofi | Mugnight |  | — | 3:09 | — |
-| 17 | lofi | Lidclosed |  | — | 2:49 | — |
+| 17 | lofi | Lidclosed |  | — | 2:49 | https://youtu.be/H3DNmwy6qho |
 | 18 | lofi | Exhale |  | — | 2:56 | — |
 | 19 | lofi | Saturdaysoon |  | — | 2:54 | — |
 | 20 | lofi | Lampdown |  | — | 3:03 | — |
@@ -119,12 +121,13 @@ updated: 2026-12-25
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 62:43
 - 콘셉트: 아침엔 영하 17도까지 떨어졌다가, 밤이 되며 영하 1도 안팎으로 누그러지는 토요일입니다. 꽁꽁 언 한 주를 보내고 맞는 조금 느슨한 주말 밤, 미뤄 둔 책과 취미를 꺼내 보는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/GFBGKarsZ2U (공개 2027-01-09 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Thawnight |  | — | 3:07 | — |
+| 1 | lofi | Thawnight |  | — | 3:07 | https://youtu.be/Uk2hbjlUWw0 |
 | 2 | lofi | Loosen |  | — | 3:12 | — |
-| 3 | lofi | Novelhour |  | — | 2:50 | — |
+| 3 | lofi | Novelhour |  | — | 2:50 | https://youtu.be/Q0pQke2hoIk |
 | 4 | lofi | Bookmarkwarm |  | — | 3:00 | — |
 | 5 | lofi | Meltglass |  | — | 2:44 | — |
 | 6 | lofi | Dripfrost |  | — | 3:08 | — |
@@ -136,7 +139,7 @@ updated: 2026-12-25
 | 12 | lofi | Clouddrift |  | — | 3:13 | — |
 | 13 | lofi | Mellowsax |  | — | 3:13 | — |
 | 14 | lofi | Saturdaystride |  | — | 3:39 | — |
-| 15 | lofi | Cocoabreak |  | — | 2:52 | — |
+| 15 | lofi | Cocoabreak |  | — | 2:52 | https://youtu.be/h1LBISCjMdI |
 | 16 | lofi | Blanketsofa |  | — | 3:17 | — |
 | 17 | lofi | Lullthaw |  | — | 3:18 | — |
 | 18 | lofi | Softsaturday |  | — | 3:04 | — |
