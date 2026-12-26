@@ -1,7 +1,7 @@
 {
  "account": "@j_jlaylist",
  "timezone": "Asia/Seoul",
- "updated": "2026-12-26T14:19+09:00",
+ "updated": "2026-12-26T14:49+09:00",
  "items": [
   {
    "id": "lights-out-behind-the-stage#01",
@@ -84,16 +84,6 @@
    "album": "구름이 걷힌 수요일 밤의 책상"
   },
   {
-   "id": "lofi-20261223-clearing-wednesday-night#11",
-   "publish_at": "2026-12-26T21:00+09:00",
-   "status": "upcoming",
-   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261223-clearing-wednesday-night/lofi-20261223-clearing-wednesday-night_11.mp4",
-   "caption": "구름 걷힌 밤, 별 보며 공부\n\n밤늦게 구름이 걷히고 별이 보이는 겨울밤 창가에서 듣는 잔잔한 로파이.\n\n🌦 오늘의 날씨 로파이 · 『구름이 걷힌 수요일 밤의 책상』 — Starseam\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #수요일밤공부 #겨울밤로파이 #흐린날음악 #새벽공부 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악",
-   "ai_label": true,
-   "youtube_short": "https://youtube.com/shorts/9GKdQQSyh9k",
-   "album": "구름이 걷힌 수요일 밤의 책상"
-  },
-  {
    "id": "lofi-20261225-clear-christmas-night#01",
    "publish_at": "2026-12-26T21:00+09:00",
    "status": "upcoming",
@@ -111,16 +101,6 @@
    "caption": "영하 7도, 별이 또렷한 밤\n\n맑게 갠 영하의 크리스마스 밤, 창가에서 듣는 집중 로파이.\n\n🌦 오늘의 날씨 로파이 · 『별이 또렷한 영하 7도의 크리스마스 밤』 — Sleighless\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #크리스마스로파이 #크리스마스공부 #겨울밤로파이 #캐럴없는크리스마스 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악",
    "ai_label": true,
    "youtube_short": "https://youtube.com/shorts/l6ZZpNyMZgk",
-   "album": "별이 또렷한 영하 7도의 크리스마스 밤"
-  },
-  {
-   "id": "lofi-20261225-clear-christmas-night#15",
-   "publish_at": "2026-12-28T21:00+09:00",
-   "status": "upcoming",
-   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261225-clear-christmas-night/lofi-20261225-clear-christmas-night_15.mp4",
-   "caption": "코코아 한 잔의 쉬는 시간\n\n트리 전구 옆에서 코코아 한 잔과 함께 듣는 포근한 로파이.\n\n🌦 오늘의 날씨 로파이 · 『별이 또렷한 영하 7도의 크리스마스 밤』 — Marshmallow\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #크리스마스로파이 #크리스마스공부 #겨울밤로파이 #캐럴없는크리스마스 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악",
-   "ai_label": true,
-   "youtube_short": "https://youtube.com/shorts/Ii5RLWNxpWc",
    "album": "별이 또렷한 영하 7도의 크리스마스 밤"
   },
   {
@@ -152,6 +132,16 @@
    "ai_label": true,
    "youtube_short": "https://youtube.com/shorts/To8wvfrC7BQ",
    "album": "소복소복 눈 내리는 일요일 밤의 책상"
+  },
+  {
+   "id": "lofi-20261223-clearing-wednesday-night#11",
+   "publish_at": "2026-12-31T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261223-clearing-wednesday-night/lofi-20261223-clearing-wednesday-night_11.mp4",
+   "caption": "구름 걷힌 밤, 별 보며 공부\n\n밤늦게 구름이 걷히고 별이 보이는 겨울밤 창가에서 듣는 잔잔한 로파이.\n\n🌦 오늘의 날씨 로파이 · 『구름이 걷힌 수요일 밤의 책상』 — Starseam\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #수요일밤공부 #겨울밤로파이 #흐린날음악 #새벽공부 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/9GKdQQSyh9k",
+   "album": "구름이 걷힌 수요일 밤의 책상"
   },
   {
    "id": "lofi-20261231-last-night-of-the-year#01",
@@ -212,6 +202,16 @@
    "ai_label": true,
    "youtube_short": "https://youtube.com/shorts/D2IO5C6TeNk",
    "album": "새해 첫 일요일, 영하 7도의 맑은 밤 책상"
+  },
+  {
+   "id": "lofi-20261225-clear-christmas-night#15",
+   "publish_at": "2027-01-07T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261225-clear-christmas-night/lofi-20261225-clear-christmas-night_15.mp4",
+   "caption": "코코아 한 잔의 쉬는 시간\n\n트리 전구 옆에서 코코아 한 잔과 함께 듣는 포근한 로파이.\n\n🌦 오늘의 날씨 로파이 · 『별이 또렷한 영하 7도의 크리스마스 밤』 — Marshmallow\n1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)\n\nMureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.\n\n#로파이 #공부음악 #크리스마스로파이 #크리스마스공부 #겨울밤로파이 #캐럴없는크리스마스 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #로파이 #공부음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/Ii5RLWNxpWc",
+   "album": "별이 또렷한 영하 7도의 크리스마스 밤"
   },
   {
    "id": "lofi-20270112-midwinter-tuesday-tea#01",

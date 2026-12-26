@@ -280,7 +280,10 @@
     "album_at": "2026-12-23T21:00:00+09:00",
     "short_1": "vvPRoeMZ940",
     "short_7": "NC-8IeX-Dm4",
-    "short_11": "9GKdQQSyh9k"
+    "short_11": "9GKdQQSyh9k",
+    "short_1_at": "2026-12-24T21:00:00+09:00",
+    "short_7_at": "2026-12-25T21:00:00+09:00",
+    "short_11_at": "2026-12-31T21:00:00+09:00"
   },
   "instagram": {
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lofi-20261223-clearing-wednesday-night"

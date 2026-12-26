@@ -280,7 +280,10 @@
     "album_at": "2026-12-31T21:00:00+09:00",
     "short_1": "JmNsCUI86rA",
     "short_9": "jn7yu44W0Mc",
-    "short_19": "0Z5_hwfaDD0"
+    "short_19": "0Z5_hwfaDD0",
+    "short_1_at": "2027-01-01T21:00:00+09:00",
+    "short_9_at": "2027-01-02T21:00:00+09:00",
+    "short_19_at": "2027-01-03T21:00:00+09:00"
   },
   "instagram": {
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lofi-20261231-last-night-of-the-year"

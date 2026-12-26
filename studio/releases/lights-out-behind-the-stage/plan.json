@@ -70,7 +70,10 @@
     "album_at": "2026-12-13T21:00:00+09:00",
     "short_1": "edqJ5643HTg",
     "short_2": "9sy26EkRDPo",
-    "short_3": "ZkoUf23xr2g"
+    "short_3": "ZkoUf23xr2g",
+    "short_1_at": "2026-12-14T21:00:00+09:00",
+    "short_2_at": "2026-12-15T21:00:00+09:00",
+    "short_3_at": "2026-12-16T21:00:00+09:00"
   },
   "instagram": {
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lights-out-behind-the-stage"

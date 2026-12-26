@@ -38,7 +38,7 @@ jobs:
             apply)    python channel_cleanup.py --apply ;;
             branding) python channel_cleanup.py --branding ;;
             revert)   python channel_cleanup.py --revert ;;
-            reschedule) python channel_cleanup.py --reschedule && python reels_kit.py --feed ../instagram_feed ;;
+            reschedule) python channel_cleanup.py --reschedule ;;
             thumbs)   python channel_cleanup.py --thumbs "${{ github.event.inputs.slugs }}" ;;
             *)        python channel_cleanup.py ;;
           esac
@@ -47,5 +47,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add records/channel_cleanup_log.json studio/releases/*/plan.json instagram_feed 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "chore(channel): cleanup log [skip ci]" && git pull --rebase -q && git push)
+          git add records/channel_cleanup_log.json studio/releases/*/plan.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "chore(channel): ${{ github.event.inputs.mode }} [skip ci]"
+          git pull --rebase -X theirs -q
+          if [ "${{ github.event.inputs.mode }}" = "reschedule" ]; then
+            (cd studio && pip install -q pyyaml >/dev/null 2>&1; python reels_kit.py --feed ../instagram_feed)
+            git add instagram_feed
+            git diff --cached --quiet || git commit -m "chore(feed): 하루 1개 일정 반영 [skip ci]"
+          fi
+          git push
