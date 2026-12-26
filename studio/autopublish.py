@@ -24,6 +24,14 @@ def ready(d) -> bool:
     cover_ok = any((d / "art" / f"cover.{e}").exists() for e in ("png", "jpg", "jpeg", "webp"))
     return audio_ok and cover_ok and not publish.fully_published(plan)
 
+def due_key(x) -> str:
+    """업로드 우선순위: 공개일이 빠른 것부터 (로파이=날씨 날짜, 보관함=not_before, 그 외=생성일)."""
+    f = x / "plan.json"
+    if not f.exists():
+        return "9999"
+    p = json.loads(f.read_text(encoding="utf-8"))
+    return (p.get("weather") or {}).get("date") or p.get("not_before") or p.get("created", "9999")
+
 def needs_render(d, plan) -> bool:
     if plan.get("series") == "archive":
         return not any((d / "shorts").glob("*.mp4"))
@@ -38,7 +46,7 @@ def main():
     a = ap.parse_args()
     dirs = [RELEASES_DIR / a.slug] if a.slug else sorted(
         (x for x in RELEASES_DIR.glob("*") if x.is_dir()),
-        key=lambda x: json.loads((x / "plan.json").read_text(encoding="utf-8")).get("created", "") if (x / "plan.json").exists() else "")
+        key=lambda x: due_key(x))
     todo = [d for d in dirs if ready(d)]
     load = lambda d: json.loads((d / "plan.json").read_text(encoding="utf-8"))
     if a.approved_only:
@@ -52,6 +60,10 @@ def main():
         return prepare(todo, load)
     # dry-run이어도 토큰이 있으면 인증·채널 확인까지는 실제로 수행 (읽기 전용)
     yt = publish.youtube() if (not a.dry_run or os.getenv("TOKEN_PICKLE_B64")) else None
+    if not a.dry_run and not a.approved_only:  # 승인된 실행: 요약에 있던 릴리스 전부 승인 처리 (한도 때문에 못 올린 것도 다음 날 자동으로 이어짐)
+        for d in todo:
+            plan = load(d); plan["approved"] = True
+            (d / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
     budget, total = a.max_uploads, 0
     for d in todo:
         if budget <= 0:
