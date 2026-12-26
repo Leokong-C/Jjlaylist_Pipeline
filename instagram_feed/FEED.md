@@ -1,6 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-25 23:34 KST · 기계용: `feed.json`
+갱신: 2026-12-26 14:19 KST · 기계용: `feed.json`
 
 ## 2026-12-26 21:00 — 구름이 걷힌 수요일 밤의 책상 (lofi-20261223-clearing-wednesday-night#11)
 
@@ -234,4 +234,76 @@ Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다
 Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
 
 #로파이 #공부음악 #새해로파이 #겨울밤로파이 #일요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #새해계획 #로파이 #공부음악
+```
+
+## 2027-01-13 21:00 — 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상 (lofi-20270112-midwinter-tuesday-tea#01)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270112-midwinter-tuesday-tea/lofi-20270112-midwinter-tuesday-tea_01.mp4
+- AI 정보 라벨: 켜기
+
+```
+한겨울 화요일 밤, 책상 앞 1시간
+
+찬 공기 속 따뜻한 차와 함께하는 화요일 밤 로파이.
+
+🌦 오늘의 날씨 로파이 · 『한겨울 화요일 밤, 따뜻한 차 한 잔의 책상』 — Kettlehour
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #한겨울 #겨울밤로파이 #화요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #티타임 #로파이 #공부음악
+```
+
+## 2027-01-14 21:00 — 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상 (lofi-20270112-midwinter-tuesday-tea#07)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270112-midwinter-tuesday-tea/lofi-20270112-midwinter-tuesday-tea_07.mp4
+- AI 정보 라벨: 켜기
+
+```
+할 일 하나씩 지우는 시간
+
+오늘 할 일을 지워 가며 듣는 집중 로파이.
+
+🌦 오늘의 날씨 로파이 · 『한겨울 화요일 밤, 따뜻한 차 한 잔의 책상』 — Checkmark
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #한겨울 #겨울밤로파이 #화요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #티타임 #로파이 #공부음악
+```
+
+## 2027-01-15 21:00 — 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상 (lofi-20270112-midwinter-tuesday-tea#15)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270112-midwinter-tuesday-tea/lofi-20270112-midwinter-tuesday-tea_15.mp4
+- AI 정보 라벨: 켜기
+
+```
+주전자 소리, 보리차 한 잔
+
+주전자 물 끓는 밤, 쉬어 가는 로파이.
+
+🌦 오늘의 날씨 로파이 · 『한겨울 화요일 밤, 따뜻한 차 한 잔의 책상』 — Grainsteam
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #한겨울 #겨울밤로파이 #화요일밤 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #티타임 #로파이 #공부음악
+```
+
+## 2027-01-16 21:00 — 1월 중순 금요일 밤, 한 주를 덮는 책상 (lofi-20270115-friday-closing-the-week#01)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270115-friday-closing-the-week/lofi-20270115-friday-closing-the-week_01.mp4
+- AI 정보 라벨: 켜기
+
+```
+금요일 밤, 한 주를 덮는 시간
+
+이번 주를 정리하며 듣는 금요일 밤 로파이.
+
+🌦 오늘의 날씨 로파이 · 『1월 중순 금요일 밤, 한 주를 덮는 책상』 — Weekclose
+1시간 플레이리스트는 유튜브 @J_Jlaylist 에서 (프로필 링크)
+
+Mureka AI로 만든 연주곡입니다. 기획·선곡은 사람이 했습니다.
+
+#로파이 #공부음악 #금요일밤 #겨울밤로파이 #주말시작 #작업용BGM #집중플레이리스트 #가사없는음악 #오늘의날씨 #한주마무리 #로파이 #공부음악
 ```
