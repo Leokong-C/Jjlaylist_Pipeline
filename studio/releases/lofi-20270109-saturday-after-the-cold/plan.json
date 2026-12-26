@@ -273,5 +273,16 @@
       "duration": 187.51
     }
   ],
-  "created": "2026-12-25T17:56:07"
+  "created": "2026-12-25T17:56:07",
+  "approved": true,
+  "youtube": {
+    "album": "GFBGKarsZ2U",
+    "album_at": "2027-01-09T21:00:00+09:00",
+    "short_1": "Uk2hbjlUWw0",
+    "short_1_at": "2027-01-10T21:00:00+09:00",
+    "short_3": "Q0pQke2hoIk",
+    "short_3_at": "2027-01-11T21:00:00+09:00",
+    "short_15": "h1LBISCjMdI",
+    "short_15_at": "2027-01-12T21:00:00+09:00"
+  }
 }
