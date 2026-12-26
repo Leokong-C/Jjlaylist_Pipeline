@@ -1,7 +1,7 @@
 {
   "series": "lofi",
   "album_title": "소한 다음 날, 별이 시린 수요일 밤의 책상",
-  "album_title_en": "",
+  "album_title_en": "The Day After Sohan, a Star-Cold Wednesday Night",
   "youtube_title": "🌟 소한 다음 날, 별이 시린 수요일 밤의 책상 | 오늘의 날씨 로파이 (가사X)",
   "slug": "lofi-20270106-starry-wednesday-after-sohan",
   "concept": "절기 소한이 지난 다음 날, 한낮에도 영하에 머무는 맑고 추운 수요일입니다. 해가 지면 별이 시리게 빛나고, 창문에는 김이 서립니다. 한 주의 가운데에서 흐트러진 집중을 다시 모으는 1시간을 담았습니다.",
@@ -66,7 +66,9 @@
       "short": {
         "file": "shorts/01.mp4",
         "start": 62.9
-      }
+      },
+      "hook_line_en": "The day after Sohan, stars sharp with cold",
+      "shorts_caption_en": "Lofi for stargazing on a clear, freezing Wednesday night."
     },
     {
       "no": 2,
@@ -133,7 +135,9 @@
       "short": {
         "file": "shorts/07.mp4",
         "start": 78.7
-      }
+      },
+      "hook_line_en": "Midweek, focus again",
+      "shorts_caption_en": "Wednesday night lofi to pull your focus back together."
     },
     {
       "no": 8,
@@ -220,7 +224,9 @@
       "short": {
         "file": "shorts/15.mp4",
         "start": 69.4
-      }
+      },
+      "hook_line_en": "Foggy window, a cup of ginger tea",
+      "shorts_caption_en": "A lofi break with warm tea on a cold night."
     },
     {
       "no": 16,
@@ -273,5 +279,9 @@
       "duration": 158.72
     }
   ],
-  "created": "2026-12-25T17:56:07"
+  "created": "2026-12-25T17:56:07",
+  "youtube_title_en": "🌟 The Day After Sohan, a Star-Cold Wednesday Night | Seoul Weather Lofi · 1 Hour Study Music",
+  "concept_en": "The day after Sohan — 'minor cold' on the traditional Korean calendar — a clear Wednesday that stays below freezing even at noon. After sunset the stars shine sharp and the window fogs up. An hour to gather your scattered focus in the middle of the week.",
+  "thumb_title_en": "The Day After Sohan,\nA Star-Cold Wednesday",
+  "thumb_chip_en": "JAN 6 WED · CLEAR · -7°C"
 }

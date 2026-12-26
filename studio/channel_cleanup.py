@@ -22,7 +22,15 @@ ROOT = Path(__file__).resolve().parent
 LOG = ROOT.parent / "records" / "channel_cleanup_log.json"
 CUTOFF = "2026-12-01T00:00:00Z"
 
-DESCRIPTION = """오늘의 날씨 로파이 — 그날 서울의 실제 날씨로 만드는 1시간 공부·작업 플레이리스트 (가사 없음)
+DESCRIPTION = """Seoul Weather Lofi — 1-hour study & work playlists made from Seoul's real weather on the day (no lyrics)
+
+☁️ Cloudy days, ❄️ snowy nights, ⛅ evenings when the clouds clear… Each playlist's music and art are planned from the forecast for its publish day.
+🎧 1 hour · about 20 instrumental lofi / chillhop tracks
+🌙 New playlist at 9 PM KST · Shorts every day
+Music: generated with Mureka, then curated and mastered by a human / Art: AI-generated, edited
+
+——— 한국어 ———
+오늘의 날씨 로파이 — 그날 서울의 실제 날씨로 만드는 1시간 공부·작업 플레이리스트 (가사 없음)
 
 ☁️ 흐린 날, ❄️ 눈 오는 밤, ⛅ 구름이 걷힌 저녁… 공개되는 날의 예보를 보고 곡과 그림을 준비합니다.
 🎧 1시간 · 약 20곡 · 가사 없는 로파이 / 칠합
@@ -183,11 +191,58 @@ def reschedule(yt, apply):
     print(f"::RESULT::RESCHEDULED_{len(pend)}{'' if apply else '_DRY'}")
 
 
+def localize(yt, apply):
+    """예약(공개 전) 영상 제목·설명을 영어 기본 + 한국어 번역으로, 앨범 썸네일은 영어판으로 교체."""
+    import i18n, publish as P
+    now = dt.datetime.now(P.KST)
+    jobs = []
+    for slug, p in P.all_plans():
+        log = p.get("youtube", {})
+        if p.get("youtube_title_en") and log.get("album") and log.get("album_at") and dt.datetime.fromisoformat(log["album_at"]) > now:
+            jobs.append((slug, p, None, log["album"]))
+        for t in p.get("tracks", []):
+            vid, at = log.get(f"short_{t['no']}"), log.get(f"short_{t['no']}_at")
+            if vid and at and t.get("hook_line_en") and dt.datetime.fromisoformat(at) > now:
+                jobs.append((slug, p, t, vid))
+    n = 0
+    for slug, p, t, vid in jobs:
+        v = yt.videos().list(part="snippet,localizations", id=vid).execute()["items"]
+        if not v:
+            print(f"  ⚠️ {vid} 없음"); continue
+        sn = v[0]["snippet"]
+        ko_t, ko_d = sn["title"], sn.get("description", "")
+        if sn.get("defaultLanguage") == "en":                 # 이미 적용됨 → 한국어는 번역본에서
+            loc = (v[0].get("localizations") or {}).get("ko") or {}
+            ko_t, ko_d = loc.get("title", ko_t), loc.get("description", ko_d)
+        if t is None:
+            en_t, en_d = i18n.album_title_en(p), i18n.album_desc_en(p, ko_d)
+        else:
+            link = next((l + "\n" for l in ko_d.splitlines() if "youtu.be/" in l or "@J_Jlaylist" in l), "")
+            en_t, en_d = i18n.short_title_en(p, t), i18n.short_desc_en(p, t, t.get("shorts_caption", ""), link)
+        print(f"  {'🌐' if apply else '·'} {slug[:34]:34s} {'album' if t is None else '#%02d' % t['no']:6s} {en_t[:70]}")
+        if not apply:
+            continue
+        snip, loc = i18n.localized(en_t, en_d, ko_t, ko_d)
+        body = {"id": vid, "snippet": {"title": snip["title"], "description": snip["description"],
+                                       "categoryId": sn.get("categoryId", "10"), "tags": i18n.tags(p, sn.get("tags", [])),
+                                       "defaultLanguage": "en", "defaultAudioLanguage": "zxx"},
+                "localizations": loc}
+        yt.videos().update(part="snippet,localizations", body=body).execute()
+        if t is None:
+            th = ROOT / "releases" / slug / "art" / "thumbnail.jpg"
+            if th.exists():
+                from googleapiclient.http import MediaFileUpload
+                yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(th), mimetype="image/jpeg")).execute()
+                print(f"     🖼 썸네일(영어판) 교체")
+        n += 1
+    print(f"::RESULT::LOCALIZED_{n}_OF_{len(jobs)}{'' if apply else '_DRY'}")
+
+
 def branding(yt):
     ch = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
     bs = ch["brandingSettings"]
     bs.setdefault("channel", {})["description"] = DESCRIPTION
-    bs["channel"]["keywords"] = '"오늘의 날씨 로파이" 로파이 공부음악 작업용BGM 가사없는음악 lofi "study music" 플레이리스트'
+    bs["channel"]["keywords"] = '"Seoul Weather Lofi" "lofi hip hop" "focus music" Seoul "오늘의 날씨 로파이" 로파이 공부음악 작업용BGM 가사없는음악 lofi "study music" 플레이리스트'
     banner = ROOT / "branding" / "banner.jpg"
     if banner.exists():
         from googleapiclient.http import MediaFileUpload
@@ -206,6 +261,7 @@ if __name__ == "__main__":
     ap.add_argument("--branding", action="store_true")
     ap.add_argument("--thumbs", default="", help="쉼표로 구분한 slug 목록")
     ap.add_argument("--reschedule", action="store_true", help="예약 쇼츠를 하루 1개로 재배치")
+    ap.add_argument("--localize", action="store_true", help="예약 영상 영어 기본+한국어 번역, 썸네일 영어판 + 채널 설명")
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     yt = publish.youtube()
@@ -213,6 +269,10 @@ if __name__ == "__main__":
         revert(yt)
     elif a.branding:
         branding(yt)
+    elif a.localize:
+        localize(yt, not a.dry)
+        if not a.dry:
+            branding(yt)
     elif a.reschedule:
         reschedule(yt, not a.dry)
     elif a.thumbs:

@@ -1,7 +1,7 @@
 {
   "series": "lofi",
   "album_title": "한겨울 화요일 밤, 따뜻한 차 한 잔의 책상",
-  "album_title_en": "",
+  "album_title_en": "Midwinter Tuesday Night, a Warm Cup of Tea",
   "youtube_title": "🌙 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상 | 오늘의 날씨 로파이 (가사X)",
   "slug": "lofi-20270112-midwinter-tuesday-tea",
   "concept": "1월 한가운데, 해는 조금씩 길어지지만 밤공기는 여전히 차가운 화요일입니다. 주전자에서 물이 끓는 소리와 함께, 오늘 해야 할 일을 하나씩 지워 가는 1시간을 담았습니다.",
@@ -66,7 +66,9 @@
       "short": {
         "file": "shorts/01.mp4",
         "start": 71.6
-      }
+      },
+      "hook_line_en": "Midwinter Tuesday night, one hour at the desk",
+      "shorts_caption_en": "Tuesday night lofi with warm tea in the cold air."
     },
     {
       "no": 2,
@@ -133,7 +135,9 @@
       "short": {
         "file": "shorts/07.mp4",
         "start": 81.2
-      }
+      },
+      "hook_line_en": "Crossing off to-dos one by one",
+      "shorts_caption_en": "Focus lofi for working through today's list."
     },
     {
       "no": 8,
@@ -220,7 +224,9 @@
       "short": {
         "file": "shorts/15.mp4",
         "start": 76.2
-      }
+      },
+      "hook_line_en": "Kettle sounds, a cup of barley tea",
+      "shorts_caption_en": "A lofi break while the kettle boils."
     },
     {
       "no": 16,
@@ -287,5 +293,9 @@
   },
   "instagram": {
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lofi-20270112-midwinter-tuesday-tea"
-  }
+  },
+  "youtube_title_en": "🌙 Midwinter Tuesday Night, a Warm Cup of Tea | Seoul Weather Lofi · 1 Hour Study Music",
+  "concept_en": "Mid-January: the days are slowly getting longer, but the night air is still cold. With the kettle coming to a boil, this is an hour to cross off today's to-dos one by one.",
+  "thumb_title_en": "Midwinter Tuesday,\nA Warm Cup of Tea",
+  "thumb_chip_en": "JAN 12 TUE · CLEAR · -4°C"
 }

@@ -1,7 +1,7 @@
 {
   "series": "lofi",
   "album_title": "1월 중순 금요일 밤, 한 주를 덮는 책상",
-  "album_title_en": "",
+  "album_title_en": "Mid-January Friday Night, Closing the Week",
   "youtube_title": "🌆 1월 중순 금요일 밤, 한 주를 덮는 책상 | 오늘의 날씨 로파이 (가사X)",
   "slug": "lofi-20270115-friday-closing-the-week",
   "concept": "새해의 들뜸이 가라앉고 일상이 자리를 잡은 1월 중순의 금요일 밤입니다. 이번 주에 해낸 것들을 노트에 적고 노트북을 덮기 전, 천천히 숨을 고르는 1시간을 담았습니다.",
@@ -66,7 +66,9 @@
       "short": {
         "file": "shorts/01.mp4",
         "start": 75.7
-      }
+      },
+      "hook_line_en": "Friday night, closing the week",
+      "shorts_caption_en": "Friday night lofi for wrapping up the week."
     },
     {
       "no": 2,
@@ -93,7 +95,9 @@
       "short": {
         "file": "shorts/03.mp4",
         "start": 73.6
-      }
+      },
+      "hook_line_en": "Writing down what you got done",
+      "shorts_caption_en": "Calm lofi for listing this week's wins in your notebook."
     },
     {
       "no": 4,
@@ -240,7 +244,9 @@
       "short": {
         "file": "shorts/17.mp4",
         "start": 67.6
-      }
+      },
+      "hook_line_en": "Laptop closed, a slow breath",
+      "shorts_caption_en": "Friday night lofi for resting after you close the laptop."
     },
     {
       "no": 18,
@@ -287,5 +293,9 @@
   },
   "instagram": {
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lofi-20270115-friday-closing-the-week"
-  }
+  },
+  "youtube_title_en": "🌆 Mid-January Friday Night, Closing the Week | Seoul Weather Lofi · 1 Hour Study Music",
+  "concept_en": "A mid-January Friday night, when the new-year buzz has settled into routine. Write down what you got done this week and take a slow breath before closing the laptop.",
+  "thumb_title_en": "Friday Night,\nClosing the Week",
+  "thumb_chip_en": "JAN 15 FRI · CLEAR · -4°C"
 }

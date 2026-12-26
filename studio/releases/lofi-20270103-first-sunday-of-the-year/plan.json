@@ -1,7 +1,7 @@
 {
   "series": "lofi",
   "album_title": "새해 첫 일요일, 영하 7도의 맑은 밤 책상",
-  "album_title_en": "",
+  "album_title_en": "First Sunday of the Year, a Clear -7°C Night",
   "youtube_title": "✨ 새해 첫 일요일, 영하 7도의 맑은 밤 책상 | 오늘의 날씨 로파이 (가사X)",
   "slug": "lofi-20270103-first-sunday-of-the-year",
   "concept": "새해 첫 주말이 끝나는 일요일 밤. 하늘은 맑고 기온은 영하 7도 안팎까지 내려가 공기가 유난히 또렷합니다. 연휴의 들뜬 기분을 조용히 내려놓고, 새 다이어리 첫 주의 할 일을 한 줄씩 적어 보는 1시간을 담았습니다.",
@@ -66,7 +66,9 @@
       "short": {
         "file": "shorts/01.mp4",
         "start": 68.2
-      }
+      },
+      "hook_line_en": "First Sunday night of the year, one hour at the desk",
+      "shorts_caption_en": "A clear, cold first Sunday — lofi for planning week one."
     },
     {
       "no": 2,
@@ -93,7 +95,9 @@
       "short": {
         "file": "shorts/03.mp4",
         "start": 70.6
-      }
+      },
+      "hook_line_en": "Writing the first page of a new planner",
+      "shorts_caption_en": "Calm lofi for filling in your new planner's first week."
     },
     {
       "no": 4,
@@ -220,7 +224,9 @@
       "short": {
         "file": "shorts/15.mp4",
         "start": 65.6
-      }
+      },
+      "hook_line_en": "-7°C, a cup of citron tea",
+      "shorts_caption_en": "A lofi break with warm tea on a clear, icy night."
     },
     {
       "no": 16,
@@ -287,5 +293,9 @@
   },
   "instagram": {
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lofi-20270103-first-sunday-of-the-year"
-  }
+  },
+  "youtube_title_en": "✨ First Sunday of the Year, a Clear -7°C Night | Seoul Weather Lofi · 1 Hour Study Music",
+  "concept_en": "The first weekend of the new year ends on a clear Sunday night, around -7°C, the air unusually crisp. Set the holiday buzz down and fill in your new planner's first week, one line at a time.",
+  "thumb_title_en": "First Sunday of the Year,\nA Clear -7°C Night",
+  "thumb_chip_en": "JAN 3 SUN · CLEAR · -7°C"
 }

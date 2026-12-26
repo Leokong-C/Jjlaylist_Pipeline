@@ -20,6 +20,9 @@ from plan_release import call_claude
 SCHEMA = """{
   "album_title": "플레이리스트 한국어 제목 (감성 문장, 25자 이내, 이모지 없이)",
   "youtube_title": "유튜브 제목 — 형식 규칙을 지킬 것 (100자 이내)",
+  "album_title_en": "영어 제목 (자연스러운 영어, 45자 이내, 예: Snowy Sunday Night Desk)",
+  "thumb_title_en": "썸네일용 영어 제목 2줄, \\n 으로 구분 (줄당 24자 이내)",
+  "concept_en": "concept의 자연스러운 영어 버전 (서울 날씨 맥락 유지)",
   "slug": "lofi-영문-소문자-하이픈 (날짜 포함, 예: lofi-20261214-snowy-library)",
   "concept": "설명란 첫 단락 2~3문장. 공개일 날씨와 그 시간대 장면을 구체적으로",
   "cover_prompt": "커버(1:1) 이미지 프롬프트, 영어. 날씨가 보이는 창가가 있는 아늑한 공부 공간, 사람 얼굴 없음, 일러스트 배경화풍",
@@ -29,7 +32,8 @@ SCHEMA = """{
      "names": ["곡명1", "곡명2"]}
   ],
   "shorts": [
-    {"prompt_index": 1, "hook_line": "쇼츠 자막 한 줄 (한국어, 20자 이내)", "caption": "쇼츠 설명 1문장"}
+    {"prompt_index": 1, "hook_line": "쇼츠 자막 한 줄 (한국어, 20자 이내)", "caption": "쇼츠 설명 1문장",
+     "hook_line_en": "영어 자막 한 줄 (45자 이내)", "caption_en": "영어 설명 1문장"}
   ]
 }"""
 
@@ -83,11 +87,16 @@ def to_plan(raw, w, n):
             t["hook_line"] = shorts[t["no"]]["hook_line"]
             t["shorts_caption"] = shorts[t["no"]]["caption"]
             t["want_short"] = True
+            t["hook_line_en"] = shorts[t["no"]].get("hook_line_en", "")
+            t["shorts_caption_en"] = shorts[t["no"]].get("caption_en", "")
     slug = re.sub(r"[^a-z0-9-]", "", raw.get("slug", "").lower()) or f"lofi-{w['date'].replace('-', '')}"
     if not slug.startswith("lofi-"):
         slug = "lofi-" + slug
-    return {"series": "lofi", "album_title": raw["album_title"], "album_title_en": "",
-            "youtube_title": raw["youtube_title"][:100], "slug": slug, "concept": raw["concept"],
+    return {"series": "lofi", "album_title": raw["album_title"], "album_title_en": raw.get("album_title_en", ""),
+            "youtube_title": raw["youtube_title"][:100],
+            "youtube_title_en": (f"{w.get('emoji', '')} {raw['album_title_en']} | Seoul Weather Lofi · 1 Hour Study Music"[:95]
+                                 if raw.get("album_title_en") else ""),
+            "thumb_title_en": raw.get("thumb_title_en", ""), "concept_en": raw.get("concept_en", ""), "slug": slug, "concept": raw["concept"],
             "cover_prompt": raw["cover_prompt"], "tags": raw.get("tags", [])[:15], "weather": w,
             "prompts": [p["style"] for p in raw["prompts"][:n]], "tracks": tracks,
             "created": dt.datetime.now().isoformat(timespec="seconds")}

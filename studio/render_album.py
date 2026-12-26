@@ -54,6 +54,16 @@ def wrap(draw, text, font, max_w):
             cur += ch
     return lines + [cur]
 
+def wrap_words(draw, text, font, max_w):
+    lines, cur = [], ""
+    for w in text.split(" "):
+        test = (cur + " " + w).strip()
+        if draw.textlength(test, font=font) > max_w and cur:
+            lines.append(cur); cur = w
+        else:
+            cur = test
+    return lines + [cur]
+
 def album_frame(cover, plan, project, idx) -> Image.Image:
     bg = fit(cover, W, H).filter(ImageFilter.GaussianBlur(40))
     bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.45)
@@ -86,9 +96,21 @@ def short_frame(cover, project, track) -> Image.Image:
     dr = ImageDraw.Draw(bg); fp = font_path()
     f_hook, f_t = ImageFont.truetype(fp, 64), ImageFont.truetype(fp, 40)
     y = 1360
-    for line in wrap(dr, track.get("hook_line", ""), f_hook, SW - 140):
-        dr.text((SW // 2, y), line, font=f_hook, fill="white", anchor="ma"); y += 84
-    dr.text((SW // 2, 1720), f"{project} · {track['title']}", font=f_t, fill=(200, 210, 210), anchor="ma")
+    en = track.get("hook_line_en")
+    if en:                                               # 영어(크게) + 한국어(작게) 두 줄 — 글로벌 노출용
+        y = 1330
+        for line in wrap_words(dr, en, f_hook, SW - 140):
+            dr.text((SW // 2, y), line, font=f_hook, fill="white", anchor="ma"); y += 80
+        y += 10
+        f_ko = ImageFont.truetype(fp, 46)
+        for line in wrap(dr, track.get("hook_line", ""), f_ko, SW - 160):
+            dr.text((SW // 2, y), line, font=f_ko, fill=(240, 196, 110), anchor="ma"); y += 60
+        tail = f"Seoul Weather Lofi · {track['title']}"
+    else:
+        for line in wrap(dr, track.get("hook_line", ""), f_hook, SW - 140):
+            dr.text((SW // 2, y), line, font=f_hook, fill="white", anchor="ma"); y += 84
+        tail = f"{project} · {track['title']}"
+    dr.text((SW // 2, 1720), tail, font=f_t, fill=(200, 210, 210), anchor="ma")
     return bg
 
 def run(cmd):
@@ -98,6 +120,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slug", required=True)
     ap.add_argument("--no-shorts", action="store_true")
+    ap.add_argument("--shorts-only", action="store_true", help="풀앨범은 건너뛰고 쇼츠만 다시 렌더")
     ap.add_argument("--hook", default="", help="곡번호:시작초,... (기본: 곡 길이의 40%%)")
     ap.add_argument("--short-len", type=int, default=30)
     a = ap.parse_args()
@@ -116,6 +139,9 @@ def main():
     if plan.get("series") == "archive":                      # 이전 곡 재사용 쇼츠 묶음: 앨범 없이 쇼츠만
         project = f"{bible['project']['name']} · {bible.get('lofi', {}).get('name', 'lo-fi')}"
         return render_shorts(d, plan, tracks, cover, project, tmp, a, {}, every=True)
+    if a.shorts_only:
+        hooks = {int(k): float(v) for k, v in (p.split(":") for p in a.hook.split(",") if p)}
+        return render_shorts(d, plan, tracks, cover, project, tmp, a, hooks, every=not lofi)
 
     # 1) 곡별 프레임 + concat 리스트
     lst, chapters, t0 = [], [], 0.0

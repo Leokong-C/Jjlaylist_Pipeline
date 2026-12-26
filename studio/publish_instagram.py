@@ -77,6 +77,17 @@ def due_reels(d: Path, now: dt.datetime, ignore_time=False):
 
 def caption(plan, t, project, tags):
     yt = plan.get("youtube", {})
+    en = t.get("hook_line_en")
+    if en and plan.get("series") in ("lofi", "archive"):     # 영어 먼저 + 한국어 (글로벌 노출)
+        src = (f"🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — {t['title']}" if plan.get("series") == "archive" else
+               f"🌦 Seoul Weather Lofi · {plan.get('album_title_en') or plan['album_title']} — {t['title']}")
+        htags = ["lofi", "studymusic", "lofihiphop", "focusmusic", "SeoulWeatherLofi", "chillbeats"] + \
+                [x.replace(" ", "") for x in ((plan.get("tags") or [])[:4] + ["로파이", "공부음악"])]
+        return "\n".join([en, t.get("hook_line", ""), "",
+                          t.get("shorts_caption_en", ""), t.get("shorts_caption", ""), "", src,
+                          "1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서", "",
+                          "Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.", "",
+                          " ".join("#" + x for x in dict.fromkeys(htags))[:600]])[:2200]
     if plan.get("series") == "archive":
         return "\n".join([t.get("hook_line", ""), "", t.get("shorts_caption", ""), "",
                           f"🌦 오늘의 날씨 로파이 · J_Jlaylist 보관함 — {t['title']}",

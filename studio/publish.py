@@ -15,6 +15,7 @@ publish.py · STEP 5 — J_Jlaylist 채널 업로드 (AI 합성 콘텐츠 표시
 """
 import argparse, base64, json, os, pickle, datetime as dt, yaml
 from config import BIBLE_FILE, TOKEN_PATH, SECRET_FILE, RELEASES_DIR, release_dir
+import i18n
 
 KST = dt.timezone(dt.timedelta(hours=9))
 SCOPES = ["https://www.googleapis.com/auth/youtube"]
@@ -104,19 +105,25 @@ def latest_album(when: dt.datetime):
                 best = (at, log["album"])
     return best[1] if best else None
 
-def body(title, desc, tags, when):
-    return {"snippet": {"title": title[:100], "description": desc[:5000], "tags": tags,
+def body(title, desc, tags, when, en=None):
+    """en=(title_en, desc_en) 이면 영어 기본 + 한국어 번역(localizations.ko)."""
+    b = {"snippet": {"title": title[:100], "description": desc[:5000], "tags": tags,
                         "categoryId": "10", "defaultLanguage": "ko", "defaultAudioLanguage": "ko"},
             "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": True,
                        "publishAt": when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}}
+    if en:
+        snip, loc = i18n.localized(en[0], en[1], title, desc)
+        b["snippet"].update(snip); b["snippet"]["defaultAudioLanguage"] = "zxx"
+        b["localizations"] = loc
+    return b
 
 def upload(yt, path, b, thumb=None, dry=False):
     if dry:
         print(f"   [DRY] {b['snippet']['title']}  → {b['status']['publishAt']}")
         return "DRY_RUN"
     from googleapiclient.http import MediaFileUpload
-    req = yt.videos().insert(part="snippet,status", body=b,
+    req = yt.videos().insert(part="snippet,status" + (",localizations" if "localizations" in b else ""), body=b,
                              media_body=MediaFileUpload(str(path), chunksize=-1, resumable=True))
     resp = None
     while resp is None:
@@ -144,16 +151,18 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
         L = bible.get("lofi", {})
         tags = [*(plan.get("tags") or []), *L.get("tags_base", [])]
         project = f"{project} · {L.get('name', 'lo-fi')}"
-    tags = list(dict.fromkeys([*tags, plan.get("album_title", "")]))[:30]
+    tags = i18n.tags(plan, list(dict.fromkeys([*tags, plan.get("album_title", "")]))[:30])
+    en = i18n.has_en(plan)
     album_title = plan.get("youtube_title") or fmt.format(project=project, album=plan.get("album_title", ""))
     log = plan.setdefault("youtube", {})
     used = 0
     if not archive and not log.get("album") and used < budget:
         when = publish_at or album_slot(plan, dt.datetime.now(KST))
         print(f"▶ [{slug}] 풀앨범")
+        ko_desc = (d / "video" / "description.txt").read_text(encoding="utf-8")
         log["album"] = upload(yt, d / "video" / "full_album.mp4",
-                              body(album_title,
-                                   (d / "video" / "description.txt").read_text(encoding="utf-8"), tags, when),
+                              body(album_title, ko_desc, tags, when,
+                                   (i18n.album_title_en(plan), i18n.album_desc_en(plan, ko_desc)) if en else None),
                               d / "video" / "thumbnail.jpg", dry)
         log["album_at"] = when.isoformat(); used += 1
     if log.get("album") or archive:
@@ -176,8 +185,10 @@ def publish_release(slug, yt, budget=6, publish_at=None, dry=False) -> int:
             link = f"{'1시간 플레이리스트' if lofi else '풀앨범'}: https://youtu.be/{album_id}\n" if album_id else "1시간 플레이리스트: 채널 @J_Jlaylist\n"
             desc = (f"{t.get('shorts_caption','')}\n\n{link}"
                     f"#shorts #{project.split(' · ')[0].replace(' ','')}" + (" #로파이 #공부음악" if lofi else ""))
+            short_en = ((i18n.short_title_en(plan, t), i18n.short_desc_en(plan, t, t.get('shorts_caption', ''), link))
+                        if en and t.get("hook_line_en") else None)
             log[key] = upload(yt, d / t["short"]["file"],
-                              body(f"{t['hook_line']} | {project} - {t['title']}", desc, tags, when), None, dry)
+                              body(f"{t['hook_line']} | {project} - {t['title']}", desc, tags, when, short_en), None, dry)
             log[f"{key}_at"] = when.isoformat()
             taken.add(when.date()); prev = when
             used += 1

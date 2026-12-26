@@ -10,6 +10,11 @@ on:
   schedule:
     - cron: '43 5 * * *'      # 매일 14:43 KST (놓친 릴리스 보충)
   workflow_dispatch:
+    inputs:
+      rebuild:
+        description: '이미 만든 키트의 쇼츠 영상·캡션을 다시 렌더해 덮어쓸 slug (쉼표, all=전체)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -68,6 +73,31 @@ jobs:
             gh release upload "$TAG" reels/$S/up/*.mp4 reels/$S/*_caption.txt --clobber
             URL="${{ github.server_url }}/${{ github.repository }}/releases/tag/$TAG"
             python notify.py reels "reels/$S/kit.json" "$URL" && python reels_kit.py --mark "$S" "$URL"
+          done
+      - name: Rebuild existing kits (영어+한국어 자막·캡션)
+        if: github.event.inputs.rebuild != ''
+        working-directory: studio
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+          pip install -q -r requirements.txt
+          R="${{ github.event.inputs.rebuild }}"
+          if [ "$R" = "all" ]; then
+            R=$(python -c "import json,glob;print(' '.join(f.split('/')[1] for f in sorted(glob.glob('releases/*/plan.json')) if json.load(open(f)).get('instagram',{}).get('kit')))")
+          fi
+          for S in ${R//,/ }; do
+            echo "▶ $S"
+            python render_album.py --slug "$S" --shorts-only
+            python reels_kit.py --build "$S"
+            mkdir -p "reels/$S/up"
+            python - "$S" <<'PY'
+          import json, shutil, sys
+          s = sys.argv[1]; k = json.load(open(f"reels/{s}/kit.json", encoding="utf-8"))
+          for i in k["items"]:
+              shutil.copy(i["video"], f"reels/{s}/up/{i['video_name']}")
+          PY
+            gh release upload "reels-$S" reels/$S/up/*.mp4 reels/$S/*_caption.txt --clobber
           done
       - name: Update public reels feed (instagram_feed/)
         working-directory: studio

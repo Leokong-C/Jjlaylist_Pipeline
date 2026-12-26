@@ -1,7 +1,7 @@
 {
   "series": "lofi",
   "album_title": "한파가 풀린 토요일 밤의 책상",
-  "album_title_en": "",
+  "album_title_en": "Saturday Night After the Cold Snap",
   "youtube_title": "🌤️ 한파가 풀린 토요일 밤의 책상 | 오늘의 날씨 로파이 (가사X)",
   "slug": "lofi-20270109-saturday-after-the-cold",
   "concept": "아침엔 영하 17도까지 떨어졌다가, 밤이 되며 영하 1도 안팎으로 누그러지는 토요일입니다. 꽁꽁 언 한 주를 보내고 맞는 조금 느슨한 주말 밤, 미뤄 둔 책과 취미를 꺼내 보는 1시간을 담았습니다.",
@@ -66,7 +66,9 @@
       "short": {
         "file": "shorts/01.mp4",
         "start": 74.8
-      }
+      },
+      "hook_line_en": "Saturday night, the cold snap breaks",
+      "shorts_caption_en": "Easygoing weekend lofi after a frozen week."
     },
     {
       "no": 2,
@@ -93,7 +95,9 @@
       "short": {
         "file": "shorts/03.mp4",
         "start": 68.1
-      }
+      },
+      "hook_line_en": "Opening the book you put off",
+      "shorts_caption_en": "Lofi for finally opening that book on a weekend night."
     },
     {
       "no": 4,
@@ -220,7 +224,9 @@
       "short": {
         "file": "shorts/15.mp4",
         "start": 69.0
-      }
+      },
+      "hook_line_en": "Weekend night, a cup of hot cocoa",
+      "shorts_caption_en": "A lofi break with hot cocoa on a milder night."
     },
     {
       "no": 16,
@@ -287,5 +293,9 @@
   },
   "instagram": {
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lofi-20270109-saturday-after-the-cold"
-  }
+  },
+  "youtube_title_en": "🌤️ Saturday Night After the Cold Snap | Seoul Weather Lofi · 1 Hour Study Music (No Lyrics)",
+  "concept_en": "Down to -17°C in the morning, easing to around -1°C by night. After a frozen week comes a slightly looser Saturday night — an hour to pull out the book or hobby you've been putting off.",
+  "thumb_title_en": "After the Cold Snap,\nSaturday Night Desk",
+  "thumb_chip_en": "JAN 9 SAT · PARTLY CLOUDY · -2°C"
 }

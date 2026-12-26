@@ -1,7 +1,7 @@
 {
   "series": "lofi",
   "album_title": "소복소복 눈 내리는 일요일 밤의 책상",
-  "album_title_en": "",
+  "album_title_en": "Snowy Sunday Night Desk",
   "youtube_title": "❄️ 소복소복 눈 내리는 일요일 밤의 책상 | 오늘의 날씨 로파이 (가사X)",
   "slug": "lofi-20261227-snowy-sunday-night",
   "concept": "한파가 이어지던 주말 끝, 일요일 저녁부터 서울에 눈이 내리기 시작합니다. 영하 1도 안팎, 창밖 가로등 불빛 사이로 눈송이가 천천히 쌓이고 방 안은 더 조용해집니다. 소리를 흡수하는 눈처럼, 잡생각을 덮고 다음 주를 준비하는 1시간을 담았습니다.",
@@ -66,7 +66,9 @@
       "short": {
         "file": "shorts/01.mp4",
         "start": 74.0
-      }
+      },
+      "hook_line_en": "Snowy Sunday night, one hour at the desk",
+      "shorts_caption_en": "Snow from Sunday evening on — calm lofi by the window."
     },
     {
       "no": 2,
@@ -133,7 +135,9 @@
       "short": {
         "file": "shorts/07.mp4",
         "start": 70.9
-      }
+      },
+      "hook_line_en": "When snow mutes the city, focus ON",
+      "shorts_caption_en": "Focus lofi for when snow covers the city's noise."
     },
     {
       "no": 8,
@@ -220,7 +224,9 @@
       "short": {
         "file": "shorts/15.mp4",
         "start": 81.7
-      }
+      },
+      "hook_line_en": "Snow at the window, a cup of tea",
+      "shorts_caption_en": "A lofi break with warm tea on a snowy night."
     },
     {
       "no": 16,
@@ -287,5 +293,9 @@
   },
   "instagram": {
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lofi-20261227-snowy-sunday-night"
-  }
+  },
+  "youtube_title_en": "❄️ Snowy Sunday Night Desk | Seoul Weather Lofi · 1 Hour Study Music (No Lyrics)",
+  "concept_en": "The cold weekend winds down and snow starts falling over Seoul on Sunday evening. Around -1°C, flakes drift past the streetlights and the room grows quieter. Like snow soaking up the city's noise, this hour helps you settle stray thoughts and get ready for the week ahead.",
+  "thumb_title_en": "Snowy Sunday\nNight Desk",
+  "thumb_chip_en": "DEC 27 SUN · EVENING SNOW · -3°C"
 }
