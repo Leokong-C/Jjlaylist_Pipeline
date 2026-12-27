@@ -1,6 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-27 21:06 KST · 기계용: `feed.json`
+갱신: 2026-12-27 21:52 KST · 기계용: `feed.json`
 
 ## 2026-12-28 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#01)
 
@@ -222,6 +222,46 @@ Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, �
 #lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #크리스마스로파이 #크리스마스공부
 ```
 
+## 2027-01-08 21:00 — 소한 다음 날, 별이 시린 수요일 밤의 책상 (lofi-20270106-starry-wednesday-after-sohan#01)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270106-starry-wednesday-after-sohan/lofi-20270106-starry-wednesday-after-sohan_01.mp4
+- AI 정보 라벨: 켜기
+
+```
+The day after Sohan, stars sharp with cold
+소한 다음 날, 별이 시린 밤
+
+Lofi for stargazing on a clear, freezing Wednesday night.
+영하의 맑은 수요일 밤, 별 보며 듣는 로파이.
+
+🌦 Seoul Weather Lofi · The Day After Sohan, a Star-Cold Wednesday Night — Sohanlight
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #소한 #겨울밤로파이
+```
+
+## 2027-01-09 21:00 — 소한 다음 날, 별이 시린 수요일 밤의 책상 (lofi-20270106-starry-wednesday-after-sohan#07)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270106-starry-wednesday-after-sohan/lofi-20270106-starry-wednesday-after-sohan_07.mp4
+- AI 정보 라벨: 켜기
+
+```
+Midweek, focus again
+한 주의 가운데, 다시 집중
+
+Wednesday night lofi to pull your focus back together.
+흐트러진 집중을 다시 모으는 수요일 밤 로파이.
+
+🌦 Seoul Weather Lofi · The Day After Sohan, a Star-Cold Wednesday Night — Refocus
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #소한 #겨울밤로파이
+```
+
 ## 2027-01-10 21:00 — 한파가 풀린 토요일 밤의 책상 (lofi-20270109-saturday-after-the-cold#01)
 
 - 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270109-saturday-after-the-cold/lofi-20270109-saturday-after-the-cold_01.mp4
@@ -400,4 +440,24 @@ Friday night lofi for resting after you close the laptop.
 Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
 
 #lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #금요일밤 #겨울밤로파이
+```
+
+## 2027-01-19 21:00 — 소한 다음 날, 별이 시린 수요일 밤의 책상 (lofi-20270106-starry-wednesday-after-sohan#15)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270106-starry-wednesday-after-sohan/lofi-20270106-starry-wednesday-after-sohan_15.mp4
+- AI 정보 라벨: 켜기
+
+```
+Foggy window, a cup of ginger tea
+김 서린 창가, 생강차 한 잔
+
+A lofi break with warm tea on a cold night.
+추운 밤 따뜻한 차와 함께 쉬어 가는 로파이.
+
+🌦 Seoul Weather Lofi · The Day After Sohan, a Star-Cold Wednesday Night — Gingersteam
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #소한 #겨울밤로파이
 ```
