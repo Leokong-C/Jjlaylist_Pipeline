@@ -114,7 +114,7 @@ def body(title, desc, tags, when, en=None):
                        "publishAt": when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}}
     if en:
         snip, loc = i18n.localized(en[0], en[1], title, desc)
-        b["snippet"].update(snip); b["snippet"]["defaultAudioLanguage"] = "zxx"
+        b["snippet"].update(snip)   # defaultAudioLanguage 는 ko 유지 (zxx 는 거부됨)
         b["localizations"] = loc
     return b
 
