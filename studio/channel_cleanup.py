@@ -194,7 +194,7 @@ def reschedule(yt, apply):
 def localize(yt, apply):
     """예약(공개 전) 영상 제목·설명을 영어 기본 + 한국어 번역으로, 앨범 썸네일은 영어판으로 교체."""
     import i18n, publish as P
-    now = dt.datetime.now(P.KST)
+    now = dt.datetime.now(P.KST) - dt.timedelta(days=2)   # 막 공개된 4호도 포함
     jobs = []
     for slug, p in P.all_plans():
         log = p.get("youtube", {})
@@ -204,7 +204,7 @@ def localize(yt, apply):
             vid, at = log.get(f"short_{t['no']}"), log.get(f"short_{t['no']}_at")
             if vid and at and t.get("hook_line_en") and dt.datetime.fromisoformat(at) > now:
                 jobs.append((slug, p, t, vid))
-    n = 0
+    n, failed = 0, []
     for slug, p, t, vid in jobs:
         v = yt.videos().list(part="snippet,localizations", id=vid).execute()["items"]
         if not v:
@@ -223,11 +223,26 @@ def localize(yt, apply):
         if not apply:
             continue
         snip, loc = i18n.localized(en_t, en_d, ko_t, ko_d)
-        body = {"id": vid, "snippet": {"title": snip["title"], "description": snip["description"],
-                                       "categoryId": sn.get("categoryId", "10"), "tags": i18n.tags(p, sn.get("tags", [])),
-                                       "defaultLanguage": "en", "defaultAudioLanguage": "zxx"},
-                "localizations": loc}
-        yt.videos().update(part="snippet,localizations", body=body).execute()
+        clean = lambda x: x.replace("<", "‹").replace(">", "›")
+        base = {"title": clean(snip["title"]), "description": clean(snip["description"]),
+                "categoryId": sn.get("categoryId", "10"), "tags": sn.get("tags", []),
+                "defaultLanguage": "en"}
+        for k in ("defaultAudioLanguage",):
+            if sn.get(k):
+                base[k] = sn[k]
+        loc = {"ko": {"title": clean(loc["ko"]["title"]), "description": clean(loc["ko"]["description"])}}
+        tries = [("snippet,localizations", {"id": vid, "snippet": base, "localizations": loc}),
+                 ("snippet,localizations", {"id": vid, "snippet": {**base, "tags": []}, "localizations": loc}),
+                 ("snippet", {"id": vid, "snippet": base}),
+                 ("snippet", {"id": vid, "snippet": {k: v for k, v in base.items() if k != "defaultLanguage"}})]
+        ok = False
+        for part, body in tries:
+            try:
+                yt.videos().update(part=part, body=body).execute(); ok = True; break
+            except Exception as e:
+                print(f"     ⚠️ {part} 실패: {str(e)[-160:]} | title={len(body['snippet']['title'])} desc={len(body['snippet']['description'])} lang={sn.get('defaultLanguage')}/{sn.get('defaultAudioLanguage')}")
+        if not ok:
+            failed.append(vid); continue
         if t is None:
             th = ROOT / "releases" / slug / "art" / "thumbnail.jpg"
             if th.exists():
@@ -235,7 +250,7 @@ def localize(yt, apply):
                 yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(th), mimetype="image/jpeg")).execute()
                 print(f"     🖼 썸네일(영어판) 교체")
         n += 1
-    print(f"::RESULT::LOCALIZED_{n}_OF_{len(jobs)}{'' if apply else '_DRY'}")
+    print(f"::RESULT::LOCALIZED_{n}_OF_{len(jobs)}{'' if apply else '_DRY'}" + (f"_FAILED_{len(failed)}" if failed else ""))
 
 
 def branding(yt):
