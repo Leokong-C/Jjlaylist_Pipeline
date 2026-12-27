@@ -1,26 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-27 20:47 KST · 기계용: `feed.json`
-
-## 2026-12-27 21:00 — 별이 또렷한 영하 7도의 크리스마스 밤 (lofi-20261225-clear-christmas-night#07)
-
-- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261225-clear-christmas-night/lofi-20261225-clear-christmas-night_07.mp4
-- AI 정보 라벨: 켜기
-
-```
--7°C, a night of sharp stars
-영하 7도, 별이 또렷한 밤
-
-Focus lofi by the window on a clear, freezing Christmas night.
-맑게 갠 영하의 크리스마스 밤, 창가에서 듣는 집중 로파이.
-
-🌦 Seoul Weather Lofi · 별이 또렷한 영하 7도의 크리스마스 밤 — Sleighless
-1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
-
-Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
-
-#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #크리스마스로파이 #크리스마스공부
-```
+갱신: 2026-12-27 21:06 KST · 기계용: `feed.json`
 
 ## 2026-12-28 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#01)
 
