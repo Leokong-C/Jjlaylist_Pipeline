@@ -4,7 +4,7 @@ tags:
   - 릴리스
   - 전자책
 up: "[[J_Jlaylist-MOC]]"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # 릴리스 기록 (자동 생성)
@@ -33,6 +33,7 @@ updated: 2026-12-26
 ## 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상  `lofi-20270112-midwinter-tuesday-tea`
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:57
+- 영문: Midwinter Tuesday Night, a Warm Cup of Tea
 - 콘셉트: 1월 한가운데, 해는 조금씩 길어지지만 밤공기는 여전히 차가운 화요일입니다. 주전자에서 물이 끓는 소리와 함께, 오늘 해야 할 일을 하나씩 지워 가는 1시간을 담았습니다.
 - 풀앨범: https://youtu.be/k0X2aNqK4kg (공개 2027-01-12 21:00)
 
@@ -62,6 +63,7 @@ updated: 2026-12-26
 ## 새해 첫 일요일, 영하 7도의 맑은 밤 책상  `lofi-20270103-first-sunday-of-the-year`
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:10
+- 영문: First Sunday of the Year, a Clear -7°C Night
 - 콘셉트: 새해 첫 주말이 끝나는 일요일 밤. 하늘은 맑고 기온은 영하 7도 안팎까지 내려가 공기가 유난히 또렷합니다. 연휴의 들뜬 기분을 조용히 내려놓고, 새 다이어리 첫 주의 할 일을 한 줄씩 적어 보는 1시간을 담았습니다.
 - 풀앨범: https://youtu.be/Fkr6KfTGHOU (공개 2027-01-03 21:00)
 
@@ -91,6 +93,7 @@ updated: 2026-12-26
 ## 1월 중순 금요일 밤, 한 주를 덮는 책상  `lofi-20270115-friday-closing-the-week`
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 61:19
+- 영문: Mid-January Friday Night, Closing the Week
 - 콘셉트: 새해의 들뜸이 가라앉고 일상이 자리를 잡은 1월 중순의 금요일 밤입니다. 이번 주에 해낸 것들을 노트에 적고 노트북을 덮기 전, 천천히 숨을 고르는 1시간을 담았습니다.
 - 풀앨범: https://youtu.be/anKr87In-UQ (공개 2027-01-15 21:00)
 
@@ -120,6 +123,7 @@ updated: 2026-12-26
 ## 한파가 풀린 토요일 밤의 책상  `lofi-20270109-saturday-after-the-cold`
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 62:43
+- 영문: Saturday Night After the Cold Snap
 - 콘셉트: 아침엔 영하 17도까지 떨어졌다가, 밤이 되며 영하 1도 안팎으로 누그러지는 토요일입니다. 꽁꽁 언 한 주를 보내고 맞는 조금 느슨한 주말 밤, 미뤄 둔 책과 취미를 꺼내 보는 1시간을 담았습니다.
 - 풀앨범: https://youtu.be/GFBGKarsZ2U (공개 2027-01-09 21:00)
 
@@ -149,17 +153,19 @@ updated: 2026-12-26
 ## 소한 다음 날, 별이 시린 수요일 밤의 책상  `lofi-20270106-starry-wednesday-after-sohan`
 
 - 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:49
+- 영문: The Day After Sohan, a Star-Cold Wednesday Night
 - 콘셉트: 절기 소한이 지난 다음 날, 한낮에도 영하에 머무는 맑고 추운 수요일입니다. 해가 지면 별이 시리게 빛나고, 창문에는 김이 서립니다. 한 주의 가운데에서 흐트러진 집중을 다시 모으는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/heQjzYjn8Qg (공개 2027-01-06 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Sohanlight |  | — | 2:37 | — |
+| 1 | lofi | Sohanlight |  | — | 2:37 | https://youtu.be/dP6axEMN4xk |
 | 2 | lofi | Midweekstar |  | — | 2:44 | — |
 | 3 | lofi | Fogpane |  | — | 2:54 | — |
 | 4 | lofi | Breathglass |  | — | 2:54 | — |
 | 5 | lofi | Harpfrost |  | — | 3:04 | — |
 | 6 | lofi | Coldorbit |  | — | 3:24 | — |
-| 7 | lofi | Refocus |  | — | 3:17 | — |
+| 7 | lofi | Refocus |  | — | 3:17 | https://youtu.be/uvxtkU4bvgc |
 | 8 | lofi | Halfwayhum |  | — | 3:20 | — |
 | 9 | lofi | Marimbanight |  | — | 3:23 | — |
 | 10 | lofi | Workglow |  | — | 3:09 | — |
@@ -167,7 +173,7 @@ updated: 2026-12-26
 | 12 | lofi | Lowstreet |  | — | 2:54 | — |
 | 13 | lofi | Mutebrass |  | — | 3:32 | — |
 | 14 | lofi | Stridewednesday |  | — | 2:56 | — |
-| 15 | lofi | Gingersteam |  | — | 2:53 | — |
+| 15 | lofi | Gingersteam |  | — | 2:53 | https://youtu.be/DuR11uHi0qI |
 | 16 | lofi | Radiatorhum |  | — | 3:07 | — |
 | 17 | lofi | Twinklecold |  | — | 2:49 | — |
 | 18 | lofi | Softorbit |  | — | 2:48 | — |
@@ -177,6 +183,7 @@ updated: 2026-12-26
 ## 올해의 마지막 밤, 마지막 페이지를 넘기는 책상  `lofi-20261231-last-night-of-the-year`
 
 - 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 59:38
+- 영문: Last Night of the Year, Turning the Final Page
 - 콘셉트: 흐리고 차가운 서울의 12월 31일, 기온은 영하 4도 안팎으로 내려가고 거리는 카운트다운을 기다리며 들떠 있습니다. 그 소란에서 한 발 떨어져, 올해 적어 둔 노트의 마지막 페이지를 천천히 넘기고 내년 첫 장에 한 줄을 적는 1시간. 조용히 한 해를 닫고 싶은 당신을 위해 담았습니다.
 - 풀앨범: https://youtu.be/LWfyDHV1HLw (공개 2026-12-31 21:00)
 
@@ -206,6 +213,7 @@ updated: 2026-12-26
 ## 소복소복 눈 내리는 일요일 밤의 책상  `lofi-20261227-snowy-sunday-night`
 
 - 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 59:22
+- 영문: Snowy Sunday Night Desk
 - 콘셉트: 한파가 이어지던 주말 끝, 일요일 저녁부터 서울에 눈이 내리기 시작합니다. 영하 1도 안팎, 창밖 가로등 불빛 사이로 눈송이가 천천히 쌓이고 방 안은 더 조용해집니다. 소리를 흡수하는 눈처럼, 잡생각을 덮고 다음 주를 준비하는 1시간을 담았습니다.
 - 풀앨범: https://youtu.be/AZxx3PCqlds (공개 2026-12-27 21:00)
 
