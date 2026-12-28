@@ -1,7 +1,7 @@
 {
  "account": "@j_jlaylist",
  "timezone": "Asia/Seoul",
- "updated": "2026-12-28T17:34+09:00",
+ "updated": "2026-12-28T22:40+09:00",
  "items": [
   {
    "id": "lights-out-behind-the-stage#01",
@@ -106,7 +106,7 @@
   {
    "id": "lofi-20261227-snowy-sunday-night#01",
    "publish_at": "2026-12-28T21:00+09:00",
-   "status": "upcoming",
+   "status": "past",
    "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261227-snowy-sunday-night/lofi-20261227-snowy-sunday-night_01.mp4",
    "caption": "Snowy Sunday night, one hour at the desk\n눈 오는 일요일 밤, 책상 앞 1시간\n\nSnow from Sunday evening on — calm lofi by the window.\n일요일 저녁부터 내리는 눈, 창가에서 듣는 잔잔한 로파이.\n\n🌦 Seoul Weather Lofi · Snowy Sunday Night Desk — Firstflake\n1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서\n\nInstrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.\n\n#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #눈오는날 #눈오는밤로파이",
    "ai_label": true,
@@ -391,6 +391,46 @@
    "caption": "Late-night desk, just a little more\n늦은 밤 책상, 조금만 더\n\nEnd of the day, writing the last line.\n하루 끝, 마지막 한 줄을 쓰는 시간.\n\n🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Latelamp\n1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서\n\nInstrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.\n\n#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악",
    "ai_label": true,
    "youtube_short": "https://youtube.com/shorts/rwlPmpVQkyM",
+   "album": "J_Jlaylist 보관함 #1"
+  },
+  {
+   "id": "archive-v1-01#07",
+   "publish_at": "2027-01-26T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_07.mp4",
+   "caption": "Rainy night, 30 seconds, no lyrics\n비 오는 밤, 가사 없는 30초\n\nGuitar lofi by a rainy window at night.\n비 오는 밤 창가에서 듣는 기타 로파이.\n\n🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Windowrain\n1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서\n\nInstrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.\n\n#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/DfK0zfZ4VJc",
+   "album": "J_Jlaylist 보관함 #1"
+  },
+  {
+   "id": "archive-v1-01#08",
+   "publish_at": "2027-01-27T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_08.mp4",
+   "caption": "Slow morning, one thing to do today\n느린 아침, 오늘 할 일 하나\n\nAn unhurried morning — just write down one to-do.\n서두르지 않는 아침, 할 일 하나만 적어 두기.\n\n🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Slowmorning\n1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서\n\nInstrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.\n\n#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/KayjDdrL3QU",
+   "album": "J_Jlaylist 보관함 #1"
+  },
+  {
+   "id": "archive-v1-01#09",
+   "publish_at": "2027-01-28T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_09.mp4",
+   "caption": "Catch your breath, a flute phrase\n잠깐 숨 고르기, 플루트 한 소절\n\n30 seconds to breathe between study sessions.\n공부 사이 숨 고르는 30초.\n\n🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Gardenbreath\n1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서\n\nInstrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.\n\n#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/DdrQ_FrhKkA",
+   "album": "J_Jlaylist 보관함 #1"
+  },
+  {
+   "id": "archive-v1-01#10",
+   "publish_at": "2027-01-29T21:00+09:00",
+   "status": "upcoming",
+   "video_url": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_10.mp4",
+   "caption": "Quiet night, a vibraphone phrase\n조용한 밤, 비브라폰 한 소절\n\nVibraphone drifting over a quiet night desk.\n조용한 밤 책상 위로 흐르는 비브라폰.\n\n🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Vibenight\n1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서\n\nInstrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.\n\n#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악",
+   "ai_label": true,
+   "youtube_short": "https://youtube.com/shorts/Sd5MNPMBA3w",
    "album": "J_Jlaylist 보관함 #1"
   }
  ]
