@@ -1,6 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-28 17:30 KST · 기계용: `feed.json`
+갱신: 2026-12-28 17:34 KST · 기계용: `feed.json`
 
 ## 2026-12-28 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#01)
 
@@ -460,4 +460,124 @@ A lofi break with warm tea on a cold night.
 Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
 
 #lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #소한 #겨울밤로파이
+```
+
+## 2027-01-20 21:00 — J_Jlaylist 보관함 #1 (archive-v1-01#01)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_01.mp4
+- AI 정보 라벨: 켜기
+
+```
+One desk lamp on in the study room
+공부방 스탠드 하나 켜 두고
+
+One lamp on, finishing today's work — 30 seconds of lofi.
+스탠드 하나만 켜 둔 책상, 오늘 분량을 마저 끝내는 30초.
+
+🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Studylamp
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악
+```
+
+## 2027-01-21 21:00 — J_Jlaylist 보관함 #1 (archive-v1-01#02)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_02.mp4
+- AI 정보 라벨: 켜기
+
+```
+Reheating cold coffee
+식은 커피 다시 데우는 시간
+
+Warm the coffee once more, then back to the desk.
+커피를 한 번 더 데우고, 다시 책상 앞으로.
+
+🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Coffeedesk
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악
+```
+
+## 2027-01-22 21:00 — J_Jlaylist 보관함 #1 (archive-v1-01#03)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_03.mp4
+- AI 정보 라벨: 켜기
+
+```
+Rain outside, focus inside
+창밖엔 비, 집중은 안쪽에
+
+Lofi instead of rain sounds — 30 seconds inside the window.
+빗소리 대신 로파이, 창 안쪽의 30초.
+
+🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Rainpane
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악
+```
+
+## 2027-01-23 21:00 — J_Jlaylist 보관함 #1 (archive-v1-01#04)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_04.mp4
+- AI 정보 라벨: 켜기
+
+```
+With the sound of turning pages
+책장 넘기는 소리와 함께
+
+Short lofi, about one page long.
+책 한 장 넘길 만큼의 짧은 로파이.
+
+🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Shelfhour
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악
+```
+
+## 2027-01-24 21:00 — J_Jlaylist 보관함 #1 (archive-v1-01#05)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_05.mp4
+- AI 정보 라벨: 켜기
+
+```
+3 a.m., the assignment isn't done
+새벽 3시, 아직 끝나지 않은 과제
+
+Work left at dawn — lofi for one more push.
+새벽까지 남은 일, 조금만 더 힘내는 로파이.
+
+🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Threeamdesk
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악
+```
+
+## 2027-01-25 21:00 — J_Jlaylist 보관함 #1 (archive-v1-01#06)
+
+- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-archive-v1-01/archive-v1-01_06.mp4
+- AI 정보 라벨: 켜기
+
+```
+Late-night desk, just a little more
+늦은 밤 책상, 조금만 더
+
+End of the day, writing the last line.
+하루 끝, 마지막 한 줄을 쓰는 시간.
+
+🌦 Seoul Weather Lofi · 오늘의 날씨 로파이 — Latelamp
+1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
+
+Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
+
+#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #작업용BGM #가사없는음악
 ```
