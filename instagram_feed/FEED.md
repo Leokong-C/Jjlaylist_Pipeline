@@ -1,26 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-28 23:51 KST · 기계용: `feed.json`
-
-## 2026-12-29 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#07)
-
-- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261227-snowy-sunday-night/lofi-20261227-snowy-sunday-night_07.mp4
-- AI 정보 라벨: 켜기
-
-```
-When snow mutes the city, focus ON
-눈이 소리를 덮는 시간, 집중 ON
-
-Focus lofi for when snow covers the city's noise.
-눈이 도시 소리를 덮을 때 듣는 집중 로파이.
-
-🌦 Seoul Weather Lofi · Snowy Sunday Night Desk — Snowledger
-1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
-
-Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
-
-#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #눈오는날 #눈오는밤로파이
-```
+갱신: 2026-12-29 22:00 KST · 기계용: `feed.json`
 
 ## 2026-12-30 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#15)
 
