@@ -4,7 +4,7 @@ tags:
   - 릴리스
   - 전자책
 up: "[[J_Jlaylist-MOC]]"
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # 릴리스 기록 (자동 생성)
@@ -19,16 +19,16 @@ updated: 2026-12-27
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 |  | Studylamp |  | — | 2:48 | — |
-| 2 |  | Coffeedesk |  | — | 2:37 | — |
-| 3 |  | Rainpane |  | — | 2:26 | — |
-| 4 |  | Shelfhour |  | — | 3:10 | — |
-| 5 |  | Threeamdesk |  | — | 3:27 | — |
-| 6 |  | Latelamp |  | — | 2:41 | — |
-| 7 |  | Windowrain |  | — | 3:14 | — |
-| 8 |  | Slowmorning |  | — | 2:47 | — |
-| 9 |  | Gardenbreath |  | — | 3:01 | — |
-| 10 |  | Vibenight |  | — | 3:47 | — |
+| 1 |  | Studylamp |  | — | 2:48 | https://youtu.be/R11xtDlIWl4 |
+| 2 |  | Coffeedesk |  | — | 2:37 | https://youtu.be/lGg_oL-UwNo |
+| 3 |  | Rainpane |  | — | 2:26 | https://youtu.be/xn_J9BenW_s |
+| 4 |  | Shelfhour |  | — | 3:10 | https://youtu.be/JuXX9BB02HE |
+| 5 |  | Threeamdesk |  | — | 3:27 | https://youtu.be/oVMkiVWlcnk |
+| 6 |  | Latelamp |  | — | 2:41 | https://youtu.be/rwlPmpVQkyM |
+| 7 |  | Windowrain |  | — | 3:14 | https://youtu.be/DfK0zfZ4VJc |
+| 8 |  | Slowmorning |  | — | 2:47 | https://youtu.be/KayjDdrL3QU |
+| 9 |  | Gardenbreath |  | — | 3:01 | https://youtu.be/DdrQ_FrhKkA |
+| 10 |  | Vibenight |  | — | 3:47 | https://youtu.be/Sd5MNPMBA3w |
 
 ## 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상  `lofi-20270112-midwinter-tuesday-tea`
 
