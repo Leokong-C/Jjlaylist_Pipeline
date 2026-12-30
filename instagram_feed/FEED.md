@@ -1,26 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-29 22:58 KST · 기계용: `feed.json`
-
-## 2026-12-30 21:00 — 소복소복 눈 내리는 일요일 밤의 책상 (lofi-20261227-snowy-sunday-night#15)
-
-- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261227-snowy-sunday-night/lofi-20261227-snowy-sunday-night_15.mp4
-- AI 정보 라벨: 켜기
-
-```
-Snow at the window, a cup of tea
-눈 내리는 창가, 차 한 잔
-
-A lofi break with warm tea on a snowy night.
-눈 오는 밤 따뜻한 차와 함께 쉬어가는 로파이.
-
-🌦 Seoul Weather Lofi · Snowy Sunday Night Desk — Kettlesnow
-1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
-
-Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
-
-#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #눈오는날 #눈오는밤로파이
-```
+갱신: 2026-12-30 21:08 KST · 기계용: `feed.json`
 
 ## 2026-12-31 21:00 — 구름이 걷힌 수요일 밤의 책상 (lofi-20261223-clearing-wednesday-night#11)
 
