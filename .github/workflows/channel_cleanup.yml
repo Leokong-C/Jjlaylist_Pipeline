@@ -39,7 +39,7 @@ jobs:
             branding) python channel_cleanup.py --branding ;;
             revert)   python channel_cleanup.py --revert ;;
             reschedule) python channel_cleanup.py --reschedule ;;
-            localize) python channel_cleanup.py --localize ;;
+            localize) python channel_cleanup.py --localize --thumbs "${{ github.event.inputs.slugs }}" ;;
             localize-dry) python channel_cleanup.py --localize --dry ;;
             thumbs)   python channel_cleanup.py --thumbs "${{ github.event.inputs.slugs }}" ;;
             *)        python channel_cleanup.py ;;

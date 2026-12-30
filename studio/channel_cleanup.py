@@ -14,7 +14,8 @@
   python channel_cleanup.py --revert        # 로그에 있는 영상을 다시 공개
   python channel_cleanup.py --branding      # 설명·배너 교체
 """
-import argparse, json, glob, datetime as dt
+import argparse
+import re, json, glob, datetime as dt
 from pathlib import Path
 import publish
 
@@ -191,12 +192,14 @@ def reschedule(yt, apply):
     print(f"::RESULT::RESCHEDULED_{len(pend)}{'' if apply else '_DRY'}")
 
 
-def localize(yt, apply):
+def localize(yt, apply, only=None):
     """예약(공개 전) 영상 제목·설명을 영어 기본 + 한국어 번역으로, 앨범 썸네일은 영어판으로 교체."""
     import i18n, publish as P
     now = dt.datetime.now(P.KST) - dt.timedelta(days=2)   # 막 공개된 4호도 포함
     jobs = []
     for slug, p in P.all_plans():
+        if only and slug not in only:
+            continue
         log = p.get("youtube", {})
         if p.get("youtube_title_en") and log.get("album") and log.get("album_at") and dt.datetime.fromisoformat(log["album_at"]) > now:
             jobs.append((slug, p, None, log["album"]))
@@ -215,6 +218,10 @@ def localize(yt, apply):
             loc = (v[0].get("localizations") or {}).get("ko") or {}
             ko_t, ko_d = loc.get("title", ko_t), loc.get("description", ko_d)
         if t is None:
+            if p.get("concept_old") and p["concept_old"] in ko_d:     # 날씨 재확인으로 바뀐 소개 문구 반영
+                ko_d = ko_d.replace(p["concept_old"], p["concept"])
+            w = p.get("weather", {})
+            ko_d = re.sub(r"^🌦 서울 .*$", f"🌦 서울 {w.get('date', '')} {w.get('evening_ko', '')} · {w.get('t_min')}~{w.get('t_max')}°C", ko_d, count=1, flags=re.M)
             en_t, en_d = i18n.album_title_en(p), i18n.album_desc_en(p, ko_d)
         else:
             link = next((l + "\n" for l in ko_d.splitlines() if "youtu.be/" in l or "@J_Jlaylist" in l), "")
@@ -285,7 +292,7 @@ if __name__ == "__main__":
     elif a.branding:
         branding(yt)
     elif a.localize:
-        localize(yt, not a.dry)
+        localize(yt, not a.dry, set(x for x in a.thumbs.split(",") if x) or None)
         if not a.dry:
             branding(yt)
     elif a.reschedule:

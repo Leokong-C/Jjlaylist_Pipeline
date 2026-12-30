@@ -4,7 +4,7 @@
   "album_title_en": "Last Night of the Year, Turning the Final Page",
   "youtube_title": "🌙 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 | 오늘의 날씨 로파이 (가사X)",
   "slug": "lofi-20261231-last-night-of-the-year",
-  "concept": "흐리고 차가운 서울의 12월 31일, 기온은 영하 4도 안팎으로 내려가고 거리는 카운트다운을 기다리며 들떠 있습니다. 그 소란에서 한 발 떨어져, 올해 적어 둔 노트의 마지막 페이지를 천천히 넘기고 내년 첫 장에 한 줄을 적는 1시간. 조용히 한 해를 닫고 싶은 당신을 위해 담았습니다.",
+  "concept": "올해 마지막 날, 서울은 오후부터 비가 눈으로 바뀌고 저녁에는 0도 안팎에서 눈이 쌓이기 시작합니다. 해넘이 대신 창밖에 내리는 눈을 보며, 올해 적어 둔 노트의 마지막 페이지를 천천히 넘기고 내년 첫 장에 한 줄을 적는 1시간. 조용히 한 해를 닫고 싶은 당신을 위해 담았습니다.",
   "cover_prompt": "New Year's Eve night study desk by a window, overcast cold city sky with distant warm lights, a 2026 planner closing and a fresh 2027 notebook opening, lo-fi anime background art",
   "tags": [
     "로파이",
@@ -23,20 +23,20 @@
     "date": "2026-12-31",
     "weekday": "목",
     "season": "winter",
-    "day_ko": "구름 많음",
-    "day_en": "cloudy",
-    "evening_ko": "흐림",
-    "evening_en": "overcast",
-    "emoji": "🌙",
-    "t_min": -6.7,
-    "t_max": 0.9,
-    "evening_temp": -4.2,
+    "day_ko": "오후 비 또는 눈",
+    "day_en": "rain or snow from the afternoon",
+    "evening_ko": "저녁 눈",
+    "evening_en": "evening snow",
+    "emoji": "🌨️",
+    "t_min": -3,
+    "t_max": 3,
+    "evening_temp": 0,
     "precip_mm": 0,
-    "precip_prob": 0,
-    "snow_cm": 0,
+    "precip_prob": 60,
+    "snow_cm": 3,
     "wind_max": 0,
     "sunset": "17:23",
-    "source": "Open-Meteo (2026-12-22 22시 조회, 9일 전 예보 — 공개 전 재확인 필요)"
+    "source": "기상청 예보 보도(2026-12-30 오후, 연합·아시아타임즈·톱스타뉴스) — 서울 오후 비/눈 60%, 적설 1~5cm, 늦은 밤 그침"
   },
   "prompts": [
     "instrumental lo-fi hip hop, New Year's Eve evening, warm Rhodes chords, soft celesta, gentle brushed drums, round warm bass, vinyl crackle, faint distant city murmur, reflective and calm, 70 BPM, no vocals, no humming",
@@ -295,7 +295,8 @@
     "kit": "https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/tag/reels-lofi-20261231-last-night-of-the-year"
   },
   "youtube_title_en": "🌙 Last Night of the Year, Turning the Final Page | Seoul Weather Lofi · 1 Hour Study Music",
-  "concept_en": "December 31 in Seoul: cloudy and cold, around -4°C, the streets buzzing for the countdown. One step away from the noise, this hour is for slowly turning the last page of this year's notebook and writing one line on next year's first page — for anyone who wants to close the year quietly.",
+  "concept_en": "December 31 in Seoul: rain turns to snow in the afternoon, and by evening it starts to settle at around 0°C. Instead of the last sunset, watch the snow at the window while you slowly turn the last page of this year's notebook and write one line on next year's first page — for anyone who wants to close the year quietly.",
   "thumb_title_en": "Last Night of the Year,\nTurning the Final Page",
-  "thumb_chip_en": "DEC 31 THU · CLOUDY · -4°C"
+  "thumb_chip_en": "DEC 31 THU · EVENING SNOW · 0°C",
+  "concept_old": "흐리고 차가운 서울의 12월 31일, 기온은 영하 4도 안팎으로 내려가고 거리는 카운트다운을 기다리며 들떠 있습니다. 그 소란에서 한 발 떨어져, 올해 적어 둔 노트의 마지막 페이지를 천천히 넘기고 내년 첫 장에 한 줄을 적는 1시간. 조용히 한 해를 닫고 싶은 당신을 위해 담았습니다."
 }
