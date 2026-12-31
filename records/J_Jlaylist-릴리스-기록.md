@@ -4,7 +4,7 @@ tags:
   - 릴리스
   - 전자책
 up: "[[J_Jlaylist-MOC]]"
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # 릴리스 기록 (자동 생성)
@@ -29,36 +29,6 @@ updated: 2026-12-30
 | 8 |  | Slowmorning |  | — | 2:47 | https://youtu.be/KayjDdrL3QU |
 | 9 |  | Gardenbreath |  | — | 3:01 | https://youtu.be/DdrQ_FrhKkA |
 | 10 |  | Vibenight |  | — | 3:47 | https://youtu.be/Sd5MNPMBA3w |
-
-## 새해 첫 일요일, 영하 7도의 맑은 밤 책상  `lofi-20270103-first-sunday-of-the-year`
-
-- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:10
-- 영문: First Sunday of the Year, a Clear -7°C Night
-- 콘셉트: 새해 첫 주말이 끝나는 일요일 밤. 하늘은 맑고 기온은 영하 7도 안팎까지 내려가 공기가 유난히 또렷합니다. 연휴의 들뜬 기분을 조용히 내려놓고, 새 다이어리 첫 주의 할 일을 한 줄씩 적어 보는 1시간을 담았습니다.
-- 풀앨범: https://youtu.be/Fkr6KfTGHOU (공개 2027-01-03 21:00)
-
-| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
-| ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Clearstart |  | — | 2:50 | https://youtu.be/fLAowx6CukY |
-| 2 | lofi | Newpage |  | — | 2:46 | — |
-| 3 | lofi | Plannerglow |  | — | 2:56 | https://youtu.be/_Ls-lczBxMU |
-| 4 | lofi | Firstweek |  | — | 2:52 | — |
-| 5 | lofi | Glasssky |  | — | 2:49 | — |
-| 6 | lofi | Rimefrost |  | — | 2:39 | — |
-| 7 | lofi | Resolvebeat |  | — | 3:13 | — |
-| 8 | lofi | Inkfresh |  | — | 3:11 | — |
-| 9 | lofi | Deskclear |  | — | 3:09 | — |
-| 10 | lofi | Northlamp |  | — | 3:23 | — |
-| 11 | lofi | Holidayafter |  | — | 3:08 | — |
-| 12 | lofi | Stillstreet |  | — | 2:39 | — |
-| 13 | lofi | Brightwick |  | — | 2:55 | — |
-| 14 | lofi | Freshstride |  | — | 3:22 | — |
-| 15 | lofi | Citrontea |  | — | 2:44 | https://youtu.be/D2IO5C6TeNk |
-| 16 | lofi | Mugwarm |  | — | 2:53 | — |
-| 17 | lofi | Starchill |  | — | 2:58 | — |
-| 18 | lofi | Sleepready |  | — | 2:38 | — |
-| 19 | lofi | Mondaydawn |  | — | 3:02 | — |
-| 20 | lofi | Quietbegin |  | — | 3:02 | — |
 
 ## 한겨울 화요일 밤, 따뜻한 차 한 잔의 책상  `lofi-20270112-midwinter-tuesday-tea`
 
@@ -90,35 +60,35 @@ updated: 2026-12-30
 | 19 | lofi | Cooledcup |  | — | 2:59 | — |
 | 20 | lofi | Nightsteep |  | — | 3:08 | — |
 
-## 소한 다음 날, 별이 시린 수요일 밤의 책상  `lofi-20270106-starry-wednesday-after-sohan`
+## 새해 첫 일요일, 영하 7도의 맑은 밤 책상  `lofi-20270103-first-sunday-of-the-year`
 
-- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:49
-- 영문: The Day After Sohan, a Star-Cold Wednesday Night
-- 콘셉트: 절기 소한이 지난 다음 날, 한낮에도 영하에 머무는 맑고 추운 수요일입니다. 해가 지면 별이 시리게 빛나고, 창문에는 김이 서립니다. 한 주의 가운데에서 흐트러진 집중을 다시 모으는 1시간을 담았습니다.
-- 풀앨범: https://youtu.be/heQjzYjn8Qg (공개 2027-01-06 21:00)
+- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:10
+- 영문: First Sunday of the Year, a Clear -7°C Night
+- 콘셉트: 새해 첫 주말이 끝나는 일요일 밤. 하늘은 맑고 기온은 영하 7도 안팎까지 내려가 공기가 유난히 또렷합니다. 연휴의 들뜬 기분을 조용히 내려놓고, 새 다이어리 첫 주의 할 일을 한 줄씩 적어 보는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/Fkr6KfTGHOU (공개 2027-01-03 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Sohanlight |  | — | 2:37 | https://youtu.be/dP6axEMN4xk |
-| 2 | lofi | Midweekstar |  | — | 2:44 | — |
-| 3 | lofi | Fogpane |  | — | 2:54 | — |
-| 4 | lofi | Breathglass |  | — | 2:54 | — |
-| 5 | lofi | Harpfrost |  | — | 3:04 | — |
-| 6 | lofi | Coldorbit |  | — | 3:24 | — |
-| 7 | lofi | Refocus |  | — | 3:17 | https://youtu.be/uvxtkU4bvgc |
-| 8 | lofi | Halfwayhum |  | — | 3:20 | — |
-| 9 | lofi | Marimbanight |  | — | 3:23 | — |
-| 10 | lofi | Workglow |  | — | 3:09 | — |
-| 11 | lofi | Frozenlane |  | — | 2:50 | — |
-| 12 | lofi | Lowstreet |  | — | 2:54 | — |
-| 13 | lofi | Mutebrass |  | — | 3:32 | — |
-| 14 | lofi | Stridewednesday |  | — | 2:56 | — |
-| 15 | lofi | Gingersteam |  | — | 2:53 | https://youtu.be/DuR11uHi0qI |
-| 16 | lofi | Radiatorhum |  | — | 3:07 | — |
-| 17 | lofi | Twinklecold |  | — | 2:49 | — |
-| 18 | lofi | Softorbit |  | — | 2:48 | — |
-| 19 | lofi | Starquilt |  | — | 2:34 | — |
-| 20 | lofi | Nightmend |  | — | 2:39 | — |
+| 1 | lofi | Clearstart |  | — | 2:50 | https://youtu.be/fLAowx6CukY |
+| 2 | lofi | Newpage |  | — | 2:46 | — |
+| 3 | lofi | Plannerglow |  | — | 2:56 | https://youtu.be/_Ls-lczBxMU |
+| 4 | lofi | Firstweek |  | — | 2:52 | — |
+| 5 | lofi | Glasssky |  | — | 2:49 | — |
+| 6 | lofi | Rimefrost |  | — | 2:39 | — |
+| 7 | lofi | Resolvebeat |  | — | 3:13 | — |
+| 8 | lofi | Inkfresh |  | — | 3:11 | — |
+| 9 | lofi | Deskclear |  | — | 3:09 | — |
+| 10 | lofi | Northlamp |  | — | 3:23 | — |
+| 11 | lofi | Holidayafter |  | — | 3:08 | — |
+| 12 | lofi | Stillstreet |  | — | 2:39 | — |
+| 13 | lofi | Brightwick |  | — | 2:55 | — |
+| 14 | lofi | Freshstride |  | — | 3:22 | — |
+| 15 | lofi | Citrontea |  | — | 2:44 | https://youtu.be/D2IO5C6TeNk |
+| 16 | lofi | Mugwarm |  | — | 2:53 | — |
+| 17 | lofi | Starchill |  | — | 2:58 | — |
+| 18 | lofi | Sleepready |  | — | 2:38 | — |
+| 19 | lofi | Mondaydawn |  | — | 3:02 | — |
+| 20 | lofi | Quietbegin |  | — | 3:02 | — |
 
 ## 1월 중순 금요일 밤, 한 주를 덮는 책상  `lofi-20270115-friday-closing-the-week`
 
@@ -180,35 +150,35 @@ updated: 2026-12-30
 | 19 | lofi | Sundaynear |  | — | 3:08 | — |
 | 20 | lofi | Restwick |  | — | 3:08 | — |
 
-## 소복소복 눈 내리는 일요일 밤의 책상  `lofi-20261227-snowy-sunday-night`
+## 소한 다음 날, 별이 시린 수요일 밤의 책상  `lofi-20270106-starry-wednesday-after-sohan`
 
-- 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 59:22
-- 영문: Snowy Sunday Night Desk
-- 콘셉트: 한파가 이어지던 주말 끝, 일요일 저녁부터 서울에 눈이 내리기 시작합니다. 영하 1도 안팎, 창밖 가로등 불빛 사이로 눈송이가 천천히 쌓이고 방 안은 더 조용해집니다. 소리를 흡수하는 눈처럼, 잡생각을 덮고 다음 주를 준비하는 1시간을 담았습니다.
-- 풀앨범: https://youtu.be/AZxx3PCqlds (공개 2026-12-27 21:00)
+- 기획일: 2026-12-25 · 곡 수: 20 · 총 길이: 59:49
+- 영문: The Day After Sohan, a Star-Cold Wednesday Night
+- 콘셉트: 절기 소한이 지난 다음 날, 한낮에도 영하에 머무는 맑고 추운 수요일입니다. 해가 지면 별이 시리게 빛나고, 창문에는 김이 서립니다. 한 주의 가운데에서 흐트러진 집중을 다시 모으는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/heQjzYjn8Qg (공개 2027-01-06 21:00)
 
 | # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
 | ---: | --- | --- | ---: | --- | ---: | --- |
-| 1 | lofi | Firstflake |  | — | 3:05 | https://youtu.be/pqvmUP5uPmY |
-| 2 | lofi | Hushfall |  | — | 2:47 | — |
-| 3 | lofi | Muffleway |  | — | 3:13 | — |
-| 4 | lofi | Lampsnow |  | — | 2:58 | — |
-| 5 | lofi | Drifthold |  | — | 2:38 | — |
-| 6 | lofi | Sillwhite |  | — | 2:45 | — |
-| 7 | lofi | Snowledger |  | — | 2:57 | https://youtu.be/CIzvSYqutp4 |
-| 8 | lofi | Quietcrunch |  | — | 3:07 | — |
-| 9 | lofi | Whitehour |  | — | 2:58 | — |
-| 10 | lofi | Frostdesk |  | — | 2:52 | — |
-| 11 | lofi | Lamplight Flurry |  | — | 2:48 | — |
-| 12 | lofi | Flakewalk |  | — | 3:18 | — |
-| 13 | lofi | Sundrift |  | — | 2:59 | — |
-| 14 | lofi | Inkflurry |  | — | 3:08 | — |
-| 15 | lofi | Kettlesnow |  | — | 3:24 | https://youtu.be/To8wvfrC7BQ |
-| 16 | lofi | Mittenwarm |  | — | 2:42 | — |
-| 17 | lofi | Softpile |  | — | 2:52 | — |
-| 18 | lofi | Nightfleece |  | — | 2:52 | — |
-| 19 | lofi | Blanketcity |  | — | 2:53 | — |
-| 20 | lofi | Stillsnow |  | — | 3:06 | — |
+| 1 | lofi | Sohanlight |  | — | 2:37 | https://youtu.be/dP6axEMN4xk |
+| 2 | lofi | Midweekstar |  | — | 2:44 | — |
+| 3 | lofi | Fogpane |  | — | 2:54 | — |
+| 4 | lofi | Breathglass |  | — | 2:54 | — |
+| 5 | lofi | Harpfrost |  | — | 3:04 | — |
+| 6 | lofi | Coldorbit |  | — | 3:24 | — |
+| 7 | lofi | Refocus |  | — | 3:17 | https://youtu.be/uvxtkU4bvgc |
+| 8 | lofi | Halfwayhum |  | — | 3:20 | — |
+| 9 | lofi | Marimbanight |  | — | 3:23 | — |
+| 10 | lofi | Workglow |  | — | 3:09 | — |
+| 11 | lofi | Frozenlane |  | — | 2:50 | — |
+| 12 | lofi | Lowstreet |  | — | 2:54 | — |
+| 13 | lofi | Mutebrass |  | — | 3:32 | — |
+| 14 | lofi | Stridewednesday |  | — | 2:56 | — |
+| 15 | lofi | Gingersteam |  | — | 2:53 | https://youtu.be/DuR11uHi0qI |
+| 16 | lofi | Radiatorhum |  | — | 3:07 | — |
+| 17 | lofi | Twinklecold |  | — | 2:49 | — |
+| 18 | lofi | Softorbit |  | — | 2:48 | — |
+| 19 | lofi | Starquilt |  | — | 2:34 | — |
+| 20 | lofi | Nightmend |  | — | 2:39 | — |
 
 ## 올해의 마지막 밤, 마지막 페이지를 넘기는 책상  `lofi-20261231-last-night-of-the-year`
 
@@ -239,6 +209,36 @@ updated: 2026-12-30
 | 18 | lofi | Quietwish |  | — | 2:43 | — |
 | 19 | lofi | Firstline |  | — | 2:58 | https://youtu.be/0Z5_hwfaDD0 |
 | 20 | lofi | Newleaf |  | — | 2:32 | — |
+
+## 소복소복 눈 내리는 일요일 밤의 책상  `lofi-20261227-snowy-sunday-night`
+
+- 기획일: 2026-12-22 · 곡 수: 20 · 총 길이: 59:22
+- 영문: Snowy Sunday Night Desk
+- 콘셉트: 한파가 이어지던 주말 끝, 일요일 저녁부터 서울에 눈이 내리기 시작합니다. 영하 1도 안팎, 창밖 가로등 불빛 사이로 눈송이가 천천히 쌓이고 방 안은 더 조용해집니다. 소리를 흡수하는 눈처럼, 잡생각을 덮고 다음 주를 준비하는 1시간을 담았습니다.
+- 풀앨범: https://youtu.be/AZxx3PCqlds (공개 2026-12-27 21:00)
+
+| # | 역할 | 제목 | BPM | 선택 | 길이 | 쇼츠 |
+| ---: | --- | --- | ---: | --- | ---: | --- |
+| 1 | lofi | Firstflake |  | — | 3:05 | https://youtu.be/pqvmUP5uPmY |
+| 2 | lofi | Hushfall |  | — | 2:47 | — |
+| 3 | lofi | Muffleway |  | — | 3:13 | — |
+| 4 | lofi | Lampsnow |  | — | 2:58 | — |
+| 5 | lofi | Drifthold |  | — | 2:38 | — |
+| 6 | lofi | Sillwhite |  | — | 2:45 | — |
+| 7 | lofi | Snowledger |  | — | 2:57 | https://youtu.be/CIzvSYqutp4 |
+| 8 | lofi | Quietcrunch |  | — | 3:07 | — |
+| 9 | lofi | Whitehour |  | — | 2:58 | — |
+| 10 | lofi | Frostdesk |  | — | 2:52 | — |
+| 11 | lofi | Lamplight Flurry |  | — | 2:48 | — |
+| 12 | lofi | Flakewalk |  | — | 3:18 | — |
+| 13 | lofi | Sundrift |  | — | 2:59 | — |
+| 14 | lofi | Inkflurry |  | — | 3:08 | — |
+| 15 | lofi | Kettlesnow |  | — | 3:24 | https://youtu.be/To8wvfrC7BQ |
+| 16 | lofi | Mittenwarm |  | — | 2:42 | — |
+| 17 | lofi | Softpile |  | — | 2:52 | — |
+| 18 | lofi | Nightfleece |  | — | 2:52 | — |
+| 19 | lofi | Blanketcity |  | — | 2:53 | — |
+| 20 | lofi | Stillsnow |  | — | 3:06 | — |
 
 ## 별이 또렷한 영하 7도의 크리스마스 밤  `lofi-20261225-clear-christmas-night`
 
