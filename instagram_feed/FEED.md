@@ -1,26 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-30 22:10 KST · 기계용: `feed.json`
-
-## 2026-12-31 21:00 — 구름이 걷힌 수요일 밤의 책상 (lofi-20261223-clearing-wednesday-night#11)
-
-- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261223-clearing-wednesday-night/lofi-20261223-clearing-wednesday-night_11.mp4
-- AI 정보 라벨: 켜기
-
-```
-Clouds clear, studying under the stars
-구름 걷힌 밤, 별 보며 공부
-
-Calm lofi by a winter window as the clouds clear late at night.
-밤늦게 구름이 걷히고 별이 보이는 겨울밤 창가에서 듣는 잔잔한 로파이.
-
-🌦 Seoul Weather Lofi · 구름이 걷힌 수요일 밤의 책상 — Starseam
-1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
-
-Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
-
-#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #수요일밤공부 #겨울밤로파이
-```
+갱신: 2026-12-31 21:39 KST · 기계용: `feed.json`
 
 ## 2027-01-01 21:00 — 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 (lofi-20261231-last-night-of-the-year#01)
 
