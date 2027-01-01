@@ -1,26 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2026-12-31 22:31 KST · 기계용: `feed.json`
-
-## 2027-01-01 21:00 — 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 (lofi-20261231-last-night-of-the-year#01)
-
-- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261231-last-night-of-the-year/lofi-20261231-last-night-of-the-year_01.mp4
-- AI 정보 라벨: 켜기
-
-```
-Last night of the year, one hour at the desk
-올해의 마지막 밤, 책상 앞 1시간
-
-Close the year at a quiet desk instead of the countdown.
-카운트다운 대신 조용한 책상에서 한 해를 닫는 로파이.
-
-🌦 Seoul Weather Lofi · Last Night of the Year, Turning the Final Page — Yearsedge
-1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
-
-Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
-
-#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #연말로파이 #12월31일
-```
+갱신: 2027-01-01 22:06 KST · 기계용: `feed.json`
 
 ## 2027-01-02 21:00 — 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 (lofi-20261231-last-night-of-the-year#09)
 
@@ -62,7 +42,7 @@ Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, �
 #lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #연말로파이 #12월31일
 ```
 
-## 2027-01-04 21:00 — 새해 첫 일요일, 영하 7도의 맑은 밤 책상 (lofi-20270103-first-sunday-of-the-year#01)
+## 2027-01-04 21:00 — 새해 첫 일요일, 밤눈이 내리기 시작하는 책상 (lofi-20270103-first-sunday-of-the-year#01)
 
 - 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_01.mp4
 - AI 정보 라벨: 켜기
@@ -74,7 +54,7 @@ First Sunday night of the year, one hour at the desk
 A clear, cold first Sunday — lofi for planning week one.
 맑고 추운 새해 첫 일요일 밤, 첫 주 계획을 적으며 듣는 로파이.
 
-🌦 Seoul Weather Lofi · First Sunday of the Year, a Clear -7°C Night — Clearstart
+🌦 Seoul Weather Lofi · First Sunday of the Year, Night Snow Begins — Clearstart
 1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
 
 Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
@@ -82,7 +62,7 @@ Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, �
 #lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #새해로파이 #겨울밤로파이
 ```
 
-## 2027-01-05 21:00 — 새해 첫 일요일, 영하 7도의 맑은 밤 책상 (lofi-20270103-first-sunday-of-the-year#03)
+## 2027-01-05 21:00 — 새해 첫 일요일, 밤눈이 내리기 시작하는 책상 (lofi-20270103-first-sunday-of-the-year#03)
 
 - 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_03.mp4
 - AI 정보 라벨: 켜기
@@ -94,7 +74,7 @@ Writing the first page of a new planner
 Calm lofi for filling in your new planner's first week.
 새 플래너 첫 주를 채우며 듣는 잔잔한 로파이.
 
-🌦 Seoul Weather Lofi · First Sunday of the Year, a Clear -7°C Night — Plannerglow
+🌦 Seoul Weather Lofi · First Sunday of the Year, Night Snow Begins — Plannerglow
 1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
 
 Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
@@ -102,7 +82,7 @@ Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, �
 #lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #새해로파이 #겨울밤로파이
 ```
 
-## 2027-01-06 21:00 — 새해 첫 일요일, 영하 7도의 맑은 밤 책상 (lofi-20270103-first-sunday-of-the-year#15)
+## 2027-01-06 21:00 — 새해 첫 일요일, 밤눈이 내리기 시작하는 책상 (lofi-20270103-first-sunday-of-the-year#15)
 
 - 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20270103-first-sunday-of-the-year/lofi-20270103-first-sunday-of-the-year_15.mp4
 - AI 정보 라벨: 켜기
@@ -114,7 +94,7 @@ Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, �
 A lofi break with warm tea on a clear, icy night.
 맑고 시린 밤, 따뜻한 차와 함께 쉬어 가는 로파이.
 
-🌦 Seoul Weather Lofi · First Sunday of the Year, a Clear -7°C Night — Citrontea
+🌦 Seoul Weather Lofi · First Sunday of the Year, Night Snow Begins — Citrontea
 1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
 
 Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
