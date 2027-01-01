@@ -218,6 +218,8 @@ def localize(yt, apply, only=None):
             loc = (v[0].get("localizations") or {}).get("ko") or {}
             ko_t, ko_d = loc.get("title", ko_t), loc.get("description", ko_d)
         if t is None:
+            if p.get("youtube_title") and p.get("concept_old"):          # 날씨로 제목이 바뀐 경우 한국어 제목도 plan 기준
+                ko_t = p["youtube_title"]
             if p.get("concept_old") and p["concept_old"] in ko_d:     # 날씨 재확인으로 바뀐 소개 문구 반영
                 ko_d = ko_d.replace(p["concept_old"], p["concept"])
             w = p.get("weather", {})
