@@ -1,26 +1,6 @@
 # @j_jlaylist 릴스 예약 목록 (자동 생성)
 
-갱신: 2027-01-02 20:41 KST · 기계용: `feed.json`
-
-## 2027-01-02 21:00 — 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 (lofi-20261231-last-night-of-the-year#09)
-
-- 영상: https://github.com/Leokong-C/Jjlaylist_Pipeline/releases/download/reels-lofi-20261231-last-night-of-the-year/lofi-20261231-last-night-of-the-year_09.mp4
-- AI 정보 라벨: 켜기
-
-```
-Turning the final page
-마지막 페이지를 넘기는 시간
-
-Focus lofi for tidying the last page of this year's notes.
-올해 노트의 마지막 장을 정리하며 듣는 집중 로파이.
-
-🌦 Seoul Weather Lofi · Last Night of the Year, Turning the Final Page — Finalhour
-1-hour playlist on YouTube @J_Jlaylist (link in bio) · 1시간 플레이리스트는 프로필 링크에서
-
-Instrumental made with Mureka AI, curated by a human. · Mureka AI 연주곡, 기획·선곡은 사람이 했습니다.
-
-#lofi #studymusic #lofihiphop #focusmusic #SeoulWeatherLofi #chillbeats #로파이 #공부음악 #연말로파이 #12월31일
-```
+갱신: 2027-01-02 21:37 KST · 기계용: `feed.json`
 
 ## 2027-01-03 21:00 — 올해의 마지막 밤, 마지막 페이지를 넘기는 책상 (lofi-20261231-last-night-of-the-year#19)
 
